@@ -1,0 +1,60 @@
+{
+  "dataset": "GeoNames cities500, countryInfo and ADM1 lookup records with published Gazetteer points",
+  "snapshot_date": "2026-12-11",
+  "place_count": 241894,
+  "attribution": "GeoNames",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sources": [
+    {
+      "name": "cities15000.zip",
+      "url": "https://download.geonames.org/export/dump/cities15000.zip",
+      "last_modified_utc": "2026-12-11T02:47:34Z",
+      "sha256": "fea1f632a5e1ed396be293c35cbd3a775181ccc766210b396b0f95f324033ab1"
+    },
+    {
+      "name": "admin1CodesASCII.txt",
+      "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+      "last_modified_utc": "2026-12-11T02:47:34Z",
+      "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3"
+    },
+    {
+      "name": "countryInfo.txt",
+      "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+      "last_modified_utc": "2026-12-11T02:52:55Z",
+      "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04"
+    },
+    {
+      "name": "cities500.zip",
+      "url": "https://download.geonames.org/export/dump/cities500.zip",
+      "last_modified_utc": "2026-12-11T02:47:34Z",
+      "sha256": "0759256438ffdac697f5eb4cfd2193296c27504b79e7a4a0b59e64fc31899420"
+    },
+    {
+      "name": "areas.zip",
+      "source": "area_source",
+      "member": "areas.txt",
+      "rows": 4117,
+      "sha256": "1b91788b754656a6e198a7ac4ba1693245c417bc1f1cffc2ef85585ab0eb81bc"
+    },
+    {
+      "name": "2026_Gaz_place_national.zip",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip",
+      "dataset": "U.S. Census Bureau 2026 National Places Gazetteer, U.S. type labels only",
+      "attribution": "U.S. Census Bureau, 2026 National Places Gazetteer",
+      "source_policy": "https://www2.census.gov/foia/ds_policies/ds027.pdf#page=9",
+      "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863"
+    }
+  ],
+  "settlement_count": 237779,
+  "country_territory_count": 250,
+  "region_count": 3865,
+  "area_source": {
+    "name": "allCountries.zip",
+    "url": "https://download.geonames.org/export/dump/allCountries.zip",
+    "mirror_url": "https://huggingface.co/datasets/yuiseki/geonames/resolve/f11302971633d42c2f9d806862f62b299e92852b/raw/20261001/allCountries.zip",
+    "mirror_manifest_url": "https://huggingface.co/datasets/yuiseki/geonames/resolve/f11302971633d42c2f9d806862f62b299e92852b/raw/20261001/MANIFEST.json",
+    "last_modified_utc": "2026-10-01T02:08:51Z",
+    "bytes": 422003018,
+    "sha256": "feb2ac2a61e9a242e76df4dccfea8708bbe5665d523a9b372ddc946372b4e892"
+  }
+}

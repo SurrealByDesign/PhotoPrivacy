@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: MPL-2.0
+name: "Installation or startup problem"
+description: "Tell us where setup stopped."
+title: "[Startup] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Other readers can see this issue.** For a privacy or security concern, stop here and follow SECURITY.md for private reporting.
+        Use only the fictional practice examples. Type a short summary. No photos, screenshots, attachments, logs, paths, identifying metadata or contact details.
+  - type: input
+    id: version
+    attributes:
+      label: "PhotoPrivacy version"
+      value: "1.0.0-rc7"
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "Which step stopped you?"
+      options:
+        - "Finding the release"
+        - "Downloading"
+        - "Extracting"
+        - "Opening the application"
+        - "Other or unsure"
+  - type: textarea
+    id: action
+    attributes:
+      label: "What did you try?"
+      description: "Mention whether you extracted the entire Windows ZIP into a fresh folder."
+  - type: textarea
+    id: result
+    attributes:
+      label: "What happened next?"
+      description: "Summarize the behavior in your own words. For security warnings, stop and follow SECURITY.md for private reporting."
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version (optional)"
+      description: "Give a general version only, such as Windows 11 x64."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before posting"
+      options:
+        - label: "I checked the title and text for personal details and left out all files."

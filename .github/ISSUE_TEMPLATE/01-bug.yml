@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: MPL-2.0
+name: "Bug report"
+description: "Describe a repeatable problem with a practice file."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Other readers can see this issue.** For a privacy or security concern, stop here and follow SECURITY.md for private reporting.
+        Use only the fictional practice examples. Type a short summary. No photos, screenshots, attachments, logs, paths, identifying metadata or contact details.
+  - type: input
+    id: version
+    attributes:
+      label: "PhotoPrivacy version"
+      value: "1.0.0-rc7"
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Where did it happen?"
+      options:
+        - "Quick Clean"
+        - "View & Edit"
+        - "Redact & Clean"
+        - "Batch Clean"
+        - "Other or unsure"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What did you try?"
+      description: "Name a practice file and the few steps that led to the problem."
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+      description: "Describe the result you wanted."
+  - type: textarea
+    id: result
+    attributes:
+      label: "What happened instead?"
+      description: "Describe the result in your own words. Report possible exposure privately."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before posting"
+      options:
+        - label: "I checked the title and text for personal details and left out all files."

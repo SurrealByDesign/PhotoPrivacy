@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: MPL-2.0
+name: "Compatibility report"
+description: "Tell us how the beta ran on Windows."
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Other readers can see this issue.** For a privacy or security concern, stop here and follow SECURITY.md for private reporting.
+        Use only the fictional practice examples. Type a short summary. No photos, screenshots, attachments, logs, paths, identifying metadata or contact details.
+  - type: input
+    id: version
+    attributes:
+      label: "PhotoPrivacy version"
+      value: "1.0.0-rc7"
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "How did the test go?"
+      options:
+        - "Worked as expected"
+        - "Partly worked"
+        - "Could not run"
+        - "Unsure"
+  - type: input
+    id: environment
+    attributes:
+      label: "Windows setup (optional)"
+      description: "General Windows version, x64 if known, and display scaling only."
+  - type: dropdown
+    id: first-run
+    attributes:
+      label: "First time on this PC?"
+      options:
+        - "First run"
+        - "Used PhotoPrivacy before"
+        - "Unsure"
+  - type: textarea
+    id: tasks
+    attributes:
+      label: "What did you test?"
+      description: "Mention the practice tasks you finished, any delays and anything that behaved differently."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before posting"
+      options:
+        - label: "I checked the title and text for personal details and left out all files."

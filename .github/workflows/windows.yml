@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: MPL-2.0
+name: Windows checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Require pinned RC7 build and payload audit
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12.10'
+          architecture: x64
+      - name: Acquire and verify locked inputs
+        run: |
+          python -B tools/get_inputs.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -B tools/get_inputs.py --offline
+      - name: Build native helpers
+        shell: cmd
+        run: |
+          call "%ProgramFiles%\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat" || exit /b 1
+          call native\build.cmd || exit /b 1
+      - name: Install and rebuild offline catalogs
+        shell: cmd
+        run: |
+          python -m venv .venv || exit /b 1
+          .venv\Scripts\python.exe -E -s -B setup_local.py || exit /b 1
+          .venv\Scripts\python.exe -B tools\build_places.py || exit /b 1
+      - name: Build and audit portable folder
+        if: github.event_name == 'workflow_dispatch' && inputs.package
+        shell: cmd
+        run: |
+          call Build-Portable.cmd || exit /b 1
+          .packaging-venv\Scripts\python.exe -B packaging\audit_portable.py || exit /b 1
+      - name: Synthetic regressions and desktop workflows
+        run: .\.venv\Scripts\python.exe -B tools\private_run.py

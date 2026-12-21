@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: MPL-2.0
+name: "Feature request"
+description: "Suggest a new way to complete a task."
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Other readers can see this issue.** For a privacy or security concern, stop here and follow SECURITY.md for private reporting.
+        Use only the fictional practice examples. Type a short summary. No photos, screenshots, attachments, logs, paths, identifying metadata or contact details.
+  - type: input
+    id: version
+    attributes:
+      label: "PhotoPrivacy version"
+      value: "1.0.0-rc7"
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What would you like to do?"
+      description: "Use a fictional example and explain why the task matters."
+  - type: textarea
+    id: current
+    attributes:
+      label: "What do you do today?"
+      description: "Describe the missing step or any workaround."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would a good result look like?"
+      description: "Describe the outcome you would expect."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before posting"
+      options:
+        - label: "I checked the title and text for personal details and left out all files."

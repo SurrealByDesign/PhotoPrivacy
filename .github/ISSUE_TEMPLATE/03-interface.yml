@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: MPL-2.0
+name: "User interface feedback"
+description: "Comment on wording, layout, keyboard use or appearance."
+title: "[Interface] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Other readers can see this issue.** For a privacy or security concern, stop here and follow SECURITY.md for private reporting.
+        Use only the fictional practice examples. Type a short summary. No photos, screenshots, attachments, logs, paths, identifying metadata or contact details.
+  - type: input
+    id: version
+    attributes:
+      label: "PhotoPrivacy version"
+      value: "1.0.0-rc7"
+  - type: input
+    id: where
+    attributes:
+      label: "Which tab or control?"
+      description: "Use a button or tab name if you remember it."
+  - type: textarea
+    id: task
+    attributes:
+      label: "What were you trying to do?"
+      description: "Describe one task using the practice examples."
+  - type: textarea
+    id: experience
+    attributes:
+      label: "How did it feel?"
+      description: "What was clear or difficult? What would you change?"
+  - type: input
+    id: view
+    attributes:
+      label: "Display settings (optional)"
+      description: "For example, dark mode and 125% scaling."
+  - type: checkboxes
+    id: review
+    attributes:
+      label: "Before posting"
+      options:
+        - label: "I checked the title and text for personal details and left out all files."

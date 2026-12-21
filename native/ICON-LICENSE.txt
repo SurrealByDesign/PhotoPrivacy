@@ -1,0 +1,14 @@
+PhotoPrivacy original icon artwork
+
+These terms cover the original PhotoPrivacy mark and outline icon designs
+drawn by appearance.icon and packaging/make_icon.py, including the bundled
+PhotoPrivacy.ico. They do not cover photographs, fonts, catalog data,
+third-party packages or other application code.
+
+Permission is granted, free of charge, to anyone to use, copy, modify,
+publish, distribute, sublicense and sell copies of these icon designs,
+including in packaged applications, provided this notice accompanies copies
+or substantial portions of the designs.
+
+The artwork is provided "as is", without warranty of any kind. The authors
+are not liable for any claim, damages or other liability arising from its use.

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "date": "2026-12-11",
+ "exiftool": "13.68",
+ "tags": [
+  "IFD0:Make",
+  "IFD0:Model",
+  "IFD0:Software",
+  "ExifIFD:LensModel"
+ ],
+ "urls": [
+  "https://upload.wikimedia.org/wikipedia/commons/4/47/1924_Ontario_License_Plate_190-550.jpg"
+ ],
+ "values": [
+  "Apple",
+  "iPhone 14 Pro",
+  "18.5",
+  "iPhone 14 Pro back triple camera 6.86mm f/1.78"
+ ],
+ "editing_software": [],
+ "devices": [
+  {
+   "brand": "Apple",
+   "retail": "iPhone 14 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "0a2c1434d5769049db9404d814f363f95b8de5c8ce738ba2951137393e6a21b3",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 1,
+      "IFD0:Software": 2,
+      "ExifIFD:LensModel": 3
+     },
+     "pageid": 166909490
+    }
+   ]
+  }
+ ]
+}
