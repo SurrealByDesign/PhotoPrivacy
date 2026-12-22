@@ -439,7 +439,8 @@ class WorkspaceTests(Folder):
             self.assertTrue(self.quick.receipts[png][0].is_file())
         self.app.show_help()
         self.root.update()
-        buttons = {w.cget("text"): w for w in self.app.help_window.winfo_children()[0].winfo_children()
+        frame = self.app.help_window.winfo_children()[0]
+        buttons = {w.cget("text"): w for part in (frame, *frame.winfo_children()) for w in part.winfo_children()
                    if w.winfo_class() == "TButton"}
         with patch("app.os.startfile") as opened:
             for text in ("HEIF Image Extension…", "HEVC Video Extensions…"):

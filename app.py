@@ -289,23 +289,25 @@ class App:
         for row,(label,keys) in enumerate(shortcuts,1):
             ttk.Label(frame,text=label,style="Panel.TLabel").grid(row=row,column=0,sticky="w",padx=(0,18),pady=3)
             ttk.Label(frame,text=keys,style="Muted.Panel.TLabel").grid(row=row,column=1,sticky="w")
-        heic = len(shortcuts) + 1
-        ttk.Label(frame,text="HEIC photos",style="Section.TLabel").grid(row=heic,column=0,columnspan=2,sticky="w",pady=(16,6))
-        ttk.Label(frame,text="Windows opens these with two Microsoft extensions. If they are missing, these buttons "
-                  "open their Microsoft Store pages in your browser.",wraplength=round(355*scale(win)),
-                  style="Panel.TLabel").grid(row=heic+1,column=0,columnspan=2,sticky="w",pady=(0,6))
-        for row,(name,cost,link) in enumerate(HEIC_EXTENSIONS,heic+2):
-            ttk.Button(frame,text=name,command=lambda link=link: self.open_link(link)).grid(row=row,column=0,sticky="w",pady=3)
-            ttk.Label(frame,text=cost,style="Muted.Panel.TLabel").grid(row=row,column=1,sticky="w")
-        footer = heic + 2 + len(HEIC_EXTENSIONS)
-        ttk.Label(frame,text="Details visible in the picture can still identify a person or location.",
-                  wraplength=round(355*scale(win)),style="Muted.Panel.TLabel").grid(row=footer,column=0,columnspan=2,pady=(14,8),sticky="w")
-        ttk.Label(frame,text="Place data © GeoNames contributors · CC BY 4.0",
-                  style="Muted.Panel.TLabel").grid(row=footer+1,column=0,columnspan=2,sticky="w")
+        side = ttk.Frame(frame,style="Panel.TFrame")
+        side.grid(row=0,column=2,rowspan=len(shortcuts)+1,sticky="nw",padx=(28,0))
+        wrap = round(300*scale(win))
+        ttk.Label(side,text="HEIC photos",style="Section.TLabel").pack(anchor="w",pady=(0,9))
+        ttk.Label(side,text="Windows opens these with two Microsoft extensions. If they are missing, these buttons "
+                  "open their Microsoft Store pages in your browser.",wraplength=wrap,
+                  style="Panel.TLabel").pack(anchor="w",pady=(3,8))
+        for name,cost,link in HEIC_EXTENSIONS:
+            ttk.Button(side,text=name,command=lambda link=link: self.open_link(link)).pack(anchor="w",pady=(3,0))
+            ttk.Label(side,text=cost,style="Muted.Panel.TLabel").pack(anchor="w",pady=(2,6))
+        ttk.Label(side,text="Details visible in the picture can still identify a person or location.",
+                  wraplength=wrap,style="Muted.Panel.TLabel").pack(anchor="w",pady=(14,8))
+        ttk.Label(side,text="Place data © GeoNames contributors · CC BY 4.0",
+                  style="Muted.Panel.TLabel").pack(anchor="w")
+        footer = len(shortcuts) + 1
         ttk.Button(frame, text="About PhotoPrivacy", command=self.show_about).grid(
-            row=footer+2, column=0, sticky="w", pady=(8, 0))
+            row=footer, column=0, sticky="w", pady=(14, 0))
         close = ttk.Button(frame,text="Close",command=win.destroy)
-        close.grid(row=footer+2,column=1,sticky="e",pady=(8,0))
+        close.grid(row=footer,column=2,sticky="e",pady=(14,0))
         win.bind("<Escape>",lambda _: win.destroy())
         close.focus_set()
 
