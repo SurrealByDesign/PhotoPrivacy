@@ -2,7 +2,7 @@
 
 [![Windows checks](https://github.com/SurrealByDesign/PhotoPrivacy/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/SurrealByDesign/PhotoPrivacy/actions/workflows/windows.yml)
 
-Make a copy you can share without giving away where you took the photo. PhotoPrivacy is a free, open-source Windows app that removes hidden details and lets you cover private parts of the picture. It works offline and leaves the original file in place.
+Make a copy of a photo without its recorded location. PhotoPrivacy is a free, open-source Windows app that removes hidden details and lets you cover private parts of the picture. It works offline and leaves the original file in place.
 
 ![Quick Clean showing the camera and location recorded in a fictional lake photo](images/quick-clean.png)
 
@@ -25,7 +25,9 @@ It is a portable app, so there is nothing to install. This public beta is not co
 - **HEIC needs two Microsoft extensions in Windows.** Some PCs already have them. If the app says they are missing, get the free [HEIF Image Extension](https://apps.microsoft.com/detail/9pmmsr1cgpwg) and the [HEVC Video Extensions](https://apps.microsoft.com/detail/9nmzlz57r3t7), which Microsoft may charge a small amount for. PhotoPrivacy does not include or install them. JPEG and PNG work without them.
 - **HEIC copies hold only the main picture**, in standard range. HDR information, depth maps and extra pictures are left out, and the app tells you when that applies.
 
-Keep your originals and look at each saved copy before you share it.
+**Check every copy yourself.** PhotoPrivacy does not guarantee anonymity, confidentiality or protection against identification. Keep your original files, and look at each exported image before you share it.
+
+PhotoPrivacy is provided as-is under [MPL-2.0](LICENSE). The warranty disclaimer and limitation of liability in Sections 6 and 7 apply to the extent permitted by applicable law.
 
 ## Four workspaces
 
