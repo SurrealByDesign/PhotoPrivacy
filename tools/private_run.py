@@ -61,6 +61,7 @@ def main():
                 raise c.WinError(c.get_last_error())
             if not kernel.GetExitCodeProcess(w.HANDLE(proc.process), c.byref(status)):
                 raise c.WinError(c.get_last_error())
+            sys.stdout.reconfigure(encoding="utf-8")  # Test output includes non-Latin place names.
             print(log.read_text(encoding="utf-8"))
             return status.value
         finally:
