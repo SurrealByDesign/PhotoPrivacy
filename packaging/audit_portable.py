@@ -13,7 +13,7 @@ from zipfile import ZipFile
 import pefile
 from PyInstaller.archive.readers import CArchiveReader
 
-from build_portable import NAME, PROJECT, VERSION, digest
+from build_portable import EXIF_OMITTED, NAME, PROJECT, VERSION, digest
 
 
 def sha_stream(stream):
@@ -105,6 +105,8 @@ def audit(release):
             relative = Path(*Path(item.filename).parts[1:])
             if relative.name == "exiftool(-k).exe":
                 relative = relative.with_name("exiftool.exe")
+            if relative.as_posix() in EXIF_OMITTED:
+                continue
             expect = "PhotoPrivacy/_internal/exiftool/" + relative.as_posix()
             expected.add(expect)
             with upstream.open(item) as stream:
@@ -135,9 +137,9 @@ def audit(release):
     pe.close()
     helper = pefile.PE(str(internal / "native/metadata_reader.exe"))
     require(helper.FILE_HEADER.Machine == 0x8664 and helper.DIRECTORY_ENTRY_BASERELOC
-            and helper.OPTIONAL_HEADER.DllCharacteristics & 0x4160 == 0x4160,
+            and helper.OPTIONAL_HEADER.DllCharacteristics & 0x160 == 0x160,
             "Metadata reader is missing its x64 relocation or protection flags")
-    require({entry.dll.lower() for entry in helper.DIRECTORY_ENTRY_IMPORT} == {b"kernel32.dll"},
+    require({entry.dll.lower() for entry in helper.DIRECTORY_ENTRY_IMPORT} == {b"kernel32.dll", b"msvcrt.dll"},
             "Unexpected metadata reader import")
     helper_manifest, = [item.directory.entries[0].directory.entries[0].data.struct
                         for item in helper.DIRECTORY_ENTRY_RESOURCE.entries if item.id == 24]

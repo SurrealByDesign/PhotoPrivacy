@@ -2,20 +2,24 @@
 
 `win_drop.dll` accepts Explorer's `WM_DROPFILES` messages for the application's top-level window. The native handler queues Windows-owned drop handles in memory. Tk polls that queue every 60 ms. Python reads the Unicode paths, releases each handle, and opens the batch. Detaching or destroying the window releases pending handles.
 
-The RC7 DLL imports only Windows system libraries. Build both helpers locally before setup.
+Both helpers import only Windows system libraries. Build them before setup.
 
-## Rebuild for development
+## Build both helpers
 
-In an x64 Native Tools Command Prompt for Visual Studio 2022, run these commands. The shipped binary used MSVC 14.44.35207 and Windows SDK 10.0.26100.0.
+Use the x64 GCC 8.3.0 in [Strawberry Perl 5.32.1.1](https://strawberryperl.com/release-notes/5.32.1.1-64bit.html). Give its folder as the argument, or omit the argument if `gcc` is already on your path.
 
 ```cmd
-cd native
-cl /nologo /O1 /MT /W4 /WX /guard:cf /LD /Fo:"%TEMP%\native_drop_temp.obj" /Fe:win_drop.dll win_drop.c /link /Brepro /DYNAMICBASE /NXCOMPAT /IMPLIB:"%TEMP%\PhotoPrivacy_win_drop.lib" user32.lib shell32.lib comctl32.lib
-dumpbin /exports /dependents win_drop.dll
-certutil -hashfile win_drop.dll SHA256
+native\build.cmd C:\strawberry\c\bin
+certutil -hashfile native\win_drop.dll SHA256
+certutil -hashfile native\metadata_reader.exe SHA256
 ```
 
-Bundled DLL SHA-256 `af09878c433fb989035a0c232db81534168eecdb0f5b0e039810d54fd6e01a27`.
+| File | SHA-256 |
+| --- | --- |
+| `win_drop.dll` | `53ad9dc97f9d5cb1e740182d57047c6a67b5759bfcce3bbf574251919488d733` |
+| `metadata_reader.exe` | `54b9fb6d8c9adea856b1ac8120ebae883ab124339e3bb30b7b29ab7c79cb4259` |
+
+The build is repeatable. Both files contain MinGW-w64 startup code and use the GCC runtime exception. See the [notices](../packaging/notices/MinGW-w64.txt).
 
 The native drop regression tests synthesize the same Windows message and handle format used by Explorer.
 
@@ -39,20 +43,8 @@ portable layout uses its sibling `../exiftool/exiftool_files`. It selects the
 interpreter by absolute Unicode path and limits DLL lookup to system and
 bundled libraries. The process-local UTF-8 manifest applies to older ANSI file
 APIs inside the interpreter on Windows 11. The helper supports relocation,
-high-entropy ASLR, NX and Control Flow Guard.
+high-entropy ASLR and NX.
 
-To reproduce the RC7 helper, open the same x64 Native Tools prompt
-specified above. Build from the project root.
-
-```cmd
-native\build-reader.cmd
-dumpbin /headers /dependents native\metadata_reader.exe
-certutil -hashfile native\metadata_reader.exe SHA256
-```
-
-The RC7 wrapper before the SPDX comment had SHA-256
-`e87c72a0d3f7350b80a93286677b3eeb972f8811bcd90e2020071a156f2e0029`.
-The manifested helper's SHA-256 is
-`c4ea7cef27d3719746b183e7e218d13da59d46e9711e92e7e82b61ee0ceff512`.
-The vendor's Perl and ExifTool files are distributed unchanged with the
-notices in the portable release.
+The portable release includes the vendor's Perl and ExifTool files with their
+notices. It leaves out one optional module, listed in the
+[package credits](../packaging/notices/Third-party.txt).

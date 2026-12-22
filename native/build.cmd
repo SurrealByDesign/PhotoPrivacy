@@ -1,10 +1,19 @@
 @echo off
 rem SPDX-License-Identifier: MPL-2.0
+rem Build both helpers with the x64 GCC in Strawberry Perl 5.32.1.1.
+rem Optional argument: the folder that contains gcc.exe.
 setlocal
+if not "%~1"=="" set "PATH=%~f1;%PATH%"
 pushd "%~dp0"
-call "%~dp0build-reader.cmd"
-if errorlevel 1 (popd & exit /b 1)
-cl /nologo /O1 /MT /W4 /WX /guard:cf /LD /Fo:"%TEMP%\native_drop_temp.obj" /Fe:win_drop.dll win_drop.c /link /Brepro /DYNAMICBASE /NXCOMPAT /IMPLIB:"%TEMP%\PhotoPrivacy_win_drop.lib" user32.lib shell32.lib comctl32.lib
-set "result=%errorlevel%"
+set "compile=-std=gnu11 -Os -Wall -Wextra -Werror -D_WIN32_WINNT=0x0A00 -DMINGW_HAS_SECURE_API=1 -static-libgcc -s"
+set "harden=-Wl,--dynamicbase,--nxcompat,--high-entropy-va,--no-insert-timestamp"
+set "manifest=%TEMP%\PhotoPrivacy_reader_manifest.o"
+windres metadata_reader.rc "%manifest%" || goto failed
+gcc %compile% metadata_reader.c "%manifest%" -o metadata_reader.exe -pie %harden% -Wl,-e,mainCRTStartup || goto failed
+gcc %compile% -Wno-cast-function-type -shared win_drop.c -o win_drop.dll %harden% -luser32 -lshell32 -lcomctl32 || goto failed
+del "%manifest%"
 popd
-exit /b %result%
+exit /b 0
+:failed
+popd
+exit /b 1

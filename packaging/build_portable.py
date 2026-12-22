@@ -16,13 +16,17 @@ import zipfile
 PROJECT = Path(__file__).resolve().parents[1]
 CONFIG = PROJECT / "packaging"
 ENV = PROJECT / ".packaging-venv"
-VERSION = "1.0.0-rc7"
+VERSION = "1.0.0-rc8"
 NAME = f"PhotoPrivacy-Windows-x64-{VERSION}"
 EXIF_ARCHIVE = PROJECT / "vendor" / "exiftool-13.68_64.zip"
 EXIF_SHA = "5a8826d52ecbf52147ad97326b00b35e00168b83fa068931f11be3984295b7bf"
+# Optional GNU MP arithmetic backend. Math::BigInt uses its own Calc library and
+# no reader module loads this one. setup_local.py leaves out the same two files.
+EXIF_OMITTED = ("exiftool_files/lib/Math/BigInt/GMP.pm",
+                "exiftool_files/lib/auto/Math/BigInt/GMP/GMP.xs.dll")
 # Repeated builds use a fixed PE timestamp, PYZ hash seed, and ZIP timestamps.
-EPOCH = "1796947200"
-ZIP_DATE = (2026, 12, 11, 0, 0, 0)
+EPOCH = "1797811200"
+ZIP_DATE = (2026, 12, 21, 0, 0, 0)
 
 
 def digest(path):
@@ -58,8 +62,8 @@ def verify_build_inputs():
     for relative, expected in {
         "catalog/places.sqlite3": "170bfe812ec757ae458add6e200b9e2ea6033fc498747e18ef1b6e6d766affd6",
         "catalog/devices.json": "20f4e04362ed769c2d09a2da8495f634107c2b947353d6519ac18ae3877c4201",
-        "native/win_drop.dll": "af09878c433fb989035a0c232db81534168eecdb0f5b0e039810d54fd6e01a27",
-        "native/metadata_reader.exe": "c4ea7cef27d3719746b183e7e218d13da59d46e9711e92e7e82b61ee0ceff512",
+        "native/win_drop.dll": "53ad9dc97f9d5cb1e740182d57047c6a67b5759bfcce3bbf574251919488d733",
+        "native/metadata_reader.exe": "54b9fb6d8c9adea856b1ac8120ebae883ab124339e3bb30b7b29ab7c79cb4259",
         "native/PhotoPrivacy.ico": "eca7d97ed8f63a547a0bf6f0fc22c3686219d24a73a4eace84bae692ac9e7f48",
     }.items():
         if digest(PROJECT / relative) != expected:
@@ -92,6 +96,11 @@ def add_documentation(folder):
         "Python.txt": base / "LICENSE.txt",
         "Tk.txt": base / "tcl/tk8.6/license.terms",
         "Artwork.txt": PROJECT / "native/ICON-LICENSE.txt",
+        "PhotoPrivacy-MPL-2.0.txt": PROJECT / "LICENSE",
+        "Brotli.txt": PROJECT / "licenses/Brotli.txt",
+        "CC0.txt": PROJECT / "licenses/CC0.txt",
+        "GCC-Exception.txt": PROJECT / "licenses/GCC-Exception.txt",
+        "GPL-3.0.txt": PROJECT / "licenses/GPL-3.0.txt",
         "GeoNames-source-manifest.json": PROJECT / "catalog/places-source/manifest.json",
     }
     for package, member, target in (("pillow", "LICENSE", "Pillow.txt"),
@@ -158,6 +167,8 @@ def build(releases):
             upstream.extractall(work)
         exif = work / EXIF_ARCHIVE.stem
         (exif / "exiftool(-k).exe").rename(exif / "exiftool.exe")
+        for name in EXIF_OMITTED:
+            (exif / name).unlink()
         environment = {k: v for k, v in os.environ.items()
                        if not k.upper().startswith(("PYTHON", "TCL_LIBRARY", "TK_LIBRARY"))}
         environment.update(PYTHONHASHSEED="0", SOURCE_DATE_EPOCH=EPOCH,

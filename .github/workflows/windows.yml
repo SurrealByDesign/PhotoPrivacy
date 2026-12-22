@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       package:
-        description: Require pinned RC7 build and payload audit
+        description: Require the pinned portable build and payload audit
         type: boolean
         default: false
 permissions:
@@ -37,8 +37,7 @@ jobs:
       - name: Build native helpers
         shell: cmd
         run: |
-          call "%ProgramFiles%\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat" || exit /b 1
-          call native\build.cmd || exit /b 1
+          call native\build.cmd C:\Strawberry\c\bin || exit /b 1
       - name: Install and rebuild offline catalogs
         shell: cmd
         run: |

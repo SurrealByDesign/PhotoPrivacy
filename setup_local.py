@@ -9,6 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 WHEEL = "pillow-13.0.0-cp312-cp312-win_amd64.whl"
 ARCHIVE = "exiftool-13.68_64.zip"
+# Match the portable package, which leaves out the optional GNU MP backend.
+OMITTED = ("exiftool_files/lib/Math/BigInt/GMP.pm",
+           "exiftool_files/lib/auto/Math/BigInt/GMP/GMP.xs.dll")
 
 
 def checked(name, digest):
@@ -30,6 +33,8 @@ def main():
         bundle.extractall(sys.prefix)
     folder = Path(sys.prefix) / archive.stem
     (folder / "exiftool(-k).exe").replace(folder / "exiftool.exe")
+    for name in OMITTED:
+        (folder / name).unlink()
     subprocess.run([folder / "exiftool.exe", "-config", "", "-ver"], check=True)
     print("PhotoPrivacy is ready. Double-click Start-PhotoPrivacy.cmd.")
 

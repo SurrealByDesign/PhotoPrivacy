@@ -1,0 +1,32 @@
+Microsoft runtime code
+======================
+
+This package includes Microsoft Distributable Code, copyright Microsoft
+Corporation. It arrives inside the official Windows builds of Python 3.12.10,
+Pillow 13.0.0 and PyInstaller 6.22.3: as VCRUNTIME140.dll and as runtime code
+linked into their .exe, .dll and .pyd files. PhotoPrivacy distributes those
+files unchanged, except that the PyInstaller launcher carries the
+PhotoPrivacy program, icon and version details. PhotoPrivacy's own native
+helpers contain no Microsoft runtime code.
+
+The conditions below apply only to the Microsoft Distributable Code. They do
+not limit your rights to PhotoPrivacy's source or to any other component.
+See also "Additional Conditions for this Windows binary build" in Python.txt.
+
+By using or redistributing this package you agree, for that code only, to:
+
+ 1. keep Microsoft's copyright, trademark and patent notices unaltered;
+ 2. use it only as part of this application, on Microsoft Windows;
+ 3. not use Microsoft's trademarks in your program's name, or in a way that
+    suggests your program comes from or is endorsed by Microsoft;
+ 4. not include it in malicious, deceptive or unlawful programs;
+ 5. not work around its technical limitations, or reverse engineer,
+    decompile or disassemble it, except where the law or the license of an
+    included open-source component permits this despite the limitation;
+ 6. not modify or distribute it so that any part of it becomes subject to a
+    license requiring its disclosure in source form or its modification by
+    others; and
+ 7. pass these conditions on to anyone you give it to.
+
+Microsoft provides this code "as is", without warranty. Microsoft is not a
+party to PhotoPrivacy and does not support or endorse it.

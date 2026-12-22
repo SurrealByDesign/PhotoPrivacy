@@ -6,9 +6,11 @@
 - [Perl Artistic License](packaging/notices/Perl-Artistic.txt), [launcher CC0](licenses/CC0.txt), [Brotli](licenses/Brotli.txt) and the [Perl extension’s bundled Brotli notice](licenses/Brotli-Perl.txt) and [package credits](packaging/notices/Third-party.txt).
 - [Catalog sources](docs/DATA.md) and [icon grant](native/ICON-LICENSE.txt). Screenshots and fictional examples are separate presentation material. The source license does not grant rights to third-party content.
 
-**GNU libraries in the Windows reader.** Math::BigInt::GMP 1.6007 includes GNU MP 6.1.2, available under LGPLv3 or later or GPLv2 or later. See the [LGPL](licenses/LGPL-3.0.txt) and [GPL](licenses/GPL-3.0.txt). The GCC 8.3.0 libraries carry the [runtime exception](licenses/GCC-Exception.txt) where applicable. Preserve the separate corresponding source, rebuilding instructions and notices when required. There is no permission here to restrict modification or debugging of library changes.
+**GNU libraries.** The Perl runtime and both native helpers use GCC 8.3.0 runtime code under the [runtime exception](licenses/GCC-Exception.txt) to the [GPL](licenses/GPL-3.0.txt), with [MinGW-w64 and winpthreads](packaging/notices/MinGW-w64.txt) code under permissive terms. The packaged reader leaves out the optional GNU MP module.
 
-PhotoPrivacy 1.0.0-rc7 includes software and data from other authors. Their own terms apply independently. Keep the extracted application folder intact. The files below are inside its **LICENSES** folder unless otherwise noted. You can also open **Help → About PhotoPrivacy**.
+**Source for the metadata reader.** Each release provides ExifTool, Perl and module source as a separate download beside the application ZIP. See [the release](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8).
+
+PhotoPrivacy 1.0.0-rc8 includes software and data from other authors. Their own terms apply independently. Keep the extracted application folder intact. The files below are inside its **LICENSES** folder unless otherwise noted. You can also open **Help → About PhotoPrivacy**.
 
 ## Local place and device information
 
@@ -61,18 +63,18 @@ PERFORMANCE OF THIS SOFTWARE.
 
 | Component | Where to find the terms |
 | --- | --- |
-| CPython 3.12.10, standard library and Windows runtime | `Python.txt` includes Python Software Foundation, historical, Microsoft Distributable Code, bzip2 and libffi terms. |
+| CPython 3.12.10, standard library and Windows runtime | `Python.txt` includes Python Software Foundation, historical, Microsoft Distributable Code, bzip2 and libffi terms. `Microsoft-Runtime.txt` lists the conditions for Microsoft's code. |
 | Tcl and Tk 8.6.15 | `Tcl.txt`, `Tk.txt` and the notices in the Tk resources |
 | OpenSSL 3.0.16 and other native support | `OpenSSL.txt` (Apache 2.0), `Third-party.txt` for Expat, Unicode, libmpdec and zlib. [SQLite](https://www.sqlite.org/copyright.html) is in the public domain. |
 | PyInstaller 6.22.3 | `PyInstaller.txt` includes the GPL, bootloader exception and Apache 2.0 hook terms. |
 
 ## Reading photo details
 
-[ExifTool 13.68](https://github.com/exiftool/exiftool) © Phil Harvey, under the same terms as Perl. The Windows distribution includes components from [Strawberry Perl 5.32.1.1 x64](https://strawberryperl.com/release-notes/5.32.1.1-64bit.html) and the CC0 Windows launcher by Oliver Betz. See `Perl-Artistic.txt` and `Third-party.txt`. Standard versions are available from [ExifTool](https://exiftool.org/), [Perl](https://github.com/Perl/perl5/tree/v5.32.1) and [Strawberry Perl](https://strawberryperl.com/releases.html).
+[ExifTool 13.68](https://github.com/exiftool/exiftool) © Phil Harvey, under the same terms as Perl. The Windows distribution includes components from [Strawberry Perl 5.32.1.1 x64](https://strawberryperl.com/release-notes/5.32.1.1-64bit.html) and the CC0 Windows launcher by Oliver Betz. See `Perl-Artistic.txt`, `Perl-modules.txt` and `Third-party.txt`, which also lists the differences from the standard package. Standard versions are available from [ExifTool](https://exiftool.org/), [Perl](https://github.com/Perl/perl5/tree/v5.32.1) and [Strawberry Perl](https://strawberryperl.com/releases.html).
 
 The launcher is named `exiftool.exe` in this package. A separate PhotoPrivacy reader uses the Perl interpreter to inspect files. The package includes selected runtime files and modules from the Strawberry distribution.
 
-Keep `_internal/exiftool/exiftool_files/` intact, including `readme_windows.txt`, `LICENSE`, the modules and `Licenses_Strawberry_Perl.zip`. The nested archive includes GNU runtime and exception texts, MinGW-w64, winpthreads, GNU MP and XZ information. Modules and native libraries retain their individual terms. Standard download links identify upstream projects and do not constitute a source offer.
+Keep `_internal/exiftool/exiftool_files/` intact, including `readme_windows.txt`, `LICENSE`, the modules and `Licenses_Strawberry_Perl.zip`. The nested archive includes GNU runtime and exception texts, MinGW-w64, winpthreads and XZ information. Modules and native libraries retain their individual terms.
 
 ## Fonts and artwork
 

@@ -109,7 +109,13 @@ class PortableReleaseTests(unittest.TestCase):
             self.assertEqual(exe.read(6), b"PE\0\0\x64\x86")  # AMD64
             exe.seek(offset + 24 + 68)
             self.assertEqual(struct.unpack("<H", exe.read(2))[0], 2)  # WINDOWS_GUI
-        self.assertTrue((FOLDER / "LICENSES/Python.txt").is_file())
+        for name in ("Python.txt", "Microsoft-Runtime.txt", "PhotoPrivacy-MPL-2.0.txt", "Perl-Artistic.txt",
+                     "Perl-modules.txt", "GCC-Exception.txt", "GPL-3.0.txt", "MinGW-w64.txt", "Brotli.txt"):
+            self.assertTrue((FOLDER / "LICENSES" / name).stat().st_size, name)
+        # The reader keeps its arithmetic modules and leaves out only the optional GNU MP backend.
+        library = installed / "exiftool/exiftool_files/lib"
+        self.assertTrue((library / "Math/BigInt/Calc.pm").is_file())
+        self.assertFalse([path for path in library.rglob("GMP*")])
 
     def test_startup_explains_a_truncated_place_database(self):
         with tempfile.TemporaryDirectory() as tmp:

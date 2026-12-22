@@ -24,7 +24,7 @@ analysis = Analysis(
               "numpy", "matplotlib", "PySide6", "PyQt6", "IPython"],
     noarchive=False,
 )
-# The vendor Windows distribution is a separate, sealed Perl runtime. Do
+# The vendor Windows distribution is a separate Perl runtime. Do
 # not let Windows DLL search paths replace its libraries during analysis.
 exif_files = [
     (str(Path("exiftool") / path.relative_to(exiftool)), str(path), "DATA")

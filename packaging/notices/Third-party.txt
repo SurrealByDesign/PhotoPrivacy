@@ -26,8 +26,8 @@ Application runtime
 -------------------
 CPython 3.12.10 and standard library components use the Python Software
 Foundation and historical terms in Python.txt. This file also includes
-the Microsoft Distributable Code notice (Visual C++ runtime), libffi,
-bzip2 and other component terms. Supplemental credits appear below.
+the Microsoft Distributable Code notice, libffi, bzip2 and other component
+terms. Microsoft-Runtime.txt lists the conditions for Microsoft's code. Supplemental credits appear below.
 Tcl/Tk 8.6.15 uses the permissive terms in Tcl.txt and Tk.txt.
 SQLite 3.49.1 is public domain. The Python runtime includes the OpenSSL
 Project's libssl and libcrypto 3.0.16 under Apache 2.0 in OpenSSL.txt.
@@ -52,10 +52,31 @@ Perl-Artistic.txt and the original notices and source references in
   Licenses_Strawberry_Perl.zip contains upstream notices, including
   gcc-toolchain/gcc/COPYING3 and COPYING.RUNTIME for GNU runtimes,
   the MinGW-w64 and winpthreads notices, and component _INFO_ files.
-  Individual modules retain their respective terms.
+  Perl-modules.txt collects the notices of the individual modules,
+  including the RSA Data Security, Inc. MD5 Message-Digest Algorithm.
+  Brotli.txt and CC0.txt cover Brotli and the launcher.
 
-The portable package names the vendor launcher exiftool.exe.
-PhotoPrivacy's separate reader uses the bundled Perl interpreter.
+This is not a Standard Version of Perl or ExifTool. It differs from the
+ExifTool Windows package in three ways:
+
+  exiftool(-k).exe is renamed exiftool.exe.
+  The optional GNU MP arithmetic module is left out: Math/BigInt/GMP.pm
+  and GMP.xs.dll. Math::BigInt uses its built-in Calc library instead.
+  PhotoPrivacy's metadata_reader.exe loads the Perl interpreter itself.
+
+All other ExifTool and Perl files are unchanged. That Windows package is
+itself a selection of Strawberry Perl files with most module documentation
+removed. Source for ExifTool, Perl, the native modules and the Strawberry
+build recipe is in PhotoPrivacy-Reader-Source-1.0.0-rc8.zip, free of charge
+next to the application download:
+https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8
+Get the Standard Versions from the links below.
+
+libgcc and libstdc++ from GCC 8.3.0 are used under the GCC Runtime Library
+Exception in GCC-Exception.txt, with the GPL version 3 in GPL-3.0.txt.
+MinGW-w64.txt covers the MinGW-w64 startup code and winpthreads. The same
+notices apply to PhotoPrivacy's two native helpers, built with that GCC.
+https://ftp.gnu.org/gnu/gcc/gcc-8.3.0/
 https://github.com/exiftool/exiftool/tree/13.68
 https://exiftool.org/
 https://oliverbetz.de/pages/Artikel/ExifTool-for-Windows
@@ -75,7 +96,7 @@ https://www.geonames.org/
 https://creativecommons.org/licenses/by/4.0/
 
 Device-sources.md credits the ExifTool Meta Information Repository,
-GSMArena, Photography Blog, Wikimedia Commons and Google Play. The
+Wikimedia Commons and Google Play. The
 device catalog includes selected field observations and references.
 The sample photographs are excluded.
 

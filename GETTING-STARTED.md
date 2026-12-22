@@ -1,8 +1,8 @@
 # Your first copy
 
-[Build and start PhotoPrivacy](BUILDING.md) on Windows 11 x64. Press **F1** in the app for Help and About. To help test the app, try [the six tasks](BETA-TESTING.md) before reading further.
+[Download PhotoPrivacy](README.md#download) for Windows 11 x64, extract the ZIP and open **PhotoPrivacy.exe**. Press **F1** in the app for Help and About. To help test the app, try [the six tasks](BETA-TESTING.md) before reading further.
 
-The filenames below are examples. Use your own non-sensitive JPEG or PNG files. HEIC photos are not supported, so export them as JPEG first. Use a photo with camera and location tags for Lake.jpg, a captioned photo for Caption.jpg and a picture of invented addresses for Contacts.png. Put copies in a folder called Mixed for the batch exercise.
+The filenames below come from the [practice pictures](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc8/PhotoPrivacy-Practice-1.0.0-rc8.zip), which are fictional. Extract them into their own folder. You can also use copies of your own non-sensitive JPEG or PNG files. HEIC photos are not supported, so export them as JPEG first.
 
 1. In **Quick Clean**, open **Lake.jpg**. Leave the defaults on. Choose **Save clean copy**. Look for **Verified at save** and the new name, usually **photo-001.png** in a fresh folder.
 2. Choose **Compare before and after**. Then choose **Show in folder**. Reopen the numbered copy in **View & Edit**. Check that the original camera and location are gone. The picture should look the same.

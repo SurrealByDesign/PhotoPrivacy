@@ -8,11 +8,20 @@ Make a copy you can share without giving away where you took the photo. PhotoPri
 
 A photo can store more than you see. These extra details, called **metadata**, can include GPS coordinates, the phone or camera model, software, date and time, author information and even a small preview of the original picture.
 
+## Download
+
+**[Download PhotoPrivacy for Windows (ZIP)](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc8/PhotoPrivacy-Windows-x64-1.0.0-rc8.zip)** · [Release notes and checksum](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8)
+
+1. Download the Windows ZIP.
+2. Right-click it, choose **Extract All** and pick a folder.
+3. Open the extracted **PhotoPrivacy** folder and double-click **PhotoPrivacy.exe**.
+
+It is a portable app, so there is nothing to install. This public beta is not code-signed, and Windows may warn about an unknown publisher. Leave your security settings on, and compare the ZIP's SHA-256 with the one on the release page before deciding to run it. The [illustrated guide](GETTING-STARTED.md) walks through a first copy.
+
 ## Before you start
 
-- **Windows 11 x64**, version 1.0.0-rc7, public beta.
+- **Windows 11 x64**, version 1.0.0-rc8, public beta.
 - **JPEG and PNG photos only.** HEIC, the default format on many iPhones, is not supported yet. Export or share the photo as JPEG first.
-- **Build it yourself for now.** There is no ready-made download yet. [Build and run PhotoPrivacy](BUILDING.md), then follow the [illustrated guide](GETTING-STARTED.md).
 
 Keep your originals and look at each saved copy before you share it.
 
@@ -71,7 +80,7 @@ PhotoPrivacy is a Python and Tk desktop app with two small native Windows helper
 - **Exports are read back before you get them.** The app checks the file's structure, metadata and pixels. A copy that fails is not published.
 - **Covers hold across workspaces.** An earlier build could show a cover in one tab and export the uncovered picture from another. [How exports are verified](docs/export-verification.md) explains the defect, the fix and the checks that guard against it.
 - **It runs offline.** Metadata reading, place search and device presets all use local files.
-- **Regression tests drive the real interface.** They use generated photos and inspect the saved files. [Run the tests](TESTING.md).
+- **Regression tests drive the real interface.** They use generated photos and inspect the saved files. [Build from source](BUILDING.md) or [run the tests](TESTING.md).
 
 The [architecture notes](docs/architecture.md) map these steps to the code. PhotoPrivacy was developed with AI assistance, including implementation, debugging, test preparation and documentation.
 

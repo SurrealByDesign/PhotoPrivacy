@@ -1,11 +1,22 @@
-PhotoPrivacy 1.0.0-rc7
-Portable for Windows 11 x64
+PhotoPrivacy 1.0.0-rc8
+Portable public beta for Windows 11 x64
 
 GET STARTED
 Right-click the ZIP in File Explorer and choose Extract All. Open the
 extracted PhotoPrivacy folder and double-click PhotoPrivacy.exe. Keep the
 whole folder together if you move it to another drive. Python, an internet
 connection and administrator access are unnecessary.
+
+IF WINDOWS SHOWS A WARNING
+This beta has no code-signing certificate, so Windows may say "Windows
+protected your PC" or show an unknown publisher. That means Windows does
+not recognize the file. It does not say whether the file is safe. Leave
+your security settings on. Check that you downloaded the ZIP from
+https://github.com/SurrealByDesign/PhotoPrivacy/releases and that its
+SHA-256 matches the one published there. If it matches and you choose to
+trust it, select More info, then Run anyway. If your antivirus reports a
+specific threat, do not run the app. Report it as described in SECURITY.md
+on the project page.
 
 CLEAN A PHOTO
 In Quick Clean, drop a still PNG or JPEG and choose Save clean copy.
@@ -112,7 +123,7 @@ IF SOMETHING GOES WRONG
 If files appear missing, close the app and extract the entire ZIP again
 into a new folder. Running the EXE from inside the ZIP or moving only
 the EXE can leave required files behind. Use a local folder on which your
-account can read and run applications. This release candidate is unsigned.
+account can read and run applications.
 On a managed PC, follow your organization's software approval process.
 For failed saves, choose a folder you can write to, check free space and
 read the individual result. Animated or unsupported images may be refused.
@@ -120,7 +131,11 @@ read the individual result. Animated or unsupported images may be refused.
 ABOUT AND REMOVAL
 Press F1 or choose the question mark, then About PhotoPrivacy, for the
 version and acknowledgments.
-The LICENSES folder contains third-party notices and catalog attribution.
+PhotoPrivacy's own source code is available under the Mozilla Public
+License 2.0 at no charge:
+https://github.com/SurrealByDesign/PhotoPrivacy/tree/v1.0.0-rc8
+The LICENSES folder contains third-party notices, catalog attribution and
+the conditions for the included Microsoft runtime code.
 To remove the app, close it and delete its extracted application folder.
 To remove appearance preferences too, open %LOCALAPPDATA%\PhotoPrivacy in
 File Explorer and delete appearance.json. Keep any exported photos you want.
