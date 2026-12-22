@@ -18,7 +18,7 @@ Open [GitHub Issues](https://github.com/SurrealByDesign/PhotoPrivacy/issues) and
 | Choose | For |
 | --- | --- |
 | Bug report | Something went wrong after launch |
-| Installation or startup problem | Trouble downloading, extracting or opening the app |
+| Installation or startup problem | Trouble building, setting up or opening the app |
 | User interface feedback | Wording, layout, keyboard use or readability |
 | Feature request | A task you wish you could do |
 | Compatibility report | Results on a Windows setup, including a successful first run |

@@ -4,50 +4,79 @@ Make a copy you can share without giving away where you took the photo. PhotoPri
 
 ![Quick Clean showing the camera and location recorded in a fictional lake photo](images/quick-clean.png)
 
-A photo can store more than you see. These extra details, called **metadata**, can include GPS coordinates, the phone manufacturer, camera model, recorded software, date and time, author information and even a small preview of the original picture.
+A photo can store more than you see. These extra details, called **metadata**, can include GPS coordinates, the phone or camera model, software, date and time, author information and even a small preview of the original picture.
 
-## Start here
+## Before you start
 
-**Windows 11 x64 · 1.0.0-rc7 · Public Beta**
+- **Windows 11 x64**, version 1.0.0-rc7, public beta.
+- **JPEG and PNG photos only.** HEIC, the default format on many iPhones, is not supported yet. Export or share the photo as JPEG first.
+- **Build it yourself for now.** There is no ready-made download yet. [Build and run PhotoPrivacy](BUILDING.md), then follow the [illustrated guide](GETTING-STARTED.md).
 
-PhotoPrivacy is currently in beta. Feedback and bug reports are welcome. Always review exported images before sharing them, and keep your original files.
+Keep your originals and look at each saved copy before you share it.
 
-This is a source-only beta. No Windows executable or portable ZIP has been published. [Build and run PhotoPrivacy](BUILDING.md) or [see the illustrated guide](GETTING-STARTED.md). The public build includes [one device preset](catalog/device-sources.md). You can enter other camera details manually.
+## Four workspaces
 
-## Choose a workspace
+| Workspace | Use it to |
+| --- | --- |
+| **Quick Clean** | Remove hidden details from one photo or a few |
+| **View & Edit** | See what a photo records, then keep, change or remove individual details |
+| **Redact & Clean** | Crop, rotate or cover part of the picture |
+| **Batch Clean** | Clean a whole folder |
 
 ### Quick Clean
 
-Drop a JPEG or PNG onto the window or choose **Open photos**. Check which details were detected, then choose **Save clean copy**. By default you get a numbered PNG beside the original. Open the saved copy from the result and check the filename before sharing.
+Drop a photo onto the window or choose **Open photos**. Check what was detected, then choose **Save clean copy**. You get a new, numbered PNG beside the original.
 
 ### View & Edit
 
-See what the file actually records. Search **All metadata** for a name, field or value. To keep a caption but remove GPS, choose **Edit metadata**, remove the location and check **Fields to save**. You can also change recorded device details, dates and places. Review omissions and additions before choosing **Save edited copy**. A nearby place is an estimate.
+Search **All metadata** for a name, field or value. To keep a caption but remove GPS, choose **Edit metadata**, remove the location and check **Fields to save**. You can also fill in device, software, lens and place details from the offline catalogs. Then choose **Save edited copy**.
 
 ### Redact & Clean
 
 ![Two fictional email addresses covered with solid rectangles](images/redact-clean.png)
 
-Crop or rotate the picture. Use a solid rectangle or brush to cover private text with room around the edges. Choose **Apply** after each selection. Blur softens an image and may leave clues or readable letters. Use a solid cover for secrets.
-
-Review at 100%, then save and reopen the flattened copy. Applied picture edits follow the same original across tabs in this session. Finish or cancel pending edits before saving. Resetting the image can uncover details. Earlier copies and other files with the same picture keep their own pixels.
+Cover private text with a solid rectangle or brush, leaving room around the edges, and choose **Apply**. Use solid covers for secrets. Blurred text can sometimes still be read. Applied covers follow the photo when you switch tabs. **Reset image** uncovers it again.
 
 ### Batch Clean
 
-Select multiple photos or a folder, include subfolders if needed and choose a separate destination. You can randomize filenames. For test images you can also randomize metadata using synthetic values such as dates and locations. Those values are invented and labeled as synthetic. Leave that option off to remove details. Check individual rows for skips or errors.
+Choose photos or a folder and a separate destination. Check the results for skipped or failed files. Covers you draw on one file do not apply to other copies of the same picture.
 
-## Choose the copy to send
+## Removing details or replacing them
 
-**PNG** keeps the composed pixels exactly. **JPG** and **JPEG** are the same format with different extensions. Quality runs from 1 to 100 and starts at 95. Even 100 can change pixels, especially along a cover. **Match original** chooses the input format. Stick with PNG for text and exact edges.
+**Removing is the default.** A clean copy leaves out the original metadata, including embedded thumbnails. Only basics such as the image dimensions remain.
 
-A normal clean copy drops inherited metadata, including embedded thumbnails. Basic image information such as dimensions remains. Selective edits can retain details. **Verified at save** describes the file the app checked at that moment. Only you can tell whether you covered the right face, sign or reflection. Cleaning cannot guarantee anonymity or hide every sign of editing.
+Two options are off until you choose them:
 
-[Privacy and local traces](PRIVACY.md) · [File limits](KNOWN-LIMITATIONS.md) · [Changes](CHANGELOG.md)
+- **Randomize filenames** gives each copy a random name. Original names and numbered sequences can hint at when photos were taken or which ones belong together.
+- **Randomize metadata (synthetic)** removes the original details, then adds invented ones such as a device, date or place. It is meant for sample files and for testing software that expects metadata. The copy is labeled as synthetic.
 
-## Inspect, report or contribute
+Synthetic metadata does not make a photo anonymous, and it is not evidence of where, when or how a photo was made. To share a photo privately, leave it off.
 
-Start with [how exports are verified](docs/export-verification.md), the [architecture](docs/architecture.md) or the [source for RC7](SOURCE-ACCESS.md). [Build locally](BUILDING.md) and [run the tests](TESTING.md).
+## Choosing a format
 
-For an ordinary problem, open [GitHub Issues](https://github.com/SurrealByDesign/PhotoPrivacy/issues) and choose **New issue** and use a fictional example. Keep photos, paths and metadata out of reports. For a possible privacy or security failure, [report privately](SECURITY.md). [Feedback guide](FEEDBACK.md) · [Contributing](CONTRIBUTING.md)
+**PNG** keeps the pixels exactly and is best for text and covered areas. **JPG** and **JPEG** are the same format and make smaller files, but compression can change colors, especially along the edge of a cover. **Match original** uses the input format.
 
-[PhotoPrivacy](https://github.com/SurrealByDesign/PhotoPrivacy) by [SurrealByDesign](https://github.com/SurrealByDesign). Original source is licensed under [MPL-2.0](LICENSE). [Data and credits](docs/DATA.md), [artwork](native/ICON-LICENSE.txt) and [third-party components](THIRD-PARTY-NOTICES.md) have separate terms.
+## What it cannot do
+
+**Verified at save** means the app checked that file as it was saved. It cannot tell whether you covered the right face, sign or reflection. Removing metadata does not guarantee anonymity or hide every sign of editing. Read [privacy and local traces](PRIVACY.md) and the [file limits](KNOWN-LIMITATIONS.md).
+
+## How it is built
+
+PhotoPrivacy is a Python and Tk desktop app with two small native Windows helpers.
+
+- **Originals are never overwritten.** Each copy is written to a temporary file, checked, then renamed to an unused name.
+- **Changed files are caught.** Each source is tied to a SHA-256 of the bytes you opened. If the file is replaced during editing or saving, that copy stops.
+- **Exports are read back before you get them.** The app checks the file's structure, metadata and pixels. A copy that fails is not published.
+- **Covers hold across workspaces.** An earlier build could show a cover in one tab and export the uncovered picture from another. [How exports are verified](docs/export-verification.md) explains the defect, the fix and the checks that guard against it.
+- **It runs offline.** Metadata reading, place search and device presets all use local files.
+- **Regression tests drive the real interface.** They use generated photos and inspect the saved files. [Run the tests](TESTING.md).
+
+The [architecture notes](docs/architecture.md) map these steps to the code. PhotoPrivacy was developed with AI assistance, including implementation, debugging, test preparation and documentation.
+
+## Help and contributing
+
+For an ordinary problem, open a [GitHub issue](https://github.com/SurrealByDesign/PhotoPrivacy/issues) using a fictional example. Keep real photos, paths and metadata out of it. [Report privacy or security problems privately](SECURITY.md).
+
+[Feedback](FEEDBACK.md) · [Contributing](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
+
+PhotoPrivacy by [SurrealByDesign](https://github.com/SurrealByDesign). Original source is licensed under [MPL-2.0](LICENSE). [Data](docs/DATA.md), [artwork](native/ICON-LICENSE.txt) and [third-party components](THIRD-PARTY-NOTICES.md) have separate terms.

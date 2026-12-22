@@ -2,9 +2,9 @@
 
 Participation and feedback are voluntary. Stop at any time. Keep your originals separate and use the fictional pictures. PhotoPrivacy code is [open source](LICENSE). Participation adds no restrictions on modification or redistribution under the applicable licenses.
 
-[Build the app](BUILDING.md) and prepare [fictional examples](GETTING-STARTED.md) before you begin. The practice pack is not published. Use a JPEG without metadata for Clean.jpg.
+[Build the app](BUILDING.md) and prepare [fictional examples](GETTING-STARTED.md) before you begin. Use a JPEG without metadata for Clean.jpg.
 
-Try each task **before looking up how to do it**. Skip the README tips, the illustrated guide until you have tried. We are testing the instructions and the app. Getting stuck is useful feedback.
+Try each task **before looking up how to do it**. Leave the illustrated guide until afterward. We are testing the instructions and the app. Getting stuck is useful feedback.
 
 Keep notes by hand. For each task, mark **alone / with help / stuck**. Jot down your first click, any wrong turn and the word that made you pause. Give yourself about a minute before asking for help. No recording or uploads.
 

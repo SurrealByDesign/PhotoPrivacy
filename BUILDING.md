@@ -18,7 +18,7 @@ Start-PhotoPrivacy.cmd
 
 The input tool reads the [wheel lock](packaging/requirements-win-x64.txt) and selects each wheel by SHA-256 using PyPI metadata. It also checks [ExifTool for Windows](https://sourceforge.net/projects/exiftool/files/exiftool-13.68_64.zip/download). For an offline build transfer your own verified `vendor` and `packaging/wheels` folders and start at the offline check. Never change a digest to work around a failure. Check the version and restore the original input in a new checkout.
 
-[Native build notes](native/README.md) describe the two local helpers. Setup installs Pillow and unpacks the separate reader runtime in `.venv`. The geographic build uses the included [snapshot](catalog/places-source/README.md). Expect 241,894 rows. The [public device catalog](catalog/device-sources.md) includes one preset and needs no download. The full RC7 catalog is omitted because redistribution rights for some sources are unclear. No additional catalog is needed to build or run the app.
+[Native build notes](native/README.md) describe the two local helpers. Setup installs Pillow and unpacks the separate reader runtime in `.venv`. The geographic build uses the included [snapshot](catalog/places-source/README.md). Expect 241,894 rows. The [device catalog](catalog/device-sources.md) is included and needs no download or build step.
 
 ## Local portable build
 
@@ -32,4 +32,8 @@ certutil.exe -hashfile releases\1.0.0-rc7\PhotoPrivacy-Windows-x64-1.0.0-rc7.zip
 
 The builder creates a separate environment, checks dependency, helper and catalog hashes, freezes a one-folder program and verifies each ZIP member. The build pins timestamps and hash seed. The audit checks resources, paths, inventory and the ExifTool payload. Use `Build-Portable.cmd --release-root rebuild` for a separate output tree. Different compilers or SQLite versions can produce different bytes. Investigate mismatches before using a result.
 
-The output differs from the original RC7 package because of the [catalog change](SOURCE-ACCESS.md). It does not include the separate source and licensing materials. Keep local builds private pending distribution review. [Run the tests](TESTING.md).
+This builds the current source, so it will not match earlier RC7 packages byte for byte. It does not include the separate source and licensing materials that redistribution requires. Use it on your own computer. [Run the tests](TESTING.md).
+
+## Sharing modified versions
+
+You may use, inspect, modify and redistribute the covered source under [MPL-2.0](LICENSE). Keep notices, and make covered source, including your changes to covered files, available when distributing executable versions. Tell recipients how to get that source promptly, at no more than the cost of distribution. Do not restrict their MPL rights. Other files and dependencies retain [their own terms](THIRD-PARTY-NOTICES.md), so the application source alone does not meet every obligation for a binary.
