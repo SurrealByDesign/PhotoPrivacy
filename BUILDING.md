@@ -32,7 +32,7 @@ certutil.exe -hashfile releases\1.0.0-rc8\PhotoPrivacy-Windows-x64-1.0.0-rc8.zip
 
 The builder creates a separate environment, checks dependency, helper and catalog hashes, freezes a one-folder program and verifies each ZIP member. The build pins timestamps and hash seed. The audit checks resources, paths, inventory and the ExifTool payload. Use `Build-Portable.cmd --release-root rebuild` for a separate output tree. Different compilers or SQLite versions can produce different bytes. Investigate mismatches before using a result.
 
-A build from the release tag with the tools above should match the published SHA-256. If you share a package, include the reader source archive from the release page, or your own equivalent, and keep the `LICENSES` folder. [Run the tests](TESTING.md).
+On Windows 11, a build from the release tag with the tools above should match the published SHA-256. On other Windows versions the ZIP can contain additional system runtime files. If you share a package, include the reader source archive from the release page, or your own equivalent, and keep the `LICENSES` folder. [Run the tests](TESTING.md).
 
 ## Sharing modified versions
 
