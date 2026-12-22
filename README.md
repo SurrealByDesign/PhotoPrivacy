@@ -1,5 +1,7 @@
 # PhotoPrivacy
 
+[![Windows checks](https://github.com/SurrealByDesign/PhotoPrivacy/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/SurrealByDesign/PhotoPrivacy/actions/workflows/windows.yml)
+
 Make a copy you can share without giving away where you took the photo. PhotoPrivacy is a free, open-source Windows app that removes hidden details and lets you cover private parts of the picture. It works offline and leaves the original file in place.
 
 ![Quick Clean showing the camera and location recorded in a fictional lake photo](images/quick-clean.png)
