@@ -6,12 +6,18 @@ Input and pixels stay in memory. Nothing is installed, downloaded or written to 
 
 from contextlib import contextmanager
 import ctypes as c
-from uuid import UUID
+import struct
 
-BGRX = UUID("6fddc324-4e03-4bfe-b185-3d77768dc90e")
-HDR10 = UUID("9c215c5d-1acc-4f0e-a4bc-70fb3ae8fd28")  # 10 bits each, red in the lowest bits
-_FACTORY = UUID("cacaf262-9370-4615-a13b-9f5539da4c0a"), UUID("ec5ec8a9-c395-4314-9c77-54d7a935ff70")
-_TRANSFORM = UUID("3b16811b-6a43-4ec9-b713-3d5a0c13b940")
+
+def _guid(text):
+    a, b, d, *rest = text.split("-")
+    return struct.pack("<IHH", int(a, 16), int(b, 16), int(d, 16)) + bytes.fromhex("".join(rest))
+
+
+BGRX = _guid("6fddc324-4e03-4bfe-b185-3d77768dc90e")
+HDR10 = _guid("9c215c5d-1acc-4f0e-a4bc-70fb3ae8fd28")  # 10 bits each, red in the lowest bits
+_FACTORY = _guid("cacaf262-9370-4615-a13b-9f5539da4c0a"), _guid("ec5ec8a9-c395-4314-9c77-54d7a935ff70")
+_TRANSFORM = _guid("3b16811b-6a43-4ec9-b713-3d5a0c13b940")
 _CHANGED_MODE = -2147417850
 
 
@@ -28,11 +34,7 @@ class _Guid(c.Structure):
 
     @classmethod
     def of(cls, value):
-        return cls((c.c_ubyte*16)(*value.bytes_le))
-
-    @property
-    def value(self):
-        return UUID(bytes_le=bytes(self.raw))
+        return cls.from_buffer_copy(value)
 
 
 _OUT, _GUID, _UINT = c.POINTER(c.c_void_p), c.POINTER(_Guid), c.POINTER(c.c_uint)
@@ -106,13 +108,13 @@ def decode(data, layout, bytes_each, size):
         stride = width.value*bytes_each
         pixels = bytearray(stride*height.value)
         target = (c.c_char*len(pixels)).from_buffer(pixels)
-        if kind.value == layout:
+        if bytes(kind) == layout:
             com.call(frame, 7, (c.c_void_p, c.c_uint, c.c_uint, c.c_void_p), None, stride, len(pixels), target)
             return pixels
         transform = com.make(frame, 0, (_GUID,), _Guid.of(_TRANSFORM))
         kind = _Guid.of(layout)
         com.call(transform, 5, (_GUID,), c.byref(kind))
-        if kind.value != layout:
+        if bytes(kind) != layout:
             raise DecodeError("Windows offered no supported pixel layout")
         com.call(transform, 3, (c.c_void_p, c.c_uint, c.c_uint, _GUID, c.c_int, c.c_uint, c.c_uint, c.c_void_p),
                  None, *size, c.byref(kind), 0, stride, len(pixels), target)
