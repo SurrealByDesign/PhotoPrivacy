@@ -252,7 +252,7 @@ class Viewer:
         self.summary_page.rowconfigure(0, weight=1)
         self.photo = photo_panel(self.summary_page, self.jobs)
         self.photo.grid(row=0, column=0, sticky="nsew", padx=(0, 8))
-        self.photo.message = "Open or drop a JPEG or PNG to inspect it locally."
+        self.photo.message = "Open or drop a JPEG, PNG or HEIC to inspect it locally."
         self.info = scrolling_panel(self.summary_page)
         self.info.grid(row=0, column=1, sticky="nsew")
         self.expanded_groups = {"Camera and device", "Location"}
@@ -323,6 +323,7 @@ class Viewer:
             msg = snap.blocked or snap.warning
             if self.view == "Edit metadata" and not snap.strict and not snap.blocked:
                 msg = msg or "Only proposed fields will be written. Other tags are dropped and JPEG output is re-encoded."
+            msg = " ".join(filter(None, (msg, snap.omitted)))
             notice = self.visual_notice()
             if notice:
                 msg = " · ".join(filter(None, (notice, msg)))
@@ -458,6 +459,8 @@ def comparison_window(parent, snap, fields, *, output=None, confirm=False, inspe
     warning = snap.warning or (output.warning if output else "")
     if warning:
         label(bar, warning[:280], wraplength=wrap, foreground=palette(win).danger).pack(anchor="w")
+    if snap.omitted:
+        label(bar, snap.omitted, "Muted.Panel.TLabel", wraplength=wrap).pack(anchor="w")
     if not output:
         label(bar, "Only proposed fields are written. Read-only source tags cannot be selectively retained."
               + (" JPEG output will be re-encoded." if not snap.strict else "")

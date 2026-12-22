@@ -3,8 +3,9 @@
 | Situation | What to expect |
 | --- | --- |
 | Windows | This unsigned beta targets Windows 11 x64. Other systems are outside this test. Managed devices may block it. |
-| Input files | Use still JPEG or PNG files up to 60 megapixels. HEIC, RAW, animated images and 16-bit PNG are not supported. Export an iPhone HEIC photo as JPEG first. A damaged file or unsupported color information can prevent processing. |
+| Input files | Use still JPEG, PNG or HEIC/HEIF files up to 60 megapixels. RAW, AVIF, animated images and 16-bit PNG are not supported. A damaged file or unsupported color information can prevent processing. |
 | Picture quality | Output is opaque 8-bit RGB. Transparency becomes white. Color conversion can change appearance. Supported iPhone HDR JPEGs use the standard picture and lose the extra HDR information. JPEG compression can change colors around a cover. |
+| HEIC photos | Copies are PNG or JPEG, never HEIC. Only the main picture is saved. HDR information, depth maps, Live Photo video and other pictures are left out. HDR photos are converted to standard range, so bright areas can look different from the phone's display. |
 | Inspection | A partial read cannot establish that information is absent. Pasting a picture gives the app pixels only. Open the file itself to inspect its tags. Place suggestions are approximate. Device presets cover [selected models](catalog/device-sources.md). |
 | Selective edits | Only supported fields in the proposed copy are saved. Check what will be omitted. Editing a JPEG can require fresh compression. The edited copy goes beside the source, so that folder must allow writing. |
 | Switching tabs | Applied picture edits follow the same original in the current session. Metadata drafts stay in View & Edit. Finish or cancel pending picture edits before saving. Resetting can uncover hidden details. Closing loses unsaved edits. Earlier exports stay unchanged. |

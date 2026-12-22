@@ -61,7 +61,7 @@ class ExportSettings(ttk.Button):
 class _SettingsDialog(tk.Toplevel):
     def __init__(self, button):
         from metadata_workspace import ScrollingPanel
-        from photos import output_extension
+        from photos import is_heic_file, output_extension
 
         owner = button.winfo_toplevel()
         super().__init__(owner, name="output_settings")
@@ -81,6 +81,7 @@ class _SettingsDialog(tk.Toplevel):
                 self.source_extension = output_extension(FORMATS[-1], button.source)
             except (OSError, ValueError):
                 pass
+        self.source_heic = bool(button.source) and is_heic_file(button.source)
         self.source_jpeg = (self.source_extension or "").lower() in (".jpg", ".jpeg")
         self.format = tk.StringVar(self, initial.output_format)
         self.quality = tk.StringVar(self, str(initial.quality))
@@ -153,6 +154,7 @@ class _SettingsDialog(tk.Toplevel):
         self.format_box.grid(row=0, column=1, sticky="ew")
         self.format_box.control_label = "Output format"
         self.keep = ttk.Checkbutton(top, text="Keep existing JPEG encoding", variable=self.preserve_jpeg)
+        self.heic_note = self.label(top, "HEIC photos save as JPEG. HEIC files are not written.", "Muted.Panel.TLabel")
         self.jpeg = ttk.Frame(self.form, style="Panel.TFrame")
         self.jpeg.columnconfigure(1, weight=1)
         self.label(self.jpeg, "Quality").grid(row=0, column=0, sticky="w", padx=(0, 10))
@@ -247,7 +249,11 @@ class _SettingsDialog(tk.Toplevel):
         fmt = self.format.get()
         jpeg = fmt in ("JPEG", "JPG") or (fmt == FORMATS[-1] and
                                           (self.mode != "edit" or self.source_jpeg))
-        keep = self.mode == "edit" and self.source_jpeg and jpeg and getattr(self.button, "allow_reuse", True)
+        if fmt == FORMATS[-1] and (self.source_heic or self.mode == "batch"):
+            self.heic_note.grid(row=2, column=0, columnspan=2, sticky="w", pady=(6, 0))
+        else:
+            self.heic_note.grid_remove()
+        keep = self.mode == "edit" and self.source_jpeg and not self.source_heic and jpeg and getattr(self.button, "allow_reuse", True)
         if keep:
             self.keep.grid(row=1, column=0, columnspan=2, sticky="w", pady=(7, 0))
         else:

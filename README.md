@@ -10,7 +10,7 @@ A photo can store more than you see. These extra details, called **metadata**, c
 
 ## Download
 
-**[Download PhotoPrivacy for Windows (ZIP)](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc8/PhotoPrivacy-Windows-x64-1.0.0-rc8.zip)** · [Release notes and checksum](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8)
+**[Download PhotoPrivacy for Windows (ZIP)](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc9/PhotoPrivacy-Windows-x64-1.0.0-rc9.zip)** · [Release notes and checksum](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc9)
 
 1. Download the Windows ZIP.
 2. Right-click it, choose **Extract All** and pick a folder.
@@ -20,8 +20,9 @@ It is a portable app, so there is nothing to install. This public beta is not co
 
 ## Before you start
 
-- **Windows 11 x64**, version 1.0.0-rc8, public beta.
-- **JPEG and PNG photos only.** HEIC, the default format on many iPhones, is not supported yet. Export or share the photo as JPEG first.
+- **Windows 11 x64**, version 1.0.0-rc9, public beta.
+- **Opens JPEG, PNG and HEIC photos**, including the default format on many iPhones. Saves PNG or JPEG.
+- **HEIC copies hold only the main picture**, in standard range. HDR information, depth maps and extra pictures are left out, and the app tells you when that applies.
 
 Keep your originals and look at each saved copy before you share it.
 
@@ -65,7 +66,7 @@ Synthetic metadata does not make a photo anonymous, and it is not evidence of wh
 
 ## Choosing a format
 
-**PNG** keeps the pixels exactly and is best for text and covered areas. **JPG** and **JPEG** are the same format and make smaller files, but compression can change colors, especially along the edge of a cover. **Match original** uses the input format.
+**PNG** keeps the pixels exactly and is best for text and covered areas. **JPG** and **JPEG** are the same format and make smaller files, but compression can change colors, especially along the edge of a cover. **Match original** uses the input format, except that HEIC photos save as JPEG. PhotoPrivacy does not write HEIC.
 
 ## What it cannot do
 

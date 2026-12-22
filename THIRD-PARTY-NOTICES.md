@@ -8,9 +8,13 @@
 
 **GNU libraries.** The Perl runtime and both native helpers use GCC 8.3.0 runtime code under the [runtime exception](licenses/GCC-Exception.txt) to the [GPL](licenses/GPL-3.0.txt), with [MinGW-w64 and winpthreads](packaging/notices/MinGW-w64.txt) code under permissive terms. The packaged reader leaves out the optional GNU MP module.
 
-**Source for the metadata reader.** Each release provides ExifTool, Perl and module source as a separate download beside the application ZIP. See [the release](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8).
+**HEIC decoder.** [pillow-heif](https://github.com/bigcat88/pillow_heif) 1.9.0 uses the BSD 3-Clause license. [libheif](https://github.com/strukturag/libheif) 1.23.7 and [libde265](https://github.com/strukturag/libde265) 1.1.3 use the [LGPL, version 3 or later](licenses/LGPL-3.0.txt). [The build script](tools/build_heif.py) compiles the unmodified source without any HEVC encoder. The two libraries stay separate files, so you can replace them. Each release provides their source beside the application ZIP. See the [decoder notices](packaging/notices/HEIC-decoder.txt).
 
-PhotoPrivacy 1.0.0-rc8 includes software and data from other authors. Their own terms apply independently. Keep the extracted application folder intact. The files below are inside its **LICENSES** folder unless otherwise noted. You can also open **Help → About PhotoPrivacy**.
+**HEVC patents.** HEIC photos use HEVC compression, which is covered by patents in some countries. The software licenses above do not include licenses to those patents, and PhotoPrivacy does not provide any. Companies that redistribute or sell the app should check whether they need one.
+
+**Source for the metadata reader.** Each release provides ExifTool, Perl and module source as a separate download beside the application ZIP. See [the release](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc9).
+
+PhotoPrivacy 1.0.0-rc9 includes software and data from other authors. Their own terms apply independently. Keep the extracted application folder intact. The files below are inside its **LICENSES** folder unless otherwise noted. You can also open **Help → About PhotoPrivacy**.
 
 ## Local place and device information
 
@@ -24,7 +28,7 @@ This software is based in part on the work of the Independent JPEG Group.
 Portions of this software are copyright © 2026 The FreeType Project
 (https://freetype.org). All rights reserved.
 
-Pillow 13.0.0 includes the Python Imaging Library. `Pillow.txt` contains the imaging and codec notices, including libjpeg-turbo, FreeType, HarfBuzz, Little CMS, Brotli, libpng, OpenJPEG, TIFF, XZ and zlib-ng. Included credits also cover optional components. PhotoPrivacy opens still JPEG and PNG images.
+Pillow 13.0.0 includes the Python Imaging Library. `Pillow.txt` contains the imaging and codec notices, including libjpeg-turbo, FreeType, HarfBuzz, Little CMS, Brotli, libpng, OpenJPEG, TIFF, XZ and zlib-ng. Included credits also cover optional components. PhotoPrivacy uses it for still JPEG and PNG images.
 
 ```
 The Python Imaging Library (PIL) is

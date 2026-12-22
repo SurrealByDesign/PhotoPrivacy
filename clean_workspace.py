@@ -16,7 +16,7 @@ from control_labels import update_label
 from editor_surface import EditorPreview
 from export_settings import ExportSettings
 from fields import PhotoError
-from photos import SourceBinding, SOURCE_UNAVAILABLE, output_extension, render_photo, save_copy
+from photos import SourceBinding, SOURCE_UNAVAILABLE, output_extension, render_photo, save_copy, source_note
 from privacy_review import Receipt, file_signature, review_sections, source_report
 from ui_common import confirm_discard, display_scale, tooltip, unsaved_choice
 from ui_text import fit_text
@@ -47,6 +47,7 @@ class CleanTab(ttk.Frame):
         self.checks = {}
         self.pending_checks = {}
         self.failed = {}
+        self.notes = {}
         self.save_summary = ""
         self.report = self.review_digest = self.review_signature = None
         self.review_request = 0
@@ -180,7 +181,7 @@ class CleanTab(ttk.Frame):
         self.empty_symbol.pack(pady=(0, 14))
         self.empty_title = tk.Label(self.empty_contents, text="Drop photos here", font=("Segoe UI Semibold", 21))
         self.empty_title.pack()
-        self.empty_hint = tk.Label(self.empty_contents, text="JPEG and PNG   ·   Processed on this device",
+        self.empty_hint = tk.Label(self.empty_contents, text="JPEG, PNG and HEIC   ·   Processed on this device",
                                    font=("Segoe UI", 10))
         self.empty_hint.pack(pady=(7, 16))
         self.empty_open = ttk.Button(self.empty_contents, text="Open photos…", style="Primary.TButton",
@@ -430,7 +431,9 @@ class CleanTab(ttk.Frame):
                               image=button_icon(self, "back" if p.reviewing else "review", c.text, 17))
         update_label(self.save)
         update_label(self.review)
-        self.view_status.set(f"{p.path.name}   ·   {p.image.width:,} × {p.image.height:,} px" if p.path and p.image else "")
+        self.view_status.set(f"{p.path.name}   ·   {p.image.width:,} × {p.image.height:,} px"
+                             + (f"   ·   {self.notes[p.path]}" if self.notes.get(p.path) else "")
+                             if p.path and p.image else "")
         status = self.status.get()
         receipt = self.receipts.get(p.path)
         notice = self.receipt_notice(p.path)
@@ -590,7 +593,7 @@ class CleanTab(ttk.Frame):
 
     def select_photos(self, *, append=False):
         names = filedialog.askopenfilenames(parent=self, title="Add photos" if append else "Open photos",
-            filetypes=[("Photos", "*.jpg *.jpeg *.png"), ("All files", "*.*")])
+            filetypes=[("Photos", "*.jpg *.jpeg *.png *.heic *.heif"), ("All files", "*.*")])
         if names:
             self.open_paths(names, append=append)
 
@@ -699,7 +702,7 @@ class CleanTab(ttk.Frame):
         self.paths = paths
         self.preview.retain(self.paths)
         self.save_summary = ""
-        for mapping in (self.receipts, self.pending_checks, self.failed, self.checks, self.sources):
+        for mapping in (self.receipts, self.pending_checks, self.failed, self.checks, self.sources, self.notes):
             for path in mapping.keys() - set(paths):
                 del mapping[path]
         added = []
@@ -806,7 +809,9 @@ class CleanTab(ttk.Frame):
             # Rapid batch switching should require at most one source decode at a time.
             with self.decode_lock:
                 if generation == self.selection_id:
-                    return prepare(render_photo(path, binding=binding))
+                    image = render_photo(path, binding=binding)
+                    self.notes[path] = source_note(path, binding=binding)
+                    return prepare(image)
         self.preview_job = self.jobs.run(decode_selected, ready, lambda msg: ready(None, msg))
 
     def choose_folder(self):
@@ -952,13 +957,13 @@ class CleanTab(ttk.Frame):
         try:
             jpeg = output_extension(options.output_format, p.path).lower() in (".jpg", ".jpeg")
         except (PhotoError, OSError):
-            jpeg = p.path.suffix.lower() in (".jpg", ".jpeg")
+            jpeg = p.path.suffix.lower() in (".jpg", ".jpeg", ".heic", ".heif")
         sections = review_sections(self.report, p.image.size, ops, receipt, self.review_error, self.review_failure,
                                    jpeg=jpeg, synthetic=options.synthetic)
         self.review_text.set("\n".join(key+"\n"+value for key, value in sections))
         self.review_panel.show(sections, receipt, report=self.report,
                                failure=self.review_failure, running=self.busy, jpeg=jpeg, synthetic=options.synthetic,
-                               notice=notice)
+                               notice=notice or self.notes.get(p.path, ""))
 
     def export_changed(self):
         self.save_summary = ""

@@ -43,7 +43,7 @@ class QuickTab(VisualPreview, ttk.Frame):
         self.symbol = label(self.center, "")
         self.symbol.pack(pady=(0,10))
         label(self.center, "Drop photos here", "Wordmark.TLabel").pack()
-        label(self.center, "JPEG or PNG   ·   Drop a folder for Batch Clean",
+        label(self.center, "JPEG, PNG or HEIC   ·   Drop a folder for Batch Clean",
               "Muted.Panel.TLabel").pack(pady=(5,17))
         self.open_button = ttk.Button(self.center, text="Open photos…", command=self.choose,
                                       style="Primary.TButton", compound="left")
@@ -103,7 +103,7 @@ class QuickTab(VisualPreview, ttk.Frame):
         if self.busy:
             return
         names = filedialog.askopenfilenames(parent=self, title="Open photos",
-                                             filetypes=[("JPEG and PNG", "*.png *.jpg *.jpeg"), ("All files","*.*")])
+                                             filetypes=[("JPEG, PNG and HEIC", "*.png *.jpg *.jpeg *.heic *.heif"), ("All files","*.*")])
         if names:
             self.open_paths(names)
 
@@ -245,6 +245,8 @@ class QuickTab(VisualPreview, ttk.Frame):
         size = f"  ·  {units}" if not getattr(self.path,"memory",False) else ""
         prefix = "Source · " if self.revision.plan else ""
         line(f"{prefix}{snap.format}  ·  {snap.dimensions}{size}", "Muted.Panel.TLabel")
+        if snap.omitted:
+            line(snap.omitted, "Muted.Panel.TLabel")
         divide()
         toggle("Detected in source", "expanded")
         if snap.warning:
@@ -262,7 +264,7 @@ class QuickTab(VisualPreview, ttk.Frame):
         divide()
         line("Clean copy", "Section.TLabel")
         fmt = self.fmt.get()
-        line((fmt if not fmt.startswith("Match") else "Match original · "+snap.format)
+        line((fmt if not fmt.startswith("Match") else "Match original · "+snap.match_format+(" (HEIC is not written)" if snap.is_heic else ""))
              + ("   ·   Random name" if self.random.get() else "   ·   Next available name"))
         clipped(box, str(self.destination() or "Choose a destination when saving"), "Muted.Panel.TLabel").pack(fill="x")
         toggle("Advanced options", "advanced")
@@ -271,7 +273,7 @@ class QuickTab(VisualPreview, ttk.Frame):
             choice.control_label = "Output format"
             choice.pack(fill="x", pady=4)
             choice.bind("<<ComboboxSelected>>", lambda _: self.draw())
-            if fmt in ("JPG","JPEG") or fmt.startswith("Match") and snap.format in ("JPEG","JPEG (HDR)"):
+            if fmt in ("JPG","JPEG") or fmt.startswith("Match") and snap.match_format == "JPEG":
                 line("JPEG quality · lossy")
                 ttk.Spinbox(box, from_=1, to=100, textvariable=self.quality, width=6).pack(anchor="w")
             ttk.Checkbutton(box, text="Randomize filename", variable=self.random, command=self.draw).pack(anchor="w", pady=5)
@@ -288,7 +290,7 @@ class QuickTab(VisualPreview, ttk.Frame):
             return
         path, image, binding = self.path, self.preview.image, self.bindings[self.path]
         fmt, random = self.fmt.get(), self.random.get()
-        jpeg = fmt in ("JPEG","JPG") or fmt.startswith("Match") and self.snapshot.format in ("JPEG","JPEG (HDR)")
+        jpeg = fmt in ("JPEG","JPG") or fmt.startswith("Match") and self.snapshot.match_format == "JPEG"
         quality = self.quality.get() if jpeg else "95"
         if not quality.isdecimal() or len(quality)>3 or not 1 <= int(quality) <= 100:
             self.status.set("Enter a JPEG quality from 1 to 100.")

@@ -2,7 +2,7 @@
 
 Participation and feedback are voluntary. Stop at any time. Keep your originals separate and use the fictional pictures. PhotoPrivacy code is [open source](LICENSE). Participation adds no restrictions on modification or redistribution under the applicable licenses.
 
-[Download the app](README.md#download) and the [practice pictures](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc8/PhotoPrivacy-Practice-1.0.0-rc8.zip) before you begin. Extract each ZIP into its own folder.
+[Download the app](README.md#download) and the [practice pictures](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc9/PhotoPrivacy-Practice-1.0.0-rc9.zip) before you begin. Extract each ZIP into its own folder.
 
 Try each task **before looking up how to do it**. Leave the illustrated guide until afterward. We are testing the instructions and the app. Getting stuck is useful feedback.
 

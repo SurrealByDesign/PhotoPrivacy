@@ -40,6 +40,16 @@ _STRUCTURE = {
     "File": {"ImageWidth", "ImageHeight", "EncodingProcess", "BitsPerSample",
              "ColorComponents", "YCbCrSubSampling", "ExifByteOrder"},
     "JFIF": {"JFIFVersion", "ResolutionUnit", "XResolution", "YResolution"},
+    # HEIC boxes that only describe the encoded picture.
+    "QuickTime": {
+        "MajorBrand", "MinorVersion", "CompatibleBrands", "HandlerType", "PrimaryItemReference",
+        "MetaImageSize", "ImageSpatialExtent", "ImagePixelDepth", "Rotation", "Mirroring", "CleanAperture",
+        "PixelAspectRatio", "MediaData", "MediaDataSize", "MediaDataOffset", "Free", "HEVCConfigurationVersion",
+        "GeneralProfileSpace", "GeneralTierFlag", "GeneralProfileIDC", "GenProfileCompatibilityFlags",
+        "ConstraintIndicatorFlags", "GeneralLevelIDC", "MinSpatialSegmentationIDC", "ParallelismType",
+        "ChromaFormat", "BitDepthLuma", "BitDepthChroma", "AverageFrameRate", "ConstantFrameRate",
+        "NumTemporalLayers", "TemporalIDNested", "ColorProfiles", "ColorPrimaries", "TransferCharacteristics",
+        "MatrixCoefficients", "VideoFullRangeFlag", "MaxContentLightLevel", "MaxPicAverageLightLevel"},
 }
 _DESCRIPTIVE = {
     "artist", "author", "byline", "bylinetitle", "caption", "captionabstract", "captionwriter",
@@ -64,6 +74,10 @@ _LOCATION = {"location", "locationcreated", "locationshown", "city", "country", 
              "countryprimarylocationcode", "countryprimarylocationname", "sublocation", "state",
              "provincestate", "address", "geotag", "latitude", "longitude",
              "creatoraddress", "creatorcity", "creatorcountry", "creatorpostalcode", "creatorregion"}
+
+
+def is_structure(family, name):
+    return name in _STRUCTURE.get(family, ()) or family == "QuickTime" and name.startswith("QuickTime_HEVCConfig_")
 
 
 def _png_text(path):
@@ -102,7 +116,7 @@ def source_report(path):
         categories.add("Descriptive text")
     for group, name, _ in rows:
         family = group.split(":")[0]
-        if name in _STRUCTURE.get(family, ()) or family in {"System", "Composite", "ExifTool"}:
+        if is_structure(family, name) or family in {"System", "Composite", "ExifTool"}:
             continue
         lower = name.casefold().replace("-", "").replace("_", "").replace(" ", "")
         if "gps" in group.casefold() or lower.startswith("gps"):

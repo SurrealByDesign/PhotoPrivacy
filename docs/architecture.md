@@ -4,7 +4,7 @@
 
 | Stage | What to inspect |
 | --- | --- |
-| Open | [photos.py](../photos.py) binds a byte digest and file identity, checks size, handles orientation and color, and converts the working picture to opaque RGB. |
+| Open | [photos.py](../photos.py) binds a byte digest and file identity, checks size, handles orientation and color, and converts the working picture to opaque RGB. [heic_photo.py](../heic_photo.py) decodes the main picture of a HEIC file and converts HDR to standard range. |
 | Inspect | [inspector.py](../inspector.py) calls the [read-only Windows helper](../native/metadata_reader.c) with a single path. Its fixed options invoke local ExifTool via RunPerl. [photo_info.py](../photo_info.py) separates observations, edits and estimates. |
 | Compose | [editing.py](../editing.py) replays the current plan on the bound image. Crop removes pixels outside the selection. Opaque tools paint over the selected pixels. Verification checks solid coverage. The flattened export has no editable layers or undo stack. |
 | Encode | [photos.py](../photos.py) writes a temporary file using Pillow and selected packets. PNG gets a structural and pixel check. [jpeg_codec.py](../jpeg_codec.py) handles JPEG structure and stream checks. An eligible metadata-only edit may preserve an existing verified JPEG encoding. |

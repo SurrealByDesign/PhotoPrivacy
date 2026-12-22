@@ -10,8 +10,9 @@ from PIL import Image
 from fields import PhotoError, CUSTOM_PREFIX, decimal_text, validate
 from inspector import all_metadata
 from nearby import nearest
-from photos import open_copy, render_photo
-from privacy_review import _DESCRIPTIVE, _DEVICE, _SOFTWARE, _LOCATION, _STRUCTURE
+import heic_photo
+from photos import open_copy, render_photo, source_note
+from privacy_review import _DESCRIPTIVE, _DEVICE, _SOFTWARE, _LOCATION, is_structure
 
 
 GROUPS = {
@@ -87,7 +88,7 @@ def privacy(name, group=""):
 
 
 def structural(row):
-    return row[1] in _STRUCTURE.get(row[0].split(":")[0], ())
+    return is_structure(row[0].split(":")[0], row[1])
 
 
 def category(row):
@@ -210,10 +211,20 @@ class Snapshot:
     estimate: str
     strict: bool
     blocked: str = ""
+    omitted: str = ""
 
     @property
     def categories(self):
         return sorted(set(filter(None, map(category, self.rows))))
+
+    @property
+    def is_heic(self):
+        return self.format.startswith("HEI")
+
+    @property
+    def match_format(self):
+        """Match original keeps PNG. JPEG and HEIC sources both save as JPEG."""
+        return "PNG" if self.format == "PNG" else "JPEG"
 
     @property
     def warning(self):
@@ -288,6 +299,8 @@ def inspect_photo(path, binding, *, locate=True):
     with binding.read(path) as stream:
         with Image.open(stream) as src:
             size, mode, fmt = src.size, src.mode, src.format
+            if fmt == "HEIF":
+                fmt = heic_photo.format_name(src)
         strict = True
         blocked = ""
         try:
@@ -334,7 +347,7 @@ def inspect_photo(path, binding, *, locate=True):
         except (sqlite3.Error, OSError):
             estimate = "Offline catalog unavailable."
     return image, Snapshot(path, size, mode, fmt, length, rows, notices, fields, links, coords,
-                           estimate, strict, blocked)
+                           estimate, strict, blocked, source_note(path, binding=binding))
 
 
 def changes(before, after):

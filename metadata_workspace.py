@@ -1,4 +1,4 @@
-"""Edit the metadata of a standalone verified-format PNG or JPEG."""
+"""Edit the metadata of a standalone PNG, JPEG or HEIC."""
 
 import tkinter as tk
 from dataclasses import dataclass
@@ -151,8 +151,8 @@ class EditTab(VisualPreview, Viewer, ttk.Frame):
         bar.grid(row=1, column=0, sticky="ew")
         self.open_button = ttk.Button(bar, text="Open photo…", style="Flat.TButton", command=self.open_photo)
         self.open_button.pack(side="left")
-        tooltip(self.open_button, "Open a JPEG or PNG  ·  Ctrl+O")
-        self.open_hint = ttk.Label(bar, text="Open a JPEG or PNG", style="Muted.Panel.TLabel")
+        tooltip(self.open_button, "Open a JPEG, PNG or HEIC  ·  Ctrl+O")
+        self.open_hint = ttk.Label(bar, text="Open a JPEG, PNG or HEIC", style="Muted.Panel.TLabel")
         self.open_hint.pack(side="left", padx=5)
         self.preset_button = ttk.Button(bar, text="Device & location…", style="Flat.TButton", command=self.show_presets)
         tooltip(self.preset_button, "Search the offline device and place catalogs")
@@ -194,7 +194,7 @@ class EditTab(VisualPreview, Viewer, ttk.Frame):
         self.preview = Preview(self.right, jobs, editor=True)
         self.preview.grid(row=0, column=0, sticky="nsew")
         self.preview.heading.set("Photo on disk")
-        self.preview.message = "Open a JPEG or PNG."
+        self.preview.message = "Open a JPEG, PNG or HEIC."
         self.build_summary()
 
         foot = ttk.Frame(self, padding=(14, 5), style="Panel.TFrame")
@@ -220,7 +220,7 @@ class EditTab(VisualPreview, Viewer, ttk.Frame):
         if self.busy:
             return "Wait for the current operation to finish."
         if self.image is None:
-            return "Open a JPEG or PNG first (Ctrl+O)."
+            return "Open a JPEG, PNG or HEIC first (Ctrl+O)."
         if self.form_open or self.preset_open:
             return "Apply or cancel the current changes before saving."
         return (f"Save one edited {self.output.summary} copy with {len(self.fields)} selected fields "
@@ -644,7 +644,7 @@ class EditTab(VisualPreview, Viewer, ttk.Frame):
         if self.busy:
             return
         name = filedialog.askopenfilename(parent=self, title="Open a photo",
-                                         filetypes=[("PNG and JPEG photos", "*.png *.jpg *.jpeg"), ("All files", "*.*")])
+                                         filetypes=[("JPEG, PNG and HEIC photos", "*.png *.jpg *.jpeg *.heic *.heif"), ("All files", "*.*")])
         if not name:
             return
         self.open_source(Path(name).resolve())

@@ -1,5 +1,12 @@
 # Changes in PhotoPrivacy
 
+## 1.0.0-rc9 · Public Beta
+
+- All four workspaces now open HEIC and HEIF photos, the default format on many iPhones. Copies are saved as PNG or JPEG.
+- **Match original** saves a HEIC photo as JPEG and says so. PhotoPrivacy does not write HEIC.
+- Only the main picture is copied, upright and in standard range. The app tells you when a file also holds HDR information, a depth map or other pictures that will not be kept.
+- The package adds a HEIC decoder built from source without an encoder. Its source is a separate download.
+
 ## 1.0.0-rc8 · Public Beta
 
 First version with a [ready-made Windows download](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8).

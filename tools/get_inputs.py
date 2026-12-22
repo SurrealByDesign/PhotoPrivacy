@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 from urllib.request import urlopen
 
+from build_heif import INPUT_FILES, INPUTS
+
 ROOT = Path(__file__).resolve().parents[1]
 VENDOR = ROOT / "vendor"
 EXIF = "exiftool-13.68_64.zip"
@@ -16,7 +18,7 @@ def read(url):
     with urlopen(url, timeout=120) as response:
         if not response.url.startswith("https://"):
             raise ValueError("Unexpected redirect")
-        return response.read(40_000_000)
+        return response.read(120_000_000)
 
 
 def ensure(path, expected, url, offline):
@@ -45,6 +47,8 @@ def main():
             continue
         pin, sha = line.split(" --hash=sha256:")
         name, version = pin.split("==")
+        if name == "pillow-heif":
+            continue  # tools/build_heif.py builds this wheel from the sources below and checks its hash.
         folder = VENDOR if name == "pillow" else ROOT / "packaging/wheels"
         if offline:
             path, = folder.glob(f"{name.replace('-', '_')}-{version}-*.whl")
@@ -58,6 +62,8 @@ def main():
         ensure(folder / filename, sha, entry["url"], False)
     ensure(VENDOR / EXIF, EXIF_SHA,
            f"https://sourceforge.net/projects/exiftool/files/{EXIF}/download", offline)
+    for filename, (sha, base) in INPUT_FILES.items():
+        ensure(INPUTS / filename, sha, base + filename, offline)
 
 
 if __name__ == "__main__":

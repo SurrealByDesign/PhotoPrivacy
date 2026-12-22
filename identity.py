@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 APP_NAME = "PhotoPrivacy"
-VERSION = "1.0.0-rc8"
+VERSION = "1.0.0-rc9"
 ICON_PATH = Path(__file__).resolve().parent / "native" / "PhotoPrivacy.ico"
 
 

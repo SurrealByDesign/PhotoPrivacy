@@ -10,7 +10,9 @@ from appearance import icon, palette, scale
 from batch_engine import BatchRun, Discovery, Outcome, discover, error_text, validate_destination
 from export_settings import ExportSettings
 from fields import PhotoError
+from heic_photo import EXTENSIONS as HEIC_EXTENSIONS
 from metadata_workspace import ScrollingPanel
+from photos import source_note
 from synthetic_profiles import ExportOptions
 from receipts import artifact_status
 from ui_common import table, tooltip, unsaved_choice
@@ -117,7 +119,7 @@ class BatchTab(ttk.Frame):
         self.empty_icon = ttk.Label(center, style="Panel.TLabel")
         self.empty_icon.pack(pady=(0, 8))
         ttk.Label(center, text="Drop folders or photos here", style="Section.TLabel").pack()
-        ttk.Label(center, text="JPEG and PNG  ·  Processed on this computer",
+        ttk.Label(center, text="JPEG, PNG and HEIC  ·  Processed on this computer",
                   style="Muted.Panel.TLabel").pack(pady=(4, 12))
         self.empty_choose = self.button(center, "Select folder…", self.choose_folders, "folder")
         self.empty_choose.pack()
@@ -286,7 +288,7 @@ class BatchTab(ttk.Frame):
     def choose_files(self):
         if not self.running:
             paths = filedialog.askopenfilenames(parent=self, title="Add photos",
-                        filetypes=(("JPEG and PNG photos", "*.jpg *.jpeg *.png"), ("All files", "*.*")))
+                        filetypes=(("JPEG, PNG and HEIC photos", "*.jpg *.jpeg *.png *.heic *.heif"), ("All files", "*.*")))
             self.add_paths(paths)
 
     def add_paths(self, paths):
@@ -354,7 +356,7 @@ class BatchTab(ttk.Frame):
                 previous = old.get(new.identity)
                 if previous and new.path == previous.path:
                     new.receipt, new.artifact = previous.receipt, previous.artifact
-                    new.outcome, new.failure = previous.outcome, previous.failure
+                    new.outcome, new.failure, new.note = previous.outcome, previous.failure, previous.note
             self.discovery = discovery
             self.items = discovery.items
             self.populate()
@@ -365,10 +367,12 @@ class BatchTab(ttk.Frame):
                 notes.append(f"{discovery.inaccessible:,} inaccessible entries skipped")
             if discovery.excluded:
                 notes.append(f"{discovery.excluded:,} links or output paths excluded")
+            if any(item.path.suffix.lower() in HEIC_EXTENSIONS for item in self.items):
+                notes.append("HEIC photos: only the main picture is copied, in standard range")
             if self.items:
                 prompt = "Ready to process." if self.folder else "Choose a destination folder."
             elif self.inputs:
-                prompt = "No supported photos in the queue. Check subfolders or add JPEG or PNG files."
+                prompt = "No supported photos in the queue. Check subfolders or add JPEG, PNG or HEIC files."
             else:
                 prompt = "Drop folders or photos here to begin."
             self.status.set(" · ".join([prompt, *notes]))
@@ -524,7 +528,7 @@ class BatchTab(ttk.Frame):
             elif any(word in reason.lower() for word in ("drive", "space", "access", "permissions", "folder")):
                 action = "Check that the source is available and the destination is writable with enough free space."
             else:
-                action = ("Check that this file opens as a supported still JPEG or PNG. Restore a complete "
+                action = ("Check that this file opens as a supported still JPEG, PNG or HEIC. Restore a complete "
                           "copy at the same path, or remove the file from the queue.")
             retry = ("Choose Retry failed files, or Back to options to change the destination."
                      if self.last_report else "Use Start batch to run the queue with your current settings.")
@@ -533,6 +537,9 @@ class BatchTab(ttk.Frame):
             sections.append(("Next step", action+" "+retry))
         else:
             sections.append(("Queue status", self.row_status(item)))
+            note = item.note or source_note(item.path)
+            if note:
+                sections.append(("HEIC source", note))
         self.queue.close_tip()
         if failed or not item.receipt:
             show_information(self.queue, "Failed file" if failed else "File details", sections, error=reason)
@@ -714,7 +721,9 @@ class BatchTab(ttk.Frame):
             self.metric_values[label].set(value)
         name_mode = "random names" if report.randomized else "sequential names"
         mode = "synthetic metadata" if report.synthetic else "clean"
-        self.summary_mode.set(f"{report.result}\nSettings · {report.output_format} · {name_mode} · {mode}")
+        left = sum(bool(item.note) and item.outcome is Outcome.VERIFIED for item in self.items)
+        self.summary_mode.set(f"{report.result}\nSettings · {report.output_format} · {name_mode} · {mode}"
+                              + (f"\nHEIC · {left:,} exported without HDR or extra images" if left else ""))
         self.open_output.state(["!disabled"] if report.verified else ["disabled"])
         for w in self.config_widgets:
             w.pack_forget()

@@ -16,6 +16,7 @@ from xml.etree import ElementTree
 
 from PIL import Image, ImageChops, ImageCms, ImageFilter, JpegImagePlugin, PngImagePlugin
 
+import heic_photo
 import jpeg_codec
 from camera_tags import exif_bytes, in_exif, read_exif
 from fields import MAX_XMP, PhotoError, decode, encode
@@ -183,11 +184,24 @@ def still_image(stream):
             yield source
 
 
+def flatten(image, header):
+    alpha = image.convert("RGBA").getchannel("A") if (
+        "A" in image.getbands() or "transparency" in image.info
+    ) else None
+    result = Image.new("RGB", image.size, "white")
+    result.paste(display_rgb(image, header), mask=alpha)
+    return result
+
+
 def decode_pixels(stream, header):
     with still_image(stream) as source:
-        if source.format not in {"PNG", "JPEG"}:
-            raise PhotoError("Unsupported format. Choose a still JPEG or PNG.")
+        if source.format not in {"PNG", "JPEG", "HEIF"}:
+            raise PhotoError("Unsupported format. Choose a still JPEG, PNG or HEIC.")
         check_size(source.size)
+        if source.format == "HEIF":
+            with heic_photo.decode(source, stream) as image:
+                check_size(image.size)
+                return flatten(image, header)
         if b"acTL" in header or getattr(source, "n_frames", 1) != 1:
             raise PhotoError("Animated photos are unsupported.")
         if header and header[b"IHDR"][8] > 8:
@@ -202,12 +216,23 @@ def decode_pixels(stream, header):
                       Image.Transpose.FLIP_TOP_BOTTOM, Image.Transpose.TRANSPOSE,
                       Image.Transpose.ROTATE_270, Image.Transpose.TRANSVERSE, Image.Transpose.ROTATE_90)
         image = source.transpose(transforms[orientation]) if isinstance(orientation, int) and 2 <= orientation <= 8 else source
-        alpha = image.convert("RGBA").getchannel("A") if (
-            "A" in image.getbands() or "transparency" in image.info
-        ) else None
-        result = Image.new("RGB", image.size, "white")
-        result.paste(display_rgb(image, header), mask=alpha)
-        return result
+        return flatten(image, header)
+
+
+def source_note(path, *, binding=None):
+    """Describe what a copy of this source cannot keep. Reads only the file header."""
+    if getattr(path, "memory", False):
+        return ""
+    try:
+        with (binding.read(path) if binding else Path(path).open("rb")) as stream:
+            if not heic_photo.is_heic(stream.read(12)):
+                return ""
+            brands = heic_photo.read_brands(stream)
+            stream.seek(0)
+            with Image.open(stream, formats=["HEIF"]) as source:
+                return heic_photo.omissions(source, brands)
+    except (OSError, EOFError, RuntimeError, ValueError, SyntaxError):
+        return ""
 
 
 def png_without_private_chunks(stream):
@@ -248,7 +273,8 @@ def png_without_private_chunks(stream):
 
 
 def render_photo(path, *, binding=None):
-    decode_errors = (OSError, ValueError, SyntaxError, IndexError, KeyError, TypeError, struct.error, zlib.error)
+    decode_errors = (OSError, EOFError, RuntimeError, ValueError, SyntaxError, IndexError, KeyError, TypeError,
+                     struct.error, zlib.error)
     try:
         reader = binding.read(path) if binding else Path(path).open("rb")
         with reader as stream, warnings.catch_warnings():
@@ -462,6 +488,16 @@ def verify(path, expected, fields, *, expected_packets=None, jpeg_digest=None, r
         return {"mode": "JPEG original encoding" if actual.format == "JPEG" else "PNG lossless"}
 
 
+def is_heic_file(path):
+    if getattr(path, "memory", False):
+        return False
+    try:
+        with Path(path).open("rb") as stream:
+            return heic_photo.is_heic(stream.read(12))
+    except OSError:
+        return False
+
+
 def output_extension(output_format, source_path=None):
     choice = output_format.strip().lower()
     if choice in ("png", "jpg", "jpeg"):
@@ -470,12 +506,14 @@ def output_extension(output_format, source_path=None):
         raise PhotoError("Choose a supported output format.")
     path = source_path if getattr(source_path, "memory", False) else Path(source_path)
     with path.open("rb") as stream:
-        magic = stream.read(8)
-    if magic == SIGNATURE:
+        magic = stream.read(12)
+    if magic.startswith(SIGNATURE):
         return path.suffix if path.suffix.lower() == ".png" else ".png"
     if magic.startswith(jpeg_codec.SOI):
         return path.suffix if path.suffix.lower() in (".jpg", ".jpeg") else ".jpg"
-    raise PhotoError("Match original requires a PNG or JPEG source.")
+    if heic_photo.is_heic(magic):
+        return ".jpg"  # PhotoPrivacy reads HEIC but never writes it.
+    raise PhotoError("Match original requires a PNG, JPEG or HEIC source.")
 
 
 def random_filename(extension):

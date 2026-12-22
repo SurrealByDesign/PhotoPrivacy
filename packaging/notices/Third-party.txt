@@ -16,8 +16,23 @@ contains the MIT-CMU terms and the complete notices from the Windows
 wheel, including libjpeg-turbo 3.2.0 (IJG, modified BSD and component
 terms), FreeType 2.14.3 (FreeType Project License), HarfBuzz, Little CMS,
 Brotli, libpng, OpenJPEG, libtiff, XZ and zlib-ng. Some notices cover
-optional wheel components. PhotoPrivacy accepts JPEG and PNG images.
+optional wheel components. PhotoPrivacy uses it for JPEG and PNG images.
 https://github.com/python-pillow/Pillow
+
+HEIC photos
+-----------
+pillow-heif 1.9.0 (BSD 3-Clause), libheif 1.23.7 and libde265 1.1.3 (both
+GNU Lesser General Public License, version 3 or later) read HEIC and HEIF
+photos. See HEIC-decoder.txt, LGPL-3.0.txt and GPL-3.0.txt. PhotoPrivacy
+cannot write these formats, and no HEVC encoder is included. The two
+libraries are the separate files _internal/libheif.dll and
+_internal/libde265.dll. You may replace them with your own compatible
+builds. Their unmodified source and the build script are in
+PhotoPrivacy-HEIC-Source-1.0.0-rc9.zip, free of charge next to the
+application download:
+https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc9
+HEIC photos use HEVC compression, which is covered by patents in some
+countries. No patent license is included. See HEIC-decoder.txt.
 
 Windows supplies Segoe UI. No Windows font files are bundled.
 Artwork.txt covers the original PhotoPrivacy mark and tool icons.
@@ -67,9 +82,9 @@ ExifTool Windows package in three ways:
 All other ExifTool and Perl files are unchanged. That Windows package is
 itself a selection of Strawberry Perl files with most module documentation
 removed. Source for ExifTool, Perl, the native modules and the Strawberry
-build recipe is in PhotoPrivacy-Reader-Source-1.0.0-rc8.zip, free of charge
+build recipe is in PhotoPrivacy-Reader-Source-1.0.0-rc9.zip, free of charge
 next to the application download:
-https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8
+https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc9
 Get the Standard Versions from the links below.
 
 libgcc and libstdc++ from GCC 8.3.0 are used under the GCC Runtime Library

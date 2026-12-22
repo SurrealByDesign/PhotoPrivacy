@@ -15,13 +15,14 @@ from pathlib import Path
 from PIL import Image, UnidentifiedImageError
 
 from fields import PhotoError
-from photos import SourceBinding, render_photo, save_copy
+import heic_photo
+from photos import SourceBinding, render_photo, save_copy, source_note
 from visuals import ORIGINAL, STALE
 from receipts import artifact_status
 from synthetic_profiles import ExportOptions
 
 
-EXTENSIONS = {".png", ".jpg", ".jpeg"}
+EXTENSIONS = {".png", ".jpg", ".jpeg", *heic_photo.EXTENSIONS}
 MARKER = ".photoprivacy-batch-output"
 MARKER_CONTENT = b"PhotoPrivacy batch output directory\n"
 LARGE_IMAGE = 12_000_000
@@ -96,6 +97,7 @@ class Item:
     failure: str = ""
     receipt: BatchReceipt | None = None
     artifact: str = ""
+    note: str = ""
 
     @property
     def output(self):
@@ -260,7 +262,7 @@ def error_text(exc):
     if isinstance(exc, FileNotFoundError):
         return "The input or output folder is no longer available."
     if isinstance(exc, UnidentifiedImageError):
-        return "Unreadable image. Check that this is a complete JPEG or PNG."
+        return "Unreadable image. Check that this is a complete JPEG, PNG or HEIC."
     if isinstance(exc, OSError):
         if exc.errno == errno.ENOSPC or getattr(exc, "winerror", None) in {39, 112}:
             return "The output drive is full. Free space and retry."
@@ -462,11 +464,12 @@ class BatchRun:
         if self.visuals and self.visuals.current(item.path, binding.identity) is not revision:
             raise PhotoError(STALE)
         try:
-            with Image.open(item.path, formats=["PNG", "JPEG"]) as header:
+            with Image.open(item.path, formats=["PNG", "JPEG", "HEIF"]) as header:
                 large = header.width * header.height >= LARGE_IMAGE
         except (OSError, ValueError, SyntaxError):
             # The existing renderer can discard unreadable ancillary chunks and still recover pixels.
             large = True
+        item.note = source_note(item.path, binding=binding)
         with self.large_lock if large else nullcontext():
             self.stage(index, "Decoding")
             with render_photo(item.path, binding=binding) as original:

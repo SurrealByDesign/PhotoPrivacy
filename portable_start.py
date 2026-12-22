@@ -15,6 +15,7 @@ def check_installation(runtime, installation):
             "exiftool/exiftool.exe", "exiftool/exiftool_files/exiftool.pl",
             "exiftool/exiftool_files/perl532.dll", "exiftool/exiftool_files/perl.exe",
             "exiftool/exiftool_files/lib/Image/ExifTool.pm"),
+        "HEIC decoder": ("libheif.dll", "libde265.dll"),
         "Device catalog": ("catalog/devices.json",),
         "Place catalog": ("catalog/places.sqlite3",),
     }

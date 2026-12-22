@@ -1,4 +1,4 @@
-PhotoPrivacy 1.0.0-rc8
+PhotoPrivacy 1.0.0-rc9
 Portable public beta for Windows 11 x64
 
 GET STARTED
@@ -19,14 +19,14 @@ specific threat, do not run the app. Report it as described in SECURITY.md
 on the project page.
 
 CLEAN A PHOTO
-In Quick Clean, drop a still PNG or JPEG and choose Save clean copy.
+In Quick Clean, drop a still JPEG, PNG or HEIC and choose Save clean copy.
 The default is a numbered PNG beside your original. Advanced options
 change the destination, format, JPEG quality and naming. With 2 to 10
 photos use the selector to clean one at a time. Larger selections open
 Batch Clean. Use Compare to check the actual saved file.
 
-In Redact & Clean, drop a still PNG or JPEG onto the window, or choose Open
-photos. Choose a destination, then save. The main Save button exports
+In Redact & Clean, drop a still JPEG, PNG or HEIC onto the window, or choose
+Open photos. Choose a destination, then save. The main Save button exports
 all open photos. To export just one, select it, choose Review selected,
 then Save reviewed copy. Verify the count before saving. Add photos
 keeps your current work. Open photos replaces the collection.
@@ -37,6 +37,12 @@ If a saved file changes or goes missing, save a fresh copy and check
 which file you share. Receipts last only for the current session.
 For a supported iPhone JPEG with an HDR gain map, the app uses the
 standard dynamic range photo. The exported file omits the gain map.
+
+HEIC PHOTOS
+PhotoPrivacy opens HEIC and HEIF photos and saves copies as PNG or JPEG.
+It never writes HEIC, so Match original format saves a JPEG. The copy holds
+only the main picture, in standard range. Depth maps, HDR information and
+other pictures in the file are left out. The app says so when it finds them.
 
 HIDE SOMETHING VISIBLE
 Crop lets you drag around the part to keep. Choose Apply. Use Rectangle,
@@ -133,7 +139,7 @@ Press F1 or choose the question mark, then About PhotoPrivacy, for the
 version and acknowledgments.
 PhotoPrivacy's own source code is available under the Mozilla Public
 License 2.0 at no charge:
-https://github.com/SurrealByDesign/PhotoPrivacy/tree/v1.0.0-rc8
+https://github.com/SurrealByDesign/PhotoPrivacy/tree/v1.0.0-rc9
 The LICENSES folder contains third-party notices, catalog attribution and
 the conditions for the included Microsoft runtime code.
 To remove the app, close it and delete its extracted application folder.
