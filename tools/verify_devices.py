@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import time
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -35,6 +36,7 @@ def fetch(url, target, offline):
             out.close()
             target.unlink(missing_ok=True)
             raise
+    time.sleep(6)  # Stay within the public hosts' rate limits.
 
 
 def verify(cache, unpacked, offline):

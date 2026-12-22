@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "date": "2026-12-11",
+ "date": "2026-12-21",
  "exiftool": "13.68",
  "tags": [
   "IFD0:Make",
@@ -8,31 +8,4572 @@
   "IFD0:Software",
   "ExifIFD:LensModel"
  ],
+ "mapping_source": {
+  "url": "https://storage.googleapis.com/play_public/supported_devices.csv",
+  "sha256": "4addf8b3d8c1e2c6b31cfc6e7fd9263617adbf070bf2575b5d9822f6d58b1f68"
+ },
  "urls": [
-  "https://upload.wikimedia.org/wikipedia/commons/4/47/1924_Ontario_License_Plate_190-550.jpg"
+  "https://exiftool.org/Apple.tar.gz",
+  "https://upload.wikimedia.org/wikipedia/commons/c/c9/1_Spinningfields.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/3/38/Abbatiale_Santa_Maria_-_Florence_%28IT52%29_-_2022-08-31_-_2.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5c/Wat_Sai_Thai%2C_Krabi_Province%2C_Thailand_SF0005.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/4/47/1924_Ontario_License_Plate_190-550.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/7/7f/A_new_bridge_awaits_-_geograph.org.uk_-_8172623.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/d/df/20240615_Mari%C3%A4_Opferung_5.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/f/f1/Amazake_%E8%94%B5%E5%85%83%E3%81%AE%E3%81%93%E3%81%86%E3%81%98.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/7/77/Anda_Union_Stanford_March_2025_001.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/3/3b/Alberto_Pisa%2C_Santa_Maria_Novella.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/7/75/Alfons_Mucha%2C_Gismonda%2C_1894%2C_litografia_a_colori.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/ea/116th_Homerville_RCP_content_from_Sept_28th_-_54030592518.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/8/8a/131592_views_from_mount_bental_in_ramat_-_the_golan_heigh_PikiWiki_Israel.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/1/11/Huawei_Mate_XTs_about_screen_%28Oct_1%2C_2025%29.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/7/75/Aerial_view_of_the_Candlebark_Rd_fire%2C_Bungonia_01.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/f/fb/All_Saints%27_Day_Cmentarz_Ducha_%C5%9Awi%C4%99tego_Wroc%C5%82aw_Poland_%282026-11-01%29.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/e3/African_slave_in_the_Funerary_monument_of_Nicol%C3%A1s_Cotoner_-_La_Valletta_-_Malta_-_21.11.2026_-_11.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5b/Io_canto_World_Tour_2026-2027%2C_Rockhal%2C_Esch-sur-Alzette%2C_Luxembourg%2C_27.10.2026_-_43.jpg",
+  "https://exiftool.org/Google.tar.gz",
+  "https://upload.wikimedia.org/wikipedia/commons/9/93/2022-10-14_Konrad_Miegel.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/An_Tong_No.6%EF%BD%9C%E5%AE%89%E9%80%9A%E9%99%B8%E8%99%9F_01.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/d/d2/2022-08-30_Taichung_Intercontinental_Stadium_04_Passion_Sisters.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/153914_at_Barry_2024-06-22.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/0/0c/67010_at_Cardiff_Central_2023-10-01.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/eb/2022-11-12_Ruhr-Universit%C3%A4t_Bochum_by_Sandro_Halank%E2%80%93010.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/d/d5/2022_%E6%BE%8E%E6%B9%96%E5%A6%99%E9%9B%B2%E8%AC%9B%E5%A0%82%EF%BC%8D%E4%BD%9B%E9%99%80%E6%88%90%E9%81%93%E6%97%A5%EF%BC%8D%E8%87%98%E5%85%AB%E7%B2%A5.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/3/36/2023-08-04_Saemangeum_temp_phone_mast_with_climber_-_WSJ_2023.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/d/de/20240726_xl_1702-Katharinenstift.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alcohol_stove.jpg",
+  "https://exiftool.org/Motorola.tar.gz",
+  "https://exiftool.org/OnePlus.tar.gz",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cartello_Anfiteatro_Romano_di_Catania_%28crop%29.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/ea/Persian_art%2C_Hermitage_Hall_397%2C_by_Lvova_73.jpg",
+  "https://exiftool.org/Samsung.tar.gz",
+  "https://exiftool.org/SonyEricsson.tar.gz",
+  "https://exiftool.org/Xiaomi.tar.gz",
+  "https://upload.wikimedia.org/wikipedia/commons/c/ca/16_cosplayers_of_Honkai_Star_Rail_at_Expo_Dome_court_yard_20240511a.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/17_cosplayers_of_Demon_Slayer%2C_One_Piece_and_Hunter_%C3%97_Hunter_at_Expo_Dome_court_yard_20241103a.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/7/70/1238_Ash_Tray_JULIUSZ_STOLLE_1921_%E2%80%93_1939_NIEMEN_glass_in_private_collection_of_Tanya_Markina.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/5/5d/Baustelle_bei_Leu_in_Hof_%28Saale%29_20240417_184928.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/e/e5/2024_Summer_Olympics_men%27s_singles_tennis_tournament%27s_podium%2C_2024-08-04_%28119%29_%28cropped%29.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/c/cc/2026_Bahnhof_Ostkreuz_05.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/8/8d/2026_at_Berlin_Brandenburg_Airport_13.jpg",
+  "https://upload.wikimedia.org/wikipedia/commons/1/11/20220908_Loona_Amsterdam_concert_040_HeeJin.jpg"
  ],
  "values": [
   "Apple",
+  "iPhone",
+  "4.0",
+  "iPhone 11",
+  "13.0",
+  "iPhone 11 back dual wide camera 4.25mm f/1.8",
+  "iPhone 11 Pro",
+  "iPhone 11 Pro back triple camera 4.25mm f/1.8",
+  "iPhone 12 Pro",
+  "14.1",
+  "iPhone 12 Pro back triple camera 4.2mm f/1.6",
+  "iPhone 12 Pro Max",
+  "14.2",
+  "iPhone 12 Pro Max back triple camera 5.1mm f/1.6",
+  "iPhone 13",
+  "15.0",
+  "iPhone 13 back dual wide camera 5.1mm f/1.6",
+  "iPhone 13 Pro",
+  "iPhone 13 Pro back triple camera 9mm f/2.8",
+  "15.0.1",
+  "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+  "15.6.1",
+  "18.6.2",
+  "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+  "iPhone 13 Pro Max",
+  "iPhone 13 Pro Max back triple camera 5.7mm f/1.5",
+  "iPhone 14",
+  "16.0.1",
+  "iPhone 14 back dual wide camera 5.7mm f/1.5",
   "iPhone 14 Pro",
   "18.5",
-  "iPhone 14 Pro back triple camera 6.86mm f/1.78"
+  "iPhone 14 Pro back triple camera 6.86mm f/1.78",
+  "iPhone 15",
+  "17.4.1",
+  "iPhone 15 back dual wide camera 5.96mm f/1.6",
+  "iPhone 15 Plus",
+  "17.1.1",
+  "iPhone 15 Plus back dual wide camera 5.96mm f/1.6",
+  "iPhone 15 Pro",
+  "17.0.3",
+  "iPhone 15 Pro back triple camera 6.86mm f/1.78",
+  "iPhone 15 Pro back triple camera 2.22mm f/2.2",
+  "17.5.1",
+  "iPhone 15 Pro back triple camera 6.765mm f/1.78",
+  "iPhone 15 Pro Max",
+  "17.1.2",
+  "iPhone 15 Pro Max back triple camera 15.66mm f/2.8",
+  "iPhone 16",
+  "18.0",
+  "iPhone 16 back dual wide camera 5.96mm f/1.6",
+  "18.3.2",
+  "iPhone 16 Pro",
+  "iPhone 16 Pro back triple camera 2.22mm f/2.2",
+  "iPhone 16 Pro back triple camera 6.765mm f/1.78",
+  "18.4.1",
+  "iPhone 16 Pro Max",
+  "iPhone 16 Pro Max back triple camera 6.765mm f/1.78",
+  "iPhone 17",
+  "26.0",
+  "iPhone 17 back dual wide camera 5.96mm f/1.6",
+  "iPhone 17 Pro",
+  "26.1",
+  "iPhone 17 Pro back triple camera 6.765mm f/1.78",
+  "27.2",
+  "iPhone 17 Pro Max",
+  "27.2.1",
+  "iPhone 17 Pro Max back triple camera 6.765mm f/1.78",
+  "26.6.2",
+  "iPhone 17 Pro Max back triple camera 16.891mm f/2.8",
+  "iPhone 3G",
+  "3.1.3",
+  "iPhone 3GS",
+  "3.1",
+  "iPhone 4S",
+  "5.0",
+  "iPhone 5",
+  "6.0",
+  "7.0.4",
+  "iPhone 5 front camera 2.18mm f/2.4",
+  "iPhone 5c",
+  "7.0",
+  "iPhone 5c front camera 2.15mm f/2.4",
+  "7.0.2",
+  "iPhone 5c back camera 4.12mm f/2.4",
+  "iPhone 5s",
+  "7.1",
+  "iPhone 5s back camera 4.12mm f/2.2",
+  "7.1.1",
+  "iPhone 5s front camera 2.15mm f/2.4",
+  "iPhone 6",
+  "Camera+ 6.1.1",
+  "iPhone 6 back camera 4.15mm f/2.2",
+  "iPhone 6 Plus",
+  "8.1",
+  "iPhone 6 Plus back camera 4.15mm f/2.2",
+  "iPhone 6s",
+  "9.0",
+  "iPhone 6s back camera 4.15mm f/2.2",
+  "iPhone 6s Plus",
+  "iPhone 6s Plus back camera 4.15mm f/2.2",
+  "iPhone 7",
+  "10.0.2",
+  "iPhone 7 back camera 3.99mm f/1.8",
+  "iPhone 7 Plus",
+  "Photos 2.0",
+  "iPhone 7 Plus back iSight Duo camera 3.99mm f/1.8",
+  "iPhone 8",
+  "11.0",
+  "iPhone 8 back camera 3.99mm f/1.8",
+  "iPhone 8 Plus",
+  "ProCam 10.0.3",
+  "iPhone 8 Plus back camera 6.6mm f/2.8",
+  "iPhone SE",
+  "9.3.1",
+  "iPhone SE back camera 4.15mm f/2.2",
+  "iPhone SE (2nd generation)",
+  "16.2",
+  "iPhone SE (2nd generation) back camera 3.99mm f/1.8",
+  "iPhone X",
+  "11.1",
+  "iPhone X back dual camera 4mm f/1.8",
+  "iPhone XR",
+  "12.0",
+  "iPhone XR back camera 4.25mm f/1.8",
+  "iPhone XS",
+  "iPhone XS back dual camera 6mm f/2.4",
+  "iPhone XS Max",
+  "Photos 4.0",
+  "iPhone XS Max back dual camera 4.25mm f/1.8",
+  "Google",
+  "Pixel",
+  "HDR+ 1.0.147548766z",
+  "Pixel 10",
+  "HDR+ 1.0.796157346zd",
+  "Pixel 10 back camera 4.53mm f/1.7",
+  "Pixel 10 Pro XL",
+  "HDR+ 1.0.796157346nd",
+  "Pixel 10 Pro XL back camera 17.906mm f/2.8",
+  "Pixel 10a",
+  "HDR+ 1.0.869978673zd",
+  "Pixel 10a back camera 4.53mm f/1.7",
+  "Pixel 2",
+  "HDR+ 1.0.171916441z",
+  "Pixel 2 XL",
+  "taimen-user 8.0.0 OPD1.170816.010 4311506 release-keys",
+  "Pixel 3",
+  "HDR+ 1.0.219720896zy",
+  "HDR+ 1.0.440402506zd",
+  "Pixel 3 back camera 4.44mm f/1.8",
+  "Pixel 3 XL",
+  "HDR+ 1.0.216795514ny",
+  "Pixel 3a XL",
+  "HDR+ 1.0.232322033zry",
+  "Pixel 4",
+  "HDR+ 1.0.294952950zdh",
+  "Pixel 4 XL",
+  "HDR+ 1.0.264967922zp",
+  "Pixel 4a",
+  "HDR+ 1.0.326355476zp",
+  "Pixel 4a (5G)",
+  "HDR+ 1.0.414775603zd",
+  "Pixel 4a (5G) back camera 2.22mm f/2.2",
+  "HDR+ 1.0.450594208zd",
+  "Pixel 4a (5G) back camera 4.38mm f/1.73",
+  "Pixel 5",
+  "HDR+ 1.0.327100404zd",
+  "HDR+ 1.0.540104767zdh",
+  "Pixel 5 back camera 4.38mm f/1.73",
+  "HDR+ 1.0.529100733zdh",
+  "Pixel 6a",
+  "HDR+ 1.0.494820669zd",
+  "Pixel 6a back camera 4.38mm f/1.73",
+  "Pixel 7",
+  "HDR+ 1.0.479933560zd",
+  "Pixel 7 back camera 6.81mm f/1.85",
+  "Pixel 7 Pro",
+  "HDR+ 1.0.459370461zd",
+  "Pixel 7 Pro back camera 6.81mm f/1.85",
+  "HDR+ 1.0.540104767zd",
+  "Pixel 7 Pro back camera 19.0mm f/3.5",
+  "HDR+ 1.0.641377693zd",
+  "Pixel 7 Pro back camera 1.95mm f/2.2",
+  "Pixel 7a",
+  "HDR+ 1.0.621982163zd",
+  "Pixel 7a back camera 5.43mm f/1.89",
+  "Pixel 8",
+  "HDR+ 1.0.570503588zd",
+  "Pixel 8 back camera 1.95mm f/2.2",
+  "Pixel 8 Pro",
+  "Pixel 8 Pro back camera 6.9mm f/1.68",
+  "HDR+ 1.0.854411184nl",
+  "Pixel 8a",
+  "HDR+ 1.0.631589773zd",
+  "Pixel 8a back camera 5.43mm f/1.89",
+  "Pixel 9",
+  "HDR+ 1.0.748116481zd",
+  "Pixel 9 back camera 2.02mm f/1.7",
+  "Pixel 9 Pro",
+  "HDR+ 1.0.663497419zd",
+  "Pixel 9 Pro back camera 2.02mm f/1.7",
+  "Pixel 9 Pro Fold",
+  "HDR+ 1.0.667383597zd",
+  "Pixel 9 Pro Fold back camera 4.53mm f/1.7",
+  "Pixel 9a",
+  "HDR+ 1.0.734407124zd",
+  "Pixel 9a back camera 4.53mm f/1.7",
+  "Pixel XL",
+  "HDR+ 1.0.137460761z",
+  "Motorola",
+  "DROID BIONIC",
+  "Pixlr",
+  "DROID RAZR",
+  "DROID RAZR HD",
+  "DROID X2",
+  "",
+  "MB200",
+  "MB300",
+  "MB860",
+  "Milestone",
+  "2.0.1",
+  "Moto G (4)",
+  "athene_f-user 6.0.1 MPJ24.139-23.4 4 release-keys",
+  "XT1039",
+  "XT1052",
+  "XT1060",
+  "XT1068",
+  "XT1562",
+  "XT1572",
+  "clark_reteu-user 5.1.1 LPH23.116-18 23 release-keys",
+  "XT1575",
+  "clark_retus-user 5.1.1 LPH23.116-18 18 release-keys",
+  "XT1580",
+  "kinzie_reteu-user 5.1.1 LPK23.145-5 6 release-keys",
+  "XT1585",
+  "kinzie_verizon-user 5.1.1 LCK23.130-23 23 release-keys",
+  "OnePlus",
+  "GM1913",
+  "HD1913",
+  "IN2023",
+  "ONEPLUS A3003",
+  "OnePlus3-user 6.0.1 MXB48T 100 dev-keys",
+  "ONEPLUS A5010",
+  "OnePlus5T-user 10 QKQ1.191014.012 2010292059 release-keys",
+  "ONEPLUS A6003",
+  "OnePlus 12",
+  "OnePlus 12 back camera 6.06mm f/1.6",
+  "OnePlus 13",
+  "OnePlus Open",
+  "OnePlus Open back camera 6.06mm f/1.7",
+  "SAMSUNG",
+  "GT-I8190",
+  "I8190XXANC2",
+  "GT-I8200L",
+  "I8200LUBUAOC1",
+  "GT-I9192",
+  "I9192DDUCOF2",
+  "GT-I9195",
+  "I9195XXUBML1",
+  "GT-I9295",
+  "I9295XXUCNF1",
+  "GT-I9300",
+  "I9300XXDLJ4",
+  "GT-I9301I",
+  "Snapseed 2.0",
+  "GT-I9500",
+  "I9500XXUAMBA",
+  "GT-I9505",
+  "I9505XXUAME2",
+  "SAMSUNG-SGH-I337",
+  "I337UCUAMDL",
+  "SAMSUNG-SGH-I777",
+  "I777UCKH7",
+  "SAMSUNG-SM-C105A",
+  "C105AUCUAMJ2",
+  "SCH-I535",
+  "Windows Photo Editor 6.3.9600.17334",
+  "SGH-I747M",
+  "I747MVLDMF1",
+  "SM-C101",
+  "C101XXUAMFB",
+  "SM-G800F",
+  "SM-G900F",
+  "G900FXXU1ANCE",
+  "SM-G900V",
+  "Microsoft Windows Live Photo Gallery14.0.8081.709",
+  "SPH-D710",
+  "SPH-D710.EG30",
+  "Samsung",
+  "GT-I9100",
+  "Sony",
+  "C5303",
+  "12.1.A.1.205_58_a002",
+  "C6502",
+  "10.1.1.A.1.253_3_f600",
+  "C6603",
+  "10.1.A.1.350_3_f510",
+  "C6833",
+  "C6902",
+  "14.3.A.0.681_9_f800",
+  "C6903",
+  "14.1.G.1.518_9_f200",
+  "D5503",
+  "GIMP 2.6.11",
+  "D5833",
+  "23.0.1.A.5.77_6_f100000f",
+  "D6503",
+  "17.1.A.2.55_9_f300",
+  "D6603",
+  "23.0.A.2.93_6_f100000d",
+  "D6653",
+  "E2306",
+  "E5823",
+  "E6653",
+  "32.0.A.4.11_0_f400",
+  "E6853",
+  "32.1.A.1.163_0_f500",
+  "F5321",
+  "34.1.A.1.198_0_f200",
+  "F8331",
+  "39.0.A.1.250_0_b700",
+  "G8441",
+  "47.1.A.2.281_0_a600",
+  "H8416",
+  "52.0.A.3.27_0_0",
+  "J8110",
+  "55.0.A.2.278_0_0",
+  "J8210",
+  "55.0.A.7.100_0_0",
+  "XQ-AS52",
+  "58.0.A.10.21_0_0",
+  "XQ-AT51",
+  "58.0.A.3.31_0_0",
+  "XQ-BC52",
+  "61.0.A.4.42_0_0",
+  "XQ-BE52",
+  "61.0.A.20.13_0_0",
+  "XQ-BQ52",
+  "61.0.A.11.31_0_0",
+  "XQ-CT54",
+  "64.0.A.5.27_0_0",
+  "XQ-EC54",
+  "69.0.A.2.18_0_0",
+  "XIAOMI",
+  "HM1S",
+  "MI4",
+  "Xiaomi",
+  "21081111RG",
+  "M2010J19SY",
+  "M2101K6G",
+  "M2102K1G",
+  "MI 4S",
+  "aqua-user 5.1.1 LMY47V V7.2.7.0.LAJCNDA release-keys",
+  "MI 5",
+  "gemini-user 6.0 MRA58K 6.3.31 release-keys",
+  "MI 8",
+  "MI MAX",
+  "hydrogen-user 6.0.1 MMB29M V7.3.15.0.MBCCNDC release-keys",
+  "MI NOTE Pro",
+  "leo-user 5.0.2 LRX22G 5.6.25 release-keys",
+  "Mi 4i",
+  "Mi A2 Lite",
+  "daisy-user 9 PKQ1.180917.001 V10.0.20.0.PDLMIXM release-keys",
+  "POCO F1",
+  "Redmi Note 2",
+  "MediaTek Camera Application",
+  "Redmi Note 8T",
+  "willow-user 9 PKQ1.190616.001 V10.3.1.0.PCXEUXM release-keys",
+  "Redmi Pro",
+  "motorola",
+  "DROID3",
+  "Aviary 2.3",
+  "Nexus 6",
+  "HDR+ 1.0.76504408",
+  "XT1254",
+  "XT1635-02",
+  "addison-user 6.0.1 MPN24.104-44 47 release-keys",
+  "moto e",
+  "ginna_t-user 10 QPGS30.82-135-9 385de release-keys",
+  "moto g stylus 5G",
+  "moto g(40) fusion",
+  "motorola edge 50 neo",
+  "samsung",
+  "Galaxy A15",
+  "Galaxy A36 5G",
+  "A366WVLU3BYI7",
+  "Galaxy A54 5G",
+  "A5460ZHS7BXD1",
+  "A5460ZHSACXI3",
+  "Galaxy A55 5G",
+  "A556BXXS7AYC6",
+  "Galaxy S23 Ultra",
+  "S918U1UES1AWFD",
+  "S918BXXS3BWK5",
+  "S918BXXU3CXCF",
+  "Galaxy S24 Ultra",
+  "S928BXXS3AXFE",
+  "Galaxy S25 Ultra",
+  "Galaxy S26 Ultra",
+  "S948BXXS3AZF1",
+  "S948BXXS2AZE2",
+  "SM-A202F",
+  "A202FXXU3ASL4",
+  "SM-A307FN",
+  "A307FNXXU2ASL2",
+  "SM-A600FN",
+  "A600FNPUU3BSD2",
+  "SM-A750FN",
+  "A750FNXXU1ARIC",
+  "SM-A805F",
+  "A805FXXU1ASED",
+  "SM-G920F",
+  "G920FXXU1AOCV",
+  "SM-G925F",
+  "G925FXXU5DQA7",
+  "SM-G928F",
+  "G928FXXU1AOGJ",
+  "SM-G930F",
+  "G930FXXU1APB4",
+  "SM-G950F",
+  "G950FXXU1AQDD",
+  "SM-G950U",
+  "G950USQU5CRG3",
+  "SM-G955W",
+  "G955WVLU5BRG4",
+  "SM-G960F",
+  "G960FXXU1ARC5",
+  "SM-G965F",
+  "G965FXXU1BRF8",
+  "SM-G965U",
+  "G965USQU1ARBG",
+  "SM-G970F",
+  "G970FXXU1ASD6",
+  "SM-G973F",
+  "G973FXXUGHVJ5",
+  "SM-G975F",
+  "G975FXXU1ASCA",
+  "SM-G975U1",
+  "G975U1UEU1ASBA",
+  "SM-G986U1",
+  "G986U1UES1DUBA",
+  "SM-G988B",
+  "G988BXXU1ATCP",
+  "SM-G998W",
+  "G998WVLU4AUF7",
+  "SM-S908B",
+  "S908BXXU2AVH9",
+  "SM-S908U",
+  "S908USQS5EXE3"
  ],
- "editing_software": [],
+ "editing_software": [
+  104,
+  127,
+  210,
+  263,
+  275,
+  284,
+  302,
+  370
+ ],
  "devices": [
+  {
+   "brand": "Apple",
+   "retail": "iPhone",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "b90958c9739ebe56629ba29b7a57428e84b2e98c518812fe07af9948a6ab1e3c",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 1
+     },
+     "member": "Apple/Apple_iPhone2.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "4dba07b5fa955b73cd19028605c4496a7a83b0c9456354dbf90bac7de38c6c5f",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 1,
+      "IFD0:Software": 2
+     },
+     "member": "Apple/Apple_iPhone4-front.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "82c7bbd303c0d54e6ef70026fe83b0a8f369ed7da6f82f3ddfbf0782e5869796",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 1,
+      "IFD0:Software": 2
+     },
+     "member": "Apple/Apple_iPhone4-back.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "474ab86087e5996fd125ed25e38eae040590e9a3f511c7d4f80e4be43490e57e",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 1
+     },
+     "member": "Apple/Apple_iPhone.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 11",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "99e6503179d59c56dca8deb178a026e35355a998ee34670106c022493fd13271",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 3,
+      "IFD0:Software": 4,
+      "ExifIFD:LensModel": 5
+     },
+     "member": "Apple/Apple_iPhone11.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 11 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "2c0cbf1fc497ed77221a2c200e733b6019079717005ac21078ca289238433843",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 6,
+      "IFD0:Software": 4,
+      "ExifIFD:LensModel": 7
+     },
+     "member": "Apple/Apple_iPhone11Pro.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 12 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "5e086069bb087ada8b358defc99e1867e48034ad90eb454baa26c4ef3c4bad66",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 8,
+      "IFD0:Software": 9,
+      "ExifIFD:LensModel": 10
+     },
+     "member": "Apple/Apple_iPhone12Pro.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 12 Pro Max",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "03c89172e53d246b6b8e79060ff0fb0ecd6cac96d66d4c6109a93c18773f161b",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 11,
+      "IFD0:Software": 12,
+      "ExifIFD:LensModel": 13
+     },
+     "member": "Apple/Apple_iPhone12ProMax.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 13",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "7d2d605d5767ef1b14343cca962232ea54521762ec816f5f8c43d8baf16d3876",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 14,
+      "IFD0:Software": 15,
+      "ExifIFD:LensModel": 16
+     },
+     "member": "Apple/Apple_iPhone13.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 13 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "cf963fec94fafe6e39654badf338514d00d5b7ed363795a0b7f51d50adbd5093",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 17,
+      "IFD0:Software": 15,
+      "ExifIFD:LensModel": 18
+     },
+     "member": "Apple/Apple_iPhone13Pro.jpg"
+    },
+    {
+     "url": 1,
+     "sha256": "08b99d7621fad6df7cde2654eba579350fe19ad6912a45d25c1c84131ef3ea34",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 17,
+      "IFD0:Software": 19,
+      "ExifIFD:LensModel": 20
+     },
+     "pageid": 111386749
+    },
+    {
+     "url": 2,
+     "sha256": "cbbabe0ebdad04b5ee6ab1b4386c084d940d87427c8fbde08cfbdc09726a1dad",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 17,
+      "IFD0:Software": 21,
+      "ExifIFD:LensModel": 18
+     },
+     "pageid": 122679155
+    },
+    {
+     "url": 3,
+     "sha256": "0e6a7f1f5a4b10f36f70d3a516c41ecab5eb6481d78871388abc08b6a3f9a866",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 17,
+      "IFD0:Software": 22,
+      "ExifIFD:LensModel": 23
+     },
+     "pageid": 183534679
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 13 Pro Max",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "021b0bbdd4c33f47e07ecf63528c00291793feceab03b5d8c19d4bc933cb0adc",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 24,
+      "IFD0:Software": 15,
+      "ExifIFD:LensModel": 25
+     },
+     "member": "Apple/Apple_iPhone13ProMax.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 14",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "eff7cedf396fafab70f6024ad1e5e25695fb926d8b55a9e7fb39f0cee72c14ad",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 26,
+      "IFD0:Software": 27,
+      "ExifIFD:LensModel": 28
+     },
+     "member": "Apple/Apple_iPhone14.jpg"
+    }
+   ]
+  },
   {
    "brand": "Apple",
    "retail": "iPhone 14 Pro",
    "sources": [
     {
-     "url": 0,
+     "url": 4,
      "sha256": "0a2c1434d5769049db9404d814f363f95b8de5c8ce738ba2951137393e6a21b3",
      "tags": {
       "IFD0:Make": 0,
-      "IFD0:Model": 1,
-      "IFD0:Software": 2,
-      "ExifIFD:LensModel": 3
+      "IFD0:Model": 29,
+      "IFD0:Software": 30,
+      "ExifIFD:LensModel": 31
      },
      "pageid": 166909490
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 15",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "bec79ac0fe336edddd90fe4e7954b6f26a2a950f1b93f90988d4d1e46f34ffe3",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 32,
+      "IFD0:Software": 33,
+      "ExifIFD:LensModel": 34
+     },
+     "member": "Apple/Apple_iPhone15.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 15 Plus",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "d6f143609583a1e1d6fe84bbaa3d930f692627916e73cb8e5b2a5763a79d369e",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 35,
+      "IFD0:Software": 36,
+      "ExifIFD:LensModel": 37
+     },
+     "member": "Apple/Apple_iPhone15Plus.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 15 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "1ebad5385b625f52d03db698707942c0181d003829b6365731d8a4f9776139a0",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 38,
+      "IFD0:Software": 39,
+      "ExifIFD:LensModel": 40
+     },
+     "member": "Apple/Apple_iPhone15Pro.jpg"
+    },
+    {
+     "url": 5,
+     "sha256": "6ee913c5fb8e8c0bbb48f895af837fd3344a9c49be63c2da54c58444beea54cb",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 38,
+      "IFD0:Software": 22,
+      "ExifIFD:LensModel": 41
+     },
+     "pageid": 178640375
+    },
+    {
+     "url": 6,
+     "sha256": "ca33944d97e500896a3a86708b0b852ada28715fd25b85c4cf8baf90aaae8c96",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 38,
+      "IFD0:Software": 42,
+      "ExifIFD:LensModel": 43
+     },
+     "pageid": 149462153
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 15 Pro Max",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "840c8c862c41b690ca4400cce7c061f6ec65ae55550171d421af5fdd2c100ee5",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 44,
+      "IFD0:Software": 45,
+      "ExifIFD:LensModel": 46
+     },
+     "member": "Apple/Apple_iPhone15ProMax.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 16",
+   "sources": [
+    {
+     "url": 7,
+     "sha256": "c9d2c5ba67f5d3b7c6f914964e81697a3d59bde70106233c30ac2dcedf7f1420",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 47,
+      "IFD0:Software": 48,
+      "ExifIFD:LensModel": 49
+     },
+     "pageid": 168907936
+    },
+    {
+     "url": 8,
+     "sha256": "b248a2f1d40f77b7e3004ccbc3fa6533bda501bb5e1e135a6f963d19a3e1d80d",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 47,
+      "IFD0:Software": 50,
+      "ExifIFD:LensModel": 49
+     },
+     "pageid": 162477251
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 16 Pro",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "894f0578e3b967d7017153ae4b4b0dceaf5a5df52413d5fc6f7b1a4440270b73",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 51,
+      "IFD0:Software": 48,
+      "ExifIFD:LensModel": 52
+     },
+     "member": "Apple/Apple_iPhone16Pro.jpg"
+    },
+    {
+     "url": 9,
+     "sha256": "221de40c2c4e686c151b5cb0ad7fde2fb9bdd07d9c7bd027419fe3749a664a1b",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 51,
+      "IFD0:Software": 30,
+      "ExifIFD:LensModel": 53
+     },
+     "pageid": 167728678
+    },
+    {
+     "url": 10,
+     "sha256": "f7952f0a768aa8a8c713a218c33e192be37d2bcddc52e9800f35eaf66e2ebf5d",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 51,
+      "IFD0:Software": 54,
+      "ExifIFD:LensModel": 53
+     },
+     "pageid": 165151949
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 16 Pro Max",
+   "sources": [
+    {
+     "url": 11,
+     "sha256": "ee5cec0fc0064dadf4e2920c5e7b74fc1c88361e887c6488a700e3d612f62e97",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 55,
+      "IFD0:Software": 48,
+      "ExifIFD:LensModel": 56
+     },
+     "pageid": 153354352
+    },
+    {
+     "url": 12,
+     "sha256": "ff84943ef55e4d9a397b4d740cd7eab6674314ba05f3fac378de28fabcdaf8ca",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 55,
+      "IFD0:Software": 54,
+      "ExifIFD:LensModel": 56
+     },
+     "pageid": 167587944
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 17",
+   "sources": [
+    {
+     "url": 13,
+     "sha256": "c75148334952e5c289bdb7b779223aa58191538c3521eb4f0381ed98230499b6",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 57,
+      "IFD0:Software": 58,
+      "ExifIFD:LensModel": 59
+     },
+     "pageid": 175913210
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 17 Pro",
+   "sources": [
+    {
+     "url": 14,
+     "sha256": "856b5f698c9f69ac736035e4fc72956ce6ad3bcfa9d08a9935d730c9ba864ec5",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 60,
+      "IFD0:Software": 61,
+      "ExifIFD:LensModel": 62
+     },
+     "pageid": 181511196
+    },
+    {
+     "url": 15,
+     "sha256": "e861d4792d45fa30d63cd6f4f154a3e1043f8180578e6f8ed21019e1634545d8",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 60,
+      "IFD0:Software": 63,
+      "ExifIFD:LensModel": 62
+     },
+     "pageid": 202649308
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 17 Pro Max",
+   "sources": [
+    {
+     "url": 16,
+     "sha256": "01eb8fb4199a846743b255db71ee3a5a733d69f65e8ac45f688f3480d36910b2",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 64,
+      "IFD0:Software": 65,
+      "ExifIFD:LensModel": 66
+     },
+     "pageid": 204140808
+    },
+    {
+     "url": 17,
+     "sha256": "f2a934f73babebb09886c6a3ff512e28b799a2015162c1e6ca50cfb89fb812a2",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 64,
+      "IFD0:Software": 67,
+      "ExifIFD:LensModel": 68
+     },
+     "pageid": 202379754
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 3G",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "f7c0185b275042f9f91d46eef3a728593e32149eecde0ee3759719329dac9ab5",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 69,
+      "IFD0:Software": 70
+     },
+     "member": "Apple/Apple_iPhone3G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 3GS",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "45104f479518d268ff7121d011cb7becc47f22f6a04fec6c6c573c2f3a37c946",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 71,
+      "IFD0:Software": 72
+     },
+     "member": "Apple/Apple_iPhone3GS.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 4S",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "2379c21ed3167a623f261c69f5bd2213a4840cd5e83a49eb1430e3b57f1d373b",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 73,
+      "IFD0:Software": 74
+     },
+     "member": "Apple/Apple_iPhone4S.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 5",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "7f585f62fb88b5003a46f8a31a48a35870cfd369e7ee453d130228c2e74cf246",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 75,
+      "IFD0:Software": 76
+     },
+     "member": "Apple/Apple_iPhone5.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "8d3658876cefd326ccf25ec3eefd9ad04c3c32c4c4a4022242c0556372a211e4",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 75,
+      "IFD0:Software": 77,
+      "ExifIFD:LensModel": 78
+     },
+     "member": "Apple/Apple_iPhone5-front.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 5c",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "ac77f190611bb2fa43f0a4f1de1b03f32d4d6262b3068d069a138c9f0e91c201",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 79,
+      "IFD0:Software": 80,
+      "ExifIFD:LensModel": 81
+     },
+     "member": "Apple/Apple_iPhone5c-front.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "8532c14cd2890d9537a0cc1fc8342fc605067b013a42943a5bf15de4bd7099e0",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 79,
+      "IFD0:Software": 82,
+      "ExifIFD:LensModel": 83
+     },
+     "member": "Apple/Apple_iPhone5c.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 5s",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "c891f4e6fbe70c4f348397960613a09c8c923a0d89b7857df68e5134c31daa9d",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 84,
+      "IFD0:Software": 85,
+      "ExifIFD:LensModel": 86
+     },
+     "member": "Apple/Apple_iPhone5s.jpg"
+    },
+    {
+     "url": 0,
+     "sha256": "440bff943147ce4f3c655dad013cb899c2245dbfa894f363f6942b3200b5dd01",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 84,
+      "IFD0:Software": 87,
+      "ExifIFD:LensModel": 88
+     },
+     "member": "Apple/Apple_iPhone5s-front.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 6",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "583965a79ce6f29e11ff7936225cf0e4e26bfa183bcc9c66b116b52818a3d500",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 89,
+      "IFD0:Software": 90,
+      "ExifIFD:LensModel": 91
+     },
+     "member": "Apple/Apple_iPhone6.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 6 Plus",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "e00b5589a01646d51cf1198d40267fa21d7797af814e6941e1687dacee65c148",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 92,
+      "IFD0:Software": 93,
+      "ExifIFD:LensModel": 94
+     },
+     "member": "Apple/Apple_iPhone6Plus.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 6s",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "b65d1e54d3ef6f2ffb850512d56868a27f7cb90f95ce423a16d6ea8f9d86bbca",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 95,
+      "IFD0:Software": 96,
+      "ExifIFD:LensModel": 97
+     },
+     "member": "Apple/Apple_iPhone6s.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 6s Plus",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "44818bb3baf30a9a77c6f870b78c50223e9a144597ca6a83cd568eefd787135d",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 98,
+      "IFD0:Software": 96,
+      "ExifIFD:LensModel": 99
+     },
+     "member": "Apple/Apple_iPhone6sPlus.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 7",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "ea7f4656e61e31115bba7b6fbae1765693f9fe7e0e560f80d6bfd3442f108368",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 100,
+      "IFD0:Software": 101,
+      "ExifIFD:LensModel": 102
+     },
+     "member": "Apple/Apple_iPhone7.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 7 Plus",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "a9ae7fe55b22cff8f0a914ef24a23ae75f320f86b1239cd44f8b9a01c3048bae",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 103,
+      "IFD0:Software": 104,
+      "ExifIFD:LensModel": 105
+     },
+     "member": "Apple/Apple_iPhone7Plus.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 8",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "d1397df5bd8886cb0899c32e4a6cb015e21a0a5a08c3ea3e40989dc24a85ac2d",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 106,
+      "IFD0:Software": 107,
+      "ExifIFD:LensModel": 108
+     },
+     "member": "Apple/Apple_iPhone8.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone 8 Plus",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "d0a13bcb7376ed50de4b3ce33bbd991c134959b41da6ed31aca8ace91211d2df",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 109,
+      "IFD0:Software": 110,
+      "ExifIFD:LensModel": 111
+     },
+     "member": "Apple/Apple_iPhone8Plus.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone SE",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "fd024b7c2e3250c738378bf191f6d4a7a609694c26aa9251fe60da054a7c5a9f",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 112,
+      "IFD0:Software": 113,
+      "ExifIFD:LensModel": 114
+     },
+     "member": "Apple/Apple_iPhoneSE.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone SE (2nd generation)",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "f9669545db656dbe79aed9043df62ffd86957e7ed7135c1631d88e79714636cf",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 115,
+      "IFD0:Software": 116,
+      "ExifIFD:LensModel": 117
+     },
+     "member": "Apple/Apple_iPhoneSE_2nd_generation.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone X",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "eb426f1a39688a85d913ca7b3201d61b8d65f16f755566a3ba53f4b4d241f5cc",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 118,
+      "IFD0:Software": 119,
+      "ExifIFD:LensModel": 120
+     },
+     "member": "Apple/Apple_iPhoneX.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone XR",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "b19180f6c75bb9c9137e94e74dd8ecb8c19a43134fe183d3e7a69ad970d3ae02",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 121,
+      "IFD0:Software": 122,
+      "ExifIFD:LensModel": 123
+     },
+     "member": "Apple/Apple_iPhoneXR.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone XS",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "0d9f42df89a9c66b1d74c4329601d43703f3dc93daca8606f0d202d88de66301",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 124,
+      "IFD0:Software": 122,
+      "ExifIFD:LensModel": 125
+     },
+     "member": "Apple/Apple_iPhoneXS.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Apple",
+   "retail": "iPhone XS Max",
+   "sources": [
+    {
+     "url": 0,
+     "sha256": "33ae1dd9b63b63953dc63e3ef566f4938a7dbd0aca38afe04434c2ec00a2d1d8",
+     "tags": {
+      "IFD0:Make": 0,
+      "IFD0:Model": 126,
+      "IFD0:Software": 127,
+      "ExifIFD:LensModel": 128
+     },
+     "member": "Apple/Apple_iPhoneXS_Max.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "0387533447b438c8f1d22d64e19815bd4d51b7d64cdf31a0471acfc6670f93e2",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 130,
+      "IFD0:Software": 131
+     },
+     "member": "Google/GooglePixel.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 10",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "5040c54b2eaec33066087a79ec3e04fa60e500cd83b63f6568a9aa0cc05a4cc8",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 132,
+      "IFD0:Software": 133,
+      "ExifIFD:LensModel": 134
+     },
+     "member": "Google/GooglePixel10.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 10 Pro XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "180a299a62043e96ae3c4144e06f357b3f9d1b1b511c2eeca471e780ff17f0e5",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 135,
+      "IFD0:Software": 136,
+      "ExifIFD:LensModel": 137
+     },
+     "member": "Google/GooglePixel10ProXL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 10a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "409d29cbdaa612d3572e577c77eddf816b28c31225f2b4cbd16d265e6a1818d2",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 138,
+      "IFD0:Software": 139,
+      "ExifIFD:LensModel": 140
+     },
+     "member": "Google/GooglePixel10a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 2",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "fef64d6515eaf0ab95d9ff382b89d357cd9b5e31443b6dff8c084130a0342514",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 141,
+      "IFD0:Software": 142
+     },
+     "member": "Google/GooglePixel2.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 2 XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "63fb14a4abc9332d87e73f932f612f179469604c1373cc59a1adb4616d1fd7a3",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 143,
+      "IFD0:Software": 144
+     },
+     "member": "Google/GooglePixel2XL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 3",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "7ee6297947e3d11ae96865ffb4b22617b9e14e8d6770d3a1b3c7a097ed52f8a3",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 145,
+      "IFD0:Software": 146
+     },
+     "member": "Google/GooglePixel3.jpg"
+    },
+    {
+     "url": 19,
+     "sha256": "3e3eea7536be4782911efe8697fe6d51655b87dec7ef5f8deb6e1b5632f49025",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 145,
+      "IFD0:Software": 147,
+      "ExifIFD:LensModel": 148
+     },
+     "pageid": 124248036
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 3 XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "3e3c42a4f229fc861abb1faf27304cdc7ebec90c98cef517d250864fae465f61",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 149,
+      "IFD0:Software": 150
+     },
+     "member": "Google/GooglePixel3XL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 3a XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "2c928cd2440257661e391c8f89039bb8668b6a984336c6d932a29a7f842242b5",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 151,
+      "IFD0:Software": 152
+     },
+     "member": "Google/GooglePixel3aXL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 4",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "202b19bb0ee29d3f6000f18b331e15d60bc4f766420300add2ce02a6c1a94329",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 153,
+      "IFD0:Software": 154
+     },
+     "member": "Google/GooglePixel4.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 4 XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "5f7d4ab5eb2607cdfd60a1ebe66d2ca760e35ba2fc699513470483d472e8447f",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 155,
+      "IFD0:Software": 156
+     },
+     "member": "Google/GooglePixel4XL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 4a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "720c658f8a1d26256e2fd6ac3956a7485d96b2e5e6658b729d9c1478f63d679f",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 157,
+      "IFD0:Software": 158
+     },
+     "member": "Google/GooglePixel4a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 4a (5G)",
+   "sources": [
+    {
+     "url": 20,
+     "sha256": "3ccfe4460bfb84a56cefd3f6ddbc1c4a4b4527459308abf34dccbda03b40ac76",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 159,
+      "IFD0:Software": 160,
+      "ExifIFD:LensModel": 161
+     },
+     "pageid": 113937410
+    },
+    {
+     "url": 21,
+     "sha256": "3c75be4f4d45acba246bb2e913701ec2d3bf39ed0f54a310abdf2a000886ca7f",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 159,
+      "IFD0:Software": 162,
+      "ExifIFD:LensModel": 163
+     },
+     "pageid": 122730895
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 5",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "332a580548bce35a1afa1b9afe859cb9e2995a3e02fe30b1b1ab72068e9fcfb1",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 164,
+      "IFD0:Software": 165
+     },
+     "member": "Google/GooglePixel5.jpg"
+    },
+    {
+     "url": 22,
+     "sha256": "429096efd523f7df1c28620f460f37bb28a65c58c138335328ac102091b80114",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 164,
+      "IFD0:Software": 166,
+      "ExifIFD:LensModel": 167
+     },
+     "pageid": 149631939
+    },
+    {
+     "url": 23,
+     "sha256": "3ed444234ac252d42d296b2fcabba87c90d7761d690d268feee2702b155e9d28",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 164,
+      "IFD0:Software": 168,
+      "ExifIFD:LensModel": 167
+     },
+     "pageid": 149218824
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 6a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "fca4e15625425a0c098bc366e51b1f6d89426dcddf4ff5b9f8b95cf164f8a7e0",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 169,
+      "IFD0:Software": 170,
+      "ExifIFD:LensModel": 171
+     },
+     "member": "Google/GooglePixel6a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 7",
+   "sources": [
+    {
+     "url": 24,
+     "sha256": "b67bf1057a831ad8c798556023fae8a1dcbb1018d61bdbbb50aff28fa64cdb35",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 172,
+      "IFD0:Software": 173,
+      "ExifIFD:LensModel": 174
+     },
+     "pageid": 125969237
+    },
+    {
+     "url": 25,
+     "sha256": "69a75f624c98dd29f3a5880c93d7e8543b3edaf9302fb5ba8e8c86d18453b076",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 172,
+      "IFD0:Software": 170,
+      "ExifIFD:LensModel": 174
+     },
+     "pageid": 187548121
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 7 Pro",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "1b1855f190a637a46ba9b0a2682ba8ba9b5ce4eab17d42b56ef3c3e82ae4389c",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 175,
+      "IFD0:Software": 176,
+      "ExifIFD:LensModel": 177
+     },
+     "member": "Google/GooglePixel7Pro.jpg"
+    },
+    {
+     "url": 26,
+     "sha256": "740877db72b7eb20fcefcd6369c0e53b46e9fb306d44688dc54e08498d2fbfa1",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 175,
+      "IFD0:Software": 178,
+      "ExifIFD:LensModel": 179
+     },
+     "pageid": 164761310
+    },
+    {
+     "url": 27,
+     "sha256": "2fbe5383d50af97b9cef3aa2bb745c4f619d69f1128a208ad9a3f3e8c38a8936",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 175,
+      "IFD0:Software": 180,
+      "ExifIFD:LensModel": 181
+     },
+     "pageid": 150846903
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 7a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "c74cc22f427fda3800deaccabbf1654f3b3f0d1e29e586bac6dce4b131c85b28",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 182,
+      "IFD0:Software": 183,
+      "ExifIFD:LensModel": 184
+     },
+     "member": "Google/GooglePixel7a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 8",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "dc195a3d3914ba6d30dd781c4dfe0e45d97566d24b6b9065a162134f9f1bc268",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 185,
+      "IFD0:Software": 186,
+      "ExifIFD:LensModel": 187
+     },
+     "member": "Google/GooglePixel8.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 8 Pro",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "fc05a49241b0211c18619e945481888186bbc32356e714f235dc3feb60945d69",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 188,
+      "IFD0:Software": 186,
+      "ExifIFD:LensModel": 189
+     },
+     "member": "Google/GooglePixel8Pro.jpg"
+    },
+    {
+     "url": 28,
+     "sha256": "83e5ceed35c730cf66986acf8fb5b1ca0a41e287dd4154d0bf27bf1198c1d042",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 188,
+      "IFD0:Software": 190,
+      "ExifIFD:LensModel": 189
+     },
+     "pageid": 201017252
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 8a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "de1f0246cee0a6a3850d95d89be9b074dfdc54e12c906cf2981417e971a29730",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 191,
+      "IFD0:Software": 192,
+      "ExifIFD:LensModel": 193
+     },
+     "member": "Google/GooglePixel8a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 9",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "6a5cf6d1b4720bca9263f3faa3d8e39e8812020bfe770802f956f2b78724d4f3",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 194,
+      "IFD0:Software": 195,
+      "ExifIFD:LensModel": 196
+     },
+     "member": "Google/GooglePixel9.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 9 Pro",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "0e23d2b0af056816e3ffd9953fb5ac630cbeeb965899b73aff26e7dfa6d803ac",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 197,
+      "IFD0:Software": 198,
+      "ExifIFD:LensModel": 199
+     },
+     "member": "Google/GooglePixel9Pro.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 9 Pro Fold",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "f74f03fd7942980d67ef257b9b1c062c7e53c2620ce66a27ff1ba79f74e2bfbd",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 200,
+      "IFD0:Software": 201,
+      "ExifIFD:LensModel": 202
+     },
+     "member": "Google/GooglePixel9ProFold.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel 9a",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "2570fbe88b288a43c184fb1998dc076c9c75b5f6c3e04a57b754f38e2bd476e5",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 203,
+      "IFD0:Software": 204,
+      "ExifIFD:LensModel": 205
+     },
+     "member": "Google/GooglePixel9a.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Google",
+   "retail": "Pixel XL",
+   "sources": [
+    {
+     "url": 18,
+     "sha256": "607956b10fe58e01dcd258436d97e182b0af088e40d72ca6c12be91a4db4d2ae",
+     "tags": {
+      "IFD0:Make": 129,
+      "IFD0:Model": 206,
+      "IFD0:Software": 207
+     },
+     "member": "Google/GooglePixelXL.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Droid Bionic",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Droid Bionic",
+    "code": "DROID BIONIC"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "61fa29e86e96c282b3617177f3185299fe46c064b805755aba3edae1aad885c4",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 209,
+      "IFD0:Software": 210
+     },
+     "member": "Motorola/MotorolaDROID_BIONIC.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "DROID RAZR",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "12d33118da4390b54b723e6fd07722901a19dd8c5bd3744a312b902594c02f8a",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 211
+     },
+     "member": "Motorola/MotorolaDROID_RAZR.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "DROID RAZR HD",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "3b6ab9e2285ff02fb36c79214fbaad9fe7ef5da1ecc151baad67611a90f7d389",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 212,
+      "IFD0:Software": 210
+     },
+     "member": "Motorola/MotorolaDROID_RAZR_HD.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Droid X2",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Droid X2",
+    "code": "DROID X2"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "c31c24a35293a951a811989835adb86bce7961475e4e1bbab33a41831ae6118e",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 213,
+      "IFD0:Software": 214
+     },
+     "member": "Motorola/MotorolaDROID_X2.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "CLIQ",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "CLIQ",
+    "code": "MB200"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "e064aa06e84f2043fd6c707d44388435e31e572da5fb48ca0b765979460e012a",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 215
+     },
+     "member": "Motorola/MotorolaMB200.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Backflip",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Backflip",
+    "code": "MB300"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "7822d9b398f1f1fd8924e5d85b124d3bb6075bea0986f2c25cd68f8f7ef5206e",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 216
+     },
+     "member": "Motorola/MotorolaMB300.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Atrix",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Atrix",
+    "code": "MB860"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "8691553c2e67f0c5f6d7d7f935682bce07e16fd9867bad7e3fb3196b6943b20c",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 217
+     },
+     "member": "Motorola/MotorolaMB860.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Droid",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Droid",
+    "code": "Milestone"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "a85ac64e2563e7cf2dda23cf90734b9bff0b05e136eb87643e7b819cefdb5f3f",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 218,
+      "IFD0:Software": 219
+     },
+     "member": "Motorola/MotorolaMilestone.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto G (4)",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "96cc5952c317d948848580cc180a9a30c230e152d796a4ddbdd3db5dd0169911",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 220,
+      "IFD0:Software": 221
+     },
+     "member": "Motorola/MotorolaMotoG.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto G with 4G LTE (1st Gen)",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto G with 4G LTE (1st Gen)",
+    "code": "XT1039"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "a79d58f51dee49014a7fc2c32336ff8372305634887bc7cd6bb1e1da15a86f39",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 222
+     },
+     "member": "Motorola/MotorolaXT1039.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X (1st Gen)",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X (1st Gen)",
+    "code": "XT1052"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "fd9e9dd313eac1a3d903bab5b799d49aa29eddf0191874d88f98a23b45072531",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 223
+     },
+     "member": "Motorola/MotorolaXT1052.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X (1st Gen)",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X (1st Gen)",
+    "code": "XT1060"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "32a8e246295017c4995bd78e088cc788b1a2f8cbe4b204e2f1c2452691e14629",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 224
+     },
+     "member": "Motorola/MotorolaXT1060.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto G (2nd Gen)",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto G (2nd Gen)",
+    "code": "XT1068"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "a5253ae38ec699a785401026ae673578f2f59809cbc3ea8dbf15c75c94c26d95",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 225
+     },
+     "member": "Motorola/MotorolaXT1068.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X Play",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X Play",
+    "code": "XT1562"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "c9cc64a920c1916a965b355bc6934d63bb8a9a6be5f88db252f6bb5f653f6620",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 226
+     },
+     "member": "Motorola/MotorolaXT1562.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X Style",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X Style",
+    "code": "XT1572"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "b7acc41a025b0536dafdc83bec79ad2ecda44c4b348ad57c2935445513ef709b",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 227,
+      "IFD0:Software": 228
+     },
+     "member": "Motorola/MotorolaXT1572.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X Pure Edition",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X Pure Edition",
+    "code": "XT1575"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "213867ef19d0c36b95049ae70fd6411df9112c98a0461bb3e7137190927fa472",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 229,
+      "IFD0:Software": 230
+     },
+     "member": "Motorola/MotorolaXT1575.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto X Force",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto X Force",
+    "code": "XT1580"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "cdc5c489f5883c2c9576445b7324131c60a2d5bd8c5093de90966bbd496753e3",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 231,
+      "IFD0:Software": 232
+     },
+     "member": "Motorola/MotorolaXT1580.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "DROID Turbo 2",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "DROID Turbo 2",
+    "code": "XT1585"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "13c1e667a291f03afadc46f6cc7d0280e7ab58a01a3e1d076ed3b9931d51e6e2",
+     "tags": {
+      "IFD0:Make": 208,
+      "IFD0:Model": 233,
+      "IFD0:Software": 234
+     },
+     "member": "Motorola/MotorolaXT1585.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 7 Pro",
+   "google_play": {
+    "brand": "OnePlus",
+    "name": "OnePlus 7 Pro",
+    "code": "GM1913"
+   },
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "5094212bc687d181fcccc4e774bab8026b515720f4d5f17dc565f1cd0a2545b1",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 236
+     },
+     "member": "OnePlus/OnePlusGM1913.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 7T Pro",
+   "google_play": {
+    "brand": "OnePlus",
+    "name": "OnePlus 7T Pro",
+    "code": "HD1913"
+   },
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "0fece21c2f2fec3f66c9e97f2f81a607f5b652091cf5df64449dc74132ddc5eb",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 237
+     },
+     "member": "OnePlus/OnePlusHD1913.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 8 Pro",
+   "google_play": {
+    "brand": "OnePlus",
+    "name": "OnePlus 8 Pro",
+    "code": "IN2023"
+   },
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "f76bff0c2d813872705e729f4bd855f1d07841ae6f916a2836d391d3046bb612",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 238
+     },
+     "member": "OnePlus/OnePlusIN2023.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "ONEPLUS A3003",
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "c94a9bfcf080d5cfc7f0fbd6f43dbbcfce8bbea8a98edf837cab98393796dbdd",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 239,
+      "IFD0:Software": 240
+     },
+     "member": "OnePlus/OnePlusA3003.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus5T",
+   "google_play": {
+    "brand": "OnePlus",
+    "name": "OnePlus5T",
+    "code": "ONEPLUS A5010"
+   },
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "11db31329e88bcada54b34766b412ef1163da65da586307f438eb33d24a8d9a4",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 241,
+      "IFD0:Software": 242
+     },
+     "member": "OnePlus/OnePlusA5010.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 6",
+   "google_play": {
+    "brand": "OnePlus",
+    "name": "OnePlus 6",
+    "code": "ONEPLUS A6003"
+   },
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "c7f4852b321e3a912ac44396a9a824ec0ce5e701338f253fed9ac1a1bef58ed6",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 243
+     },
+     "member": "OnePlus/OnePlusA6003.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 12",
+   "sources": [
+    {
+     "url": 31,
+     "sha256": "e242a3eedbce7c537967489be74f5551573f5b47cb717c588038155ed5591265",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 244,
+      "ExifIFD:LensModel": 245
+     },
+     "pageid": 147856722
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus 13",
+   "sources": [
+    {
+     "url": 32,
+     "sha256": "f6f971491b026b34900aa3596da1b4e3e929c48195bd1052c800165e924ceb26",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 246
+     },
+     "pageid": 162795341
+    }
+   ]
+  },
+  {
+   "brand": "OnePlus",
+   "retail": "OnePlus Open",
+   "sources": [
+    {
+     "url": 30,
+     "sha256": "857f97877837492b789833cbe6d5ce038fb8c8761fee21800d75869a2d6eee94",
+     "tags": {
+      "IFD0:Make": 235,
+      "IFD0:Model": 247,
+      "ExifIFD:LensModel": 248
+     },
+     "member": "OnePlus/OnePlusOpen.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3 Mini",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3 Mini",
+    "code": "GT-I8190"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "f69bb3f31a28f29759ab975ef87527de7e47eea32603cbfd0a5ee80e92ead1bd",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 250,
+      "IFD0:Software": 251
+     },
+     "member": "Samsung/SamsungGT-I8190.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3 Mini",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3 Mini",
+    "code": "GT-I8200L"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "eae837eff03bb0f84a0b14504b23ac3415b3be153f02014e8f6671037cda3dad",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 252,
+      "IFD0:Software": 253
+     },
+     "member": "Samsung/SamsungGT-I8200L.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4 Mini",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4 Mini",
+    "code": "GT-I9192"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "a3dad5e1a5c07b01f1ad01be5c9b0bd176b4f10b60980c04bf5612ee487f0892",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 254,
+      "IFD0:Software": 255
+     },
+     "member": "Samsung/SamsungGT-I9192.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4 Mini",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4 Mini",
+    "code": "GT-I9195"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "0558282c01d4d88dadbae651ac21f5fcbe31bacf657394a0d169f4217398fd4b",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 256,
+      "IFD0:Software": 257
+     },
+     "member": "Samsung/SamsungGT-I9195.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4 Active",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4 Active",
+    "code": "GT-I9295"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "67331d2635ff781e3cbafc3e712884fb0e9d310cddae30e1ebe6e49edf52cd2a",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 258,
+      "IFD0:Software": 259
+     },
+     "member": "Samsung/SamsungGT-I9295.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3",
+    "code": "GT-I9300"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "37697df9f9a9c444de695319f587922875a81709e0434480e6dfee035e258f6d",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 260,
+      "IFD0:Software": 261
+     },
+     "member": "Samsung/SamsungGT-I9300.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3 Neo",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3 Neo",
+    "code": "GT-I9301I"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "82259f141ae2fd3affd13a097e9a000490fcd8829657885008ab864dc9f9671a",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 262,
+      "IFD0:Software": 263
+     },
+     "member": "Samsung/SamsungGT-I9301I.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4",
+    "code": "GT-I9500"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "87f0a06c8ce0edd604e56d49af8b5410f17e233390511de6d7ba153d4b7ab9f5",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 264,
+      "IFD0:Software": 265
+     },
+     "member": "Samsung/SamsungGT-I9500.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4",
+    "code": "GT-I9505"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "7f2460f63af82ea2fdd2378771a2123cf4bfa99f3be68f286aaa3fc9a93e78be",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 266,
+      "IFD0:Software": 267
+     },
+     "member": "Samsung/SamsungGT-I9505.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4",
+    "code": "SAMSUNG-SGH-I337"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "17e4f8b4d43b6377e9f34bc457ac9b1c2762ff6de9437afddb6999b32258c36a",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 268,
+      "IFD0:Software": 269
+     },
+     "member": "Samsung/SamsungSGH-I337.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S2",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S2",
+    "code": "SAMSUNG-SGH-I777"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "ff30167db8784895a6e5180b8a85960e7e7ab598a0c90664870fb181e24470b6",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 270,
+      "IFD0:Software": 271
+     },
+     "member": "Samsung/SamsungSGH-I777.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4 Zoom",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4 Zoom",
+    "code": "SAMSUNG-SM-C105A"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "8d75acd8706ee4054eaf46ced9c7181af0c8f646c0d8a53f181ae3a454640419",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 272,
+      "IFD0:Software": 273
+     },
+     "member": "Samsung/SamsungSM-C105A.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3",
+    "code": "SCH-I535"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "431d0a4046f12354564f5c40e71b9af8999dc45473db5e253ef8c40420342596",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 274,
+      "IFD0:Software": 275
+     },
+     "member": "Samsung/SamsungSCH-I535.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S3",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S3",
+    "code": "SGH-I747M"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "a545024da82b4bf01f425e3ea540e54cf12de3a1c0022e561567be613cca1938",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 276,
+      "IFD0:Software": 277
+     },
+     "member": "Samsung/SamsungSGH-I747M.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S4 Zoom",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S4 Zoom",
+    "code": "SM-C101"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "23ec77f75071d8c8298f70a2070b45e972c35a510903887163be5579034824c7",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 278,
+      "IFD0:Software": 279
+     },
+     "member": "Samsung/SamsungSM-C101.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S5 mini",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S5 mini",
+    "code": "SM-G800F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "8257bb2a30a0c4dd0558acf7a6469cd06e0484493875b3fd242a71801d5f33bb",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 280,
+      "IFD0:Software": 263
+     },
+     "member": "Samsung/SamsungSM-G800F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S5",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S5",
+    "code": "SM-G900F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "b7788c7ed011613493fab848038177d856ed8e4b40dc113e300dd0c85512b271",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 281,
+      "IFD0:Software": 282
+     },
+     "member": "Samsung/SamsungSM-G900F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S5",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S5",
+    "code": "SM-G900V"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "38c967f67d8bd79fb2cc732b408fd2b292ed71dfc9800d3bf1ea5742c3e8d0d2",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 283,
+      "IFD0:Software": 284
+     },
+     "member": "Samsung/SamsungSM-G900V.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S2 Epic",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S2 Epic",
+    "code": "SPH-D710"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "d20fbab22c5e156c0e5a79666643bc100bcc3a72346a3ebc146da998bdd5650e",
+     "tags": {
+      "IFD0:Make": 249,
+      "IFD0:Model": 285,
+      "IFD0:Software": 286
+     },
+     "member": "Samsung/SamsungSPH-D710.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S2",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S2",
+    "code": "GT-I9100"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "3450a6630d534914438b940014174306dee8dc1927f010c0c3553a0eed3ef6cf",
+     "tags": {
+      "IFD0:Make": 287,
+      "IFD0:Model": 288
+     },
+     "member": "Samsung/SamsungGT-I9100.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia SP",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia SP",
+    "code": "C5303"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "2c459a427c8038288597e752183df8ea9cce3ab43bb4fcdad1c9529245eba525",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 290,
+      "IFD0:Software": 291
+     },
+     "member": "SonyEricsson/SonyC5303.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia ZL",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia ZL",
+    "code": "C6502"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "d7069e21347307aa417c69a29a900be7d4f8fd36a2e163dce08c837168089438",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 292,
+      "IFD0:Software": 293
+     },
+     "member": "SonyEricsson/SonyC6502.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z",
+    "code": "C6603"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "6e2a2396210620b95d0e521dde69828a41b27898a8ae07786604568976dd1d04",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 294,
+      "IFD0:Software": 295
+     },
+     "member": "SonyEricsson/SonyC6603.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z Ultra",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z Ultra",
+    "code": "C6833"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "4c510638f97b46aaed30ca98dff264bd1a24ba558d36c95276b0394dcc4ebee9",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 296,
+      "IFD0:Software": 210
+     },
+     "member": "SonyEricsson/SonyC6833.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z1",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z1",
+    "code": "C6902"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "28ae6fc3e332d5469a91ddbc95d1a6c9a1ba58426c0d6f922e4ddb54b9827f4f",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 297,
+      "IFD0:Software": 298
+     },
+     "member": "SonyEricsson/SonyC6902.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z1",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z1",
+    "code": "C6903"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "31021d3e63fe2bc9e72d33c1081fb9f88ba990f0926e7c73b2835c7df0c69fbd",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 299,
+      "IFD0:Software": 300
+     },
+     "member": "SonyEricsson/SonyC6903.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z1 Compact",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z1 Compact",
+    "code": "D5503"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "aec2cb354985fc14c6513038c4ad8cde12d4e89108496e939ba93cf0ffd6061f",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 301,
+      "IFD0:Software": 302
+     },
+     "member": "SonyEricsson/SonyD5503.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z3 Compact",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z3 Compact",
+    "code": "D5833"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "7b44ee4cb902a3d3a3b7759259e1b5c202c8d7fa4cbc78fcc3674dcb2a81cc24",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 303,
+      "IFD0:Software": 304
+     },
+     "member": "SonyEricsson/SonyD5833.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z2",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z2",
+    "code": "D6503"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "ee19a4c7078425c38268809a7da264e6bf2cab95490e2f0092a886edc2169047",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 305,
+      "IFD0:Software": 306
+     },
+     "member": "SonyEricsson/SonyD6503.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z3",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z3",
+    "code": "D6603"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "ca0949de72b065cb944cece644485389d102305c026c92c8045578ac9dfcd4dd",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 307,
+      "IFD0:Software": 308
+     },
+     "member": "SonyEricsson/SonyD6603.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z3",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z3",
+    "code": "D6653"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "a0d43bfbd195e272e7a157871725e4d8c97e252dcba6bc5b947c3d5a3d458d36",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 309,
+      "IFD0:Software": 304
+     },
+     "member": "SonyEricsson/SonyD6653.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia M4 Aqua",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia™ M4 Aqua",
+    "code": "E2306"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "2ec502160ffce47a60343da0078d30f223cf259b98d3000b366f27419806e7ce",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 310,
+      "IFD0:Software": 263
+     },
+     "member": "SonyEricsson/SonyE2306.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z5 Compact",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z5 Compact",
+    "code": "E5823"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "1e0939b7950c0884d8204cc41c6cbb0a58e862c6b2840c7475ea042042ffaa36",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 311,
+      "IFD0:Software": 263
+     },
+     "member": "SonyEricsson/SonyE5823.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z5",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z5",
+    "code": "E6653"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "4b75fa95c3713cb996b276ce816d2fdf572fd3d096087a2779baf1572f8c1443",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 312,
+      "IFD0:Software": 313
+     },
+     "member": "SonyEricsson/SonyE6653.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia Z5 Premium",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia Z5 Premium",
+    "code": "E6853"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "5703ac7088a014799055bebfbb689bf365c4a40f825ec94a0284e91f148a37bc",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 314,
+      "IFD0:Software": 315
+     },
+     "member": "SonyEricsson/SonyE6853.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia X Compact",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia X Compact",
+    "code": "F5321"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "65f0efeaa0bc0d13b3bc67b5bc0a7b71f7dfdfa58899e978b0f5618602fd0c87",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 316,
+      "IFD0:Software": 317
+     },
+     "member": "SonyEricsson/SonyF5321.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia XZ",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia XZ",
+    "code": "F8331"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "6f51f25bcc88b3221ae39465c5b451ff4698789935f8d6b159b4954ae10d4007",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 318,
+      "IFD0:Software": 319
+     },
+     "member": "SonyEricsson/SonyF8331.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia XZ1 Compact",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia XZ1 Compact",
+    "code": "G8441"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "ae297bae495209fe335da1d014ac32985732953a97f15738c8735a23fce2af55",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 320,
+      "IFD0:Software": 321
+     },
+     "member": "SonyEricsson/SonyG8441.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia XZ3",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia XZ3",
+    "code": "H8416"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "a263fab442fc9ce67e568009b7277ce00815284ce30593edacff3f76621c636d",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 322,
+      "IFD0:Software": 323
+     },
+     "member": "SonyEricsson/SonyH8416.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 1",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 1",
+    "code": "J8110"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "e43e7d82296547dd5851dde8207a09ac4274a38711a58abe9c566967f926ca07",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 324,
+      "IFD0:Software": 325
+     },
+     "member": "SonyEricsson/SonyJ8110.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 5",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 5",
+    "code": "J8210"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "bf8845343c6ca7808559a016ed68c7c5bb70331c66a09f2c1495f6b53bc61f10",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 326,
+      "IFD0:Software": 327
+     },
+     "member": "SonyEricsson/SonyJ8210.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 5 II",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 5 II",
+    "code": "XQ-AS52"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "3f0c9c9b5cf927eec1d5d0c220a6789d3c981fcc227b9d4fe6c6e7713484110b",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 328,
+      "IFD0:Software": 329
+     },
+     "member": "SonyEricsson/SonyXQ-AS52.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 1 II",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 1 II",
+    "code": "XQ-AT51"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "469ee8911e10eb8496caed79f50a6af0b824bedcbba983ca3dc7290722b58454",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 330,
+      "IFD0:Software": 331
+     },
+     "member": "SonyEricsson/SonyXQ-AT51.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 1 III",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 1 III",
+    "code": "XQ-BC52"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "1b930cbf44b2e1cfeee548dc98c7e7ffe261b96948e565f6faf3914febbf80b7",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 332,
+      "IFD0:Software": 333
+     },
+     "member": "SonyEricsson/SonyXQ-BC52.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia PRO-I",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia PRO-I",
+    "code": "XQ-BE52"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "2cd4a8eef6d156c898402c1b8e5de9ba394695dd917a2e72209e2e26ea1aba28",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 334,
+      "IFD0:Software": 335
+     },
+     "member": "SonyEricsson/SonyXQ-BE52.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 5 III",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 5 III",
+    "code": "XQ-BQ52"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "af790aa1de952175b55c582b5baaf9789069a86fa1bc8ad95bb364f9e5b88072",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 336,
+      "IFD0:Software": 337
+     },
+     "member": "SonyEricsson/SonyXQ-BQ52.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 1 IV",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 1 IV",
+    "code": "XQ-CT54"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "fdc3642cde7c404209f21f5205c034bfaf7df8972e70335373fb0d87d5185485",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 338,
+      "IFD0:Software": 339
+     },
+     "member": "SonyEricsson/SonyXQ-CT54.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Sony",
+   "retail": "Xperia 1 VI",
+   "google_play": {
+    "brand": "Sony",
+    "name": "Xperia 1 VI",
+    "code": "XQ-EC54"
+   },
+   "sources": [
+    {
+     "url": 34,
+     "sha256": "bf4b176dd93b98f0bb00a6dd2edc4cd4c5ee0e5fc617f48ff1489dbb89b5cbca",
+     "tags": {
+      "IFD0:Make": 289,
+      "IFD0:Model": 340,
+      "IFD0:Software": 341
+     },
+     "member": "SonyEricsson/SonyXQ-EC54.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "HM1S",
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "55598f451edb7681ad4efa895ca4598253d04deabec7f59a0a9729732a8a2a66",
+     "tags": {
+      "IFD0:Make": 342,
+      "IFD0:Model": 343
+     },
+     "member": "Xiaomi/XiaomiHM1S.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "MI4",
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "bafe93e76871d03b13c5f8deaafc684eb7c4c161e21ad49ab2e65dae12a5274e",
+     "tags": {
+      "IFD0:Make": 342,
+      "IFD0:Model": 344
+     },
+     "member": "Xiaomi/XiaomiMI4.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Xiaomi 11T",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Xiaomi 11T",
+    "code": "21081111RG"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "80ecc11696a1b97591cfe7af6093e01d6728fb4117796d8c7d610b8d22645e67",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 346,
+      "IFD0:Software": 214
+     },
+     "member": "Xiaomi/Xiaomi21081111RG.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Redmi 9T",
+   "google_play": {
+    "brand": "Redmi",
+    "name": "Redmi 9T",
+    "code": "M2010J19SY"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "8051cf56dcb9cb5fee51ac81d2bfd705b061841bb5073cb5409e444ed1bf3444",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 347
+     },
+     "member": "Xiaomi/XiaomiM2010J19SY.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Redmi Note 10 Pro",
+   "google_play": {
+    "brand": "Redmi",
+    "name": "Redmi Note 10 Pro",
+    "code": "M2101K6G"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "b47e24bc58ae18528a5bfcb4e0d11697d3c4e4be614ebc1b9c41a8cddcb81c2b",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 348
+     },
+     "member": "Xiaomi/XiaomiM2101K6G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Mi 11 Ultra",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Mi 11 Ultra",
+    "code": "M2102K1G"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "7f7caf707a731c6fdb7a6563d3934f74ff2877de2e091f88593d5effbe7a136e",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 349
+     },
+     "member": "Xiaomi/XiaomiM2102K1G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "MI 4s",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "MI 4s",
+    "code": "MI 4S"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "a66beaf266c23a64106d6dfdcac4434829b98200e3fb43420c9330e06d7b1fe4",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 350,
+      "IFD0:Software": 351
+     },
+     "member": "Xiaomi/XiaomiMI4S.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Mi 5",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Mi 5",
+    "code": "MI 5"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "69e0ced393dc387f0e3cf33de9cc6fd60dbe51faab7d6db93341d53ded2b8111",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 352,
+      "IFD0:Software": 353
+     },
+     "member": "Xiaomi/XiaomiMI5.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "MI 8",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "MI 8",
+    "code": "MI 8"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "58d5db25266f50f39217c62dbf5e2fe2da25e47f01d19629d58eb670812142d5",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 354
+     },
+     "member": "Xiaomi/XiaomiMI8.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "MI MAX",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "MI MAX",
+    "code": "MI MAX"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "3cd5233f1beb4bcd6b59b87c6d44ecd76fbd2552460338c3fa94bd3b2299116b",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 355,
+      "IFD0:Software": 356
+     },
+     "member": "Xiaomi/XiaomiMI_MAX.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "MI NOTE Pro",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "MI NOTE Pro",
+    "code": "MI NOTE Pro"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "430bfac54c28556c9669235544a8b3b2da59e8b4be1492907235db652166295e",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 357,
+      "IFD0:Software": 358
+     },
+     "member": "Xiaomi/XiaomiMI_NOTE_Pro.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Mi 4i",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Mi 4i",
+    "code": "Mi 4i"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "ae60ee6496a2ef74e5b8e86e15e97e5714a9f28e8a4fa520a1973df8dd6289d0",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 359,
+      "IFD0:Software": 263
+     },
+     "member": "Xiaomi/XiaomiMi4i.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Mi A2 Lite",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Mi A2 Lite",
+    "code": "Mi A2 Lite"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "069e1757f9fb2f1e86d735f9f88616b9f0dc20c2ce45cc619386618cd4e4b744",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 360,
+      "IFD0:Software": 361
+     },
+     "member": "Xiaomi/XiaomiMiA2Lite.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "POCO F1",
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "36d37e595de352f11d858e750e0e4460b9ccb509e8c23f96286378f09c6fc9da",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 362
+     },
+     "member": "Xiaomi/XiaomiPOCO_F1.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "HM Note 2",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "HM Note 2",
+    "code": "Redmi Note 2"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "9e6ea42f7de334268f8d6f0d98aeb2815161856595c7be9789065b03675181b0",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 363,
+      "IFD0:Software": 364
+     },
+     "member": "Xiaomi/XiaomiRedmiNote2.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Redmi Note 8T",
+   "google_play": {
+    "brand": "Redmi",
+    "name": "Redmi Note 8T",
+    "code": "Redmi Note 8T"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "7755a16ca832a7a7cd9077eef1a39ebcc7610276a7da4e13c6d395a49747d40d",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 365,
+      "IFD0:Software": 366
+     },
+     "member": "Xiaomi/XiaomiRedmiNote8T.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi / Redmi",
+   "retail": "Redmi Pro",
+   "google_play": {
+    "brand": "Xiaomi",
+    "name": "Redmi Pro",
+    "code": "Redmi Pro"
+   },
+   "sources": [
+    {
+     "url": 35,
+     "sha256": "12e81bdba9141d7be11ca646b890a895ee8672e70d504f32b7c2be9860761046",
+     "tags": {
+      "IFD0:Make": 345,
+      "IFD0:Model": 367,
+      "IFD0:Software": 364
+     },
+     "member": "Xiaomi/XiaomiRedmiPro.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Droid 3",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Droid 3",
+    "code": "DROID3"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "7e8601014454e1a898d7b15a695bdb24d2fdacd65385fc76c53a3a6ebe308daa",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 369,
+      "IFD0:Software": 370
+     },
+     "member": "Motorola/MotorolaDROID3.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Nexus 6",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Nexus 6",
+    "code": "Nexus 6"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "ef7002d09ba68ce036cdc7c244665b8b320cc98dd9ace4877c4798664bb0a173",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 371,
+      "IFD0:Software": 372
+     },
+     "member": "Motorola/MotorolaNexus6.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Droid Turbo",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Droid Turbo",
+    "code": "XT1254"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "5457c4b1fca5422d47e58fcc7f008d616fa2def5c4b1bb223e189bbf90d295eb",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 373
+     },
+     "member": "Motorola/MotorolaXT1254.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "Moto Z Play",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "Moto Z Play",
+    "code": "XT1635-02"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "0723ffb7feb00bdb09036819fc24d3d480a02bd84b16ad06c78a11382c09c378",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 374,
+      "IFD0:Software": 375
+     },
+     "member": "Motorola/MotorolaXT1635-02.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "moto e",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "1161a0f96bd40860094ce1cecec54f61c4e3b3c186f66aa9b37e881ea6a3eba2",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 376,
+      "IFD0:Software": 377
+     },
+     "member": "Motorola/Motorola_moto_e.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "moto g stylus 5G",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "c286cb0a0827b2819e4b803e917972b1caaaf00cf7cde6abacfe7ba51a57b2e6",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 378
+     },
+     "member": "Motorola/Motorola_moto_gstylus5G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "moto g40 fusion",
+   "google_play": {
+    "brand": "Motorola",
+    "name": "moto g40 fusion",
+    "code": "moto g(40) fusion"
+   },
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "e962088bf74edf21ab2f495d6c4787d4449a2bb1332e59f89f10e9d7b2b2001c",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 379
+     },
+     "member": "Motorola/Motorola_moto_g.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "retail": "motorola edge 50 neo",
+   "sources": [
+    {
+     "url": 29,
+     "sha256": "6129014bc7155300f08506d98f2c13c65fb45eebb599c1da4031a88de505a4f6",
+     "tags": {
+      "IFD0:Make": 368,
+      "IFD0:Model": 380,
+      "IFD0:Software": 214
+     },
+     "member": "Motorola/Motorola_edge50neo.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A15",
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "a22262410eedfe0449f2aed645d60fe99d047c1d1f055553f77038d364850cd1",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 382,
+      "IFD0:Software": 364
+     },
+     "member": "Samsung/SamsungGalaxyA15.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A36 5G",
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "1334024552c640b64cf4f39bf03965e94364246b1f40820cedb688122209e76e",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 383,
+      "IFD0:Software": 384
+     },
+     "member": "Samsung/SamsungGalaxyA36_5G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A54 5G",
+   "sources": [
+    {
+     "url": 36,
+     "sha256": "fc03216522d303099fbb2f160170848901ded8ca939b68cd471c43d17ae3a9ed",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 385,
+      "IFD0:Software": 386
+     },
+     "pageid": 148255001
+    },
+    {
+     "url": 37,
+     "sha256": "2eb357f0854ae71b1019a54e6386763c7f1f68c621cbb7bc11f6d38b0bb5ce70",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 385,
+      "IFD0:Software": 387
+     },
+     "pageid": 154927137
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A55 5G",
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "967cbfe8118667ab0ddbd872f804968f30151b13a6dff3777daa8a8c618cf2fa",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 388,
+      "IFD0:Software": 389
+     },
+     "member": "Samsung/SamsungGalaxyA55_5G.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S23 Ultra",
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "6afefb3292ac0078eb0322bbc9dac4f8405e3a61fab75c1c1847c5e5fdedfbd8",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 390,
+      "IFD0:Software": 391
+     },
+     "member": "Samsung/SamsungGalaxyS23Ultra.jpg"
+    },
+    {
+     "url": 38,
+     "sha256": "db478279d55b483c332f823c36df1472152c03f266f48b0d3b070bfc748885b0",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 390,
+      "IFD0:Software": 392
+     },
+     "pageid": 168952484
+    },
+    {
+     "url": 39,
+     "sha256": "3b71d86ea6321c66b4ef63cbf81192465e7593620f0aa620c2e931e94f8ef308",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 390,
+      "IFD0:Software": 393
+     },
+     "pageid": 147467902
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S24 Ultra",
+   "sources": [
+    {
+     "url": 40,
+     "sha256": "e2bf3f3954ae59c2e2b6e81fcdb57615c7417047e8d08a4f3eeace0189b35944",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 394,
+      "IFD0:Software": 395
+     },
+     "pageid": 151255814
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S25 Ultra",
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "1dc1f77656bd641afd2a0df2b7c06af49be495451aa8935d2e7f21e57c9221f1",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 396,
+      "IFD0:Software": 214
+     },
+     "member": "Samsung/SamsungGalaxyS25Ultra.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S26 Ultra",
+   "sources": [
+    {
+     "url": 41,
+     "sha256": "1d21797895ac61b9dc43931683f31ce2bf11ec5ecccdd9fdfbcce9b5782a2991",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 397,
+      "IFD0:Software": 398
+     },
+     "pageid": 195900570
+    },
+    {
+     "url": 42,
+     "sha256": "207777456e65c42547b80e12f829c5a0708465c4fceb0a439248a581fd4fd431",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 397,
+      "IFD0:Software": 399
+     },
+     "pageid": 194443463
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A20e",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy A20e",
+    "code": "SM-A202F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "eb44b24fad4611308e997611c7c2a4fcd1b005fa06362c6314e8dbb8b16dffc9",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 400,
+      "IFD0:Software": 401
+     },
+     "member": "Samsung/SamsungSM-A202F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A30s",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy A30s",
+    "code": "SM-A307FN"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "520e60527be5766595eda1f8b927092cb6fb35e8820a054db79a38eebb733490",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 402,
+      "IFD0:Software": 403
+     },
+     "member": "Samsung/SamsungSM-A307FN.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A6",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy A6",
+    "code": "SM-A600FN"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "0cd7eb372aad4abd6861df5897ba92e335100b985db983c37a356cb9dd7f79b0",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 404,
+      "IFD0:Software": 405
+     },
+     "member": "Samsung/SamsungSM-A600FN.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A7 (2018)",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy A7 (2018)",
+    "code": "SM-A750FN"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "7b99151b6399e670acd4fae30b691f4c970425d2bf2db252323383d47d022b9d",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 406,
+      "IFD0:Software": 407
+     },
+     "member": "Samsung/SamsungSM-A750FN.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy A80",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy A80",
+    "code": "SM-A805F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "20ee81c1aedcba47460a976d04eeec9602893f4e74c0b287ee5a2d5fdc3ad8f6",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 408,
+      "IFD0:Software": 409
+     },
+     "member": "Samsung/SamsungSM-A805F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S6",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S6",
+    "code": "SM-G920F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "7ed1ae79b24730ed64961972790f0baa78adda937b156047adf5f146a95aafba",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 410,
+      "IFD0:Software": 411
+     },
+     "member": "Samsung/SamsungSM-G920F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S6 edge",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S6 edge",
+    "code": "SM-G925F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "21cff1d4e0cca0d28665b61021c10364cf58f5b4c35ff7e3bf9759e2dbad4758",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 412,
+      "IFD0:Software": 413
+     },
+     "member": "Samsung/SamsungSM-G925F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S6 edge+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S6 edge+",
+    "code": "SM-G928F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "239031700bfaacfbb2888d90a693973ddc7a14cb4d0383871f9fcdd6f4f8c124",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 414,
+      "IFD0:Software": 415
+     },
+     "member": "Samsung/SamsungSM-G928F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S7",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S7",
+    "code": "SM-G930F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "7da0cca8aba290c3d1fdcd9d334d2716b5df137c9e78107d82e9f32b667959a5",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 416,
+      "IFD0:Software": 417
+     },
+     "member": "Samsung/SamsungSM-G930F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S8",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S8",
+    "code": "SM-G950F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "f65267f8b69ec1be92fa1beea75e0f72f20a34ac7993d1c98e83dd780a7d57a4",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 418,
+      "IFD0:Software": 419
+     },
+     "member": "Samsung/SamsungSM-G950F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S8",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S8",
+    "code": "SM-G950U"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "72a2cced2923321891e90ca9bd25809c23a0e58d587bfe22a8453a9f83bfc165",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 420,
+      "IFD0:Software": 421
+     },
+     "member": "Samsung/SamsungSM-G950U.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S8+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S8+",
+    "code": "SM-G955W"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "f1ba46d3de6ca907ed8bc7657c5fc7508867acc9500a64b2c783f9c96c09444d",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 422,
+      "IFD0:Software": 423
+     },
+     "member": "Samsung/SamsungSM-G955W.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S9",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S9",
+    "code": "SM-G960F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "b391dc2f3796e3da914ac5fd6255dedb1494a9a710f05b5e54a4c0dd8a8119a1",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 424,
+      "IFD0:Software": 425
+     },
+     "member": "Samsung/SamsungSM-G960F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S9+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S9+",
+    "code": "SM-G965F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "f5cc8d9a8ce9d9bfd8df612133f08bc46d39eaf8dba4de164ef4776f94e229be",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 426,
+      "IFD0:Software": 427
+     },
+     "member": "Samsung/SamsungSM-G965F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S9+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S9+",
+    "code": "SM-G965U"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "4d26fbaa8044a03188d8af7514feb6f5a8ed5fdcf6b919f0b1b9a7341049f8b0",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 428,
+      "IFD0:Software": 429
+     },
+     "member": "Samsung/SamsungSM-G965U.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S10e",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S10e",
+    "code": "SM-G970F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "d46f509626a82fb0ee528b9d2c7c80c28a08e2c26e6195fad5f04f791d059437",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 430,
+      "IFD0:Software": 431
+     },
+     "member": "Samsung/SamsungSM-G970F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S10",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S10",
+    "code": "SM-G973F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "fdced13fa9d38cdbfacedfb14a95811c532a032ab32222d68afe3a3a23e2cc96",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 432,
+      "IFD0:Software": 433
+     },
+     "member": "Samsung/SamsungSM-G973F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S10+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S10+",
+    "code": "SM-G975F"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "32064aaae15cb86a7a7c9c77cdde76ef431e37e4cfe7df51d9ceb964f04f1de7",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 434,
+      "IFD0:Software": 435
+     },
+     "member": "Samsung/SamsungSM-G975F.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S10+",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S10+",
+    "code": "SM-G975U1"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "9297f75a1cd12271e1599b3de791e5d2abe18510f9ab718f7564265dd9196630",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 436,
+      "IFD0:Software": 437
+     },
+     "member": "Samsung/SamsungSM-G975U1.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S20+ 5G",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S20+ 5G",
+    "code": "SM-G986U1"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "7d19e5150a35f3a86235340f628179fcadbe7a5bfd8b8623e4da17d94d3ff89b",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 438,
+      "IFD0:Software": 439
+     },
+     "member": "Samsung/SamsungSM-G986U1.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S20 Ultra 5G",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S20 Ultra 5G",
+    "code": "SM-G988B"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "644eb15fcc4b7432939e5435790f7cb088a0faa8f91b49fba1bf57836e3632e3",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 440,
+      "IFD0:Software": 441
+     },
+     "member": "Samsung/SamsungSM-G988B.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S21 Ultra 5G",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S21 Ultra 5G",
+    "code": "SM-G998W"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "2a58029cc96128ad87be668f7fd57d386ec87484595873fccccfce86d47baa31",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 442,
+      "IFD0:Software": 443
+     },
+     "member": "Samsung/SamsungSM-G998W.jpg"
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S22 Ultra",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S22 Ultra",
+    "code": "SM-S908B"
+   },
+   "sources": [
+    {
+     "url": 43,
+     "sha256": "b61af823528b2695d3e00b1fe115c5475caa1707547ae5a23244e2088367deb2",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 444,
+      "IFD0:Software": 445
+     },
+     "pageid": 147538647
+    }
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "retail": "Galaxy S22 Ultra",
+   "google_play": {
+    "brand": "Samsung",
+    "name": "Galaxy S22 Ultra",
+    "code": "SM-S908U"
+   },
+   "sources": [
+    {
+     "url": 33,
+     "sha256": "82dd10ad0b8f964fc263980d323ee122b1f8e3b4a13613cc38ed726081eb083c",
+     "tags": {
+      "IFD0:Make": 381,
+      "IFD0:Model": 446,
+      "IFD0:Software": 447
+     },
+     "member": "Samsung/SamsungSM-S908U.jpg"
     }
    ]
   }

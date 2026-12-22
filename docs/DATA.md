@@ -4,6 +4,6 @@
 
 U.S. classifications use the U.S. Census Bureau, 2026 National Places Gazetteer. A unique nearby match supplies 17,966 labels. Positions come from GeoNames. No endorsement is implied. The compact inputs rebuild [the local index](../BUILDING.md) without contacting a service.
 
-**Devices.** The [public catalog](../catalog/devices.json) contains four recorded camera fields from a single Wikimedia Commons sample. The broader compilation and retail-name mappings are excluded. See [sources and verification](../catalog/device-sources.md).
+**Devices.** The [device catalog](../catalog/devices.json) lists camera fields read from individual sample photos: manufacturer, model, software and lens. Each entry records its source and the sample's SHA-256. No photographs or text from the source sites are included. See [sources and verification](../catalog/device-sources.md).
 
-The [Commons record](https://commons.wikimedia.org/?curid=166909490) indicates CC BY-SA 2.0 for that photograph. The table contains no source photographs. A file's license does not automatically grant rights to a separate compilation, and attribution does not confer permission. The MPL covers the original reader and verification code. No blanket MPL grant is asserted over source databases, trademarks or observations. Respect each site's terms. The checked snapshot is the input to the device loader. The optional verifier checks supplied evidence against matching originals.
+The MPL covers PhotoPrivacy's own code. It does not claim rights over the recorded facts, product names, trademarks or source collections. A photo's license applies to the photo itself, so check it before reusing any original.

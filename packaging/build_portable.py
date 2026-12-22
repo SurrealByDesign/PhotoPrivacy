@@ -57,7 +57,7 @@ def verify_build_inputs():
     # Pin the native helpers, geographic index and public device snapshot.
     for relative, expected in {
         "catalog/places.sqlite3": "170bfe812ec757ae458add6e200b9e2ea6033fc498747e18ef1b6e6d766affd6",
-        "catalog/devices.json": "6e42ce4bc68d4e02a4f7e3ac46a398d5da00f500d4ddb2f64273ac1b41a81eaa",
+        "catalog/devices.json": "20f4e04362ed769c2d09a2da8495f634107c2b947353d6519ac18ae3877c4201",
         "native/win_drop.dll": "af09878c433fb989035a0c232db81534168eecdb0f5b0e039810d54fd6e01a27",
         "native/metadata_reader.exe": "c4ea7cef27d3719746b183e7e218d13da59d46e9711e92e7e82b61ee0ceff512",
         "native/PhotoPrivacy.ico": "eca7d97ed8f63a547a0bf6f0fc22c3686219d24a73a4eace84bae692ac9e7f48",

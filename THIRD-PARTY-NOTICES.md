@@ -14,7 +14,7 @@ PhotoPrivacy 1.0.0-rc7 includes software and data from other authors. Their own 
 
 Place data © [GeoNames contributors](https://www.geonames.org/), licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). PhotoPrivacy combines and filters records, normalizes names, builds search indexes and adds place labels. Some U.S. labels use the [U.S. Census Bureau 2026 National Places Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html). See `GeoNames-and-Census.md`, `GeoNames-source-manifest.json` and `CC-BY-4.0.txt`.
 
-The public preset uses [Wikimedia Commons](https://commons.wikimedia.org/?curid=166909490). The original RC7 catalog drew on recorded camera fields from the [ExifTool Meta Information Repository](https://exiftool.org/sample_images.html), GSMArena, Photography Blog and [Wikimedia Commons](https://commons.wikimedia.org/?curid=166909490), with selected model names from [Google Play supported devices](https://support.google.com/googleplay/answer/1727131). See `Device-sources.md` for credits, source links and matching details. Those photographs are excluded. The practice pictures are synthetic.
+Device presets draw on camera fields read from samples in the [ExifTool Meta Information Repository](https://exiftool.org/sample_images.html) by Phil Harvey and contributors and from photos on [Wikimedia Commons](https://commons.wikimedia.org/), with selected model names from [Google Play supported devices](https://support.google.com/googleplay/answer/1727131). See `Device-sources.md` for credits, source links and matching details. Those photographs are excluded. The practice pictures are synthetic.
 
 ## Images and text
 

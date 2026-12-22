@@ -95,7 +95,7 @@ class PortableReleaseTests(unittest.TestCase):
         for name in ("devices.json", "places.sqlite3"):
             with (installed / "catalog" / name).open("rb") as frozen, (PROJECT / "catalog" / name).open("rb") as orig:
                 self.assertEqual(sha(frozen), sha(orig))
-        self.assertEqual(len(json.loads((installed / "catalog/devices.json").read_text("utf-8"))["devices"]), 1)
+        self.assertEqual(len(json.loads((installed / "catalog/devices.json").read_text("utf-8"))["devices"]), 198)
         db = sqlite3.connect((installed / "catalog/places.sqlite3").as_uri() + "?mode=ro&immutable=1", uri=True)
         try:
             self.assertEqual(db.execute("SELECT count(*) FROM places").fetchone()[0], 241894)
