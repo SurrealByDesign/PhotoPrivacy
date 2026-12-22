@@ -3,7 +3,9 @@ name: Windows checks
 on:
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'images/**']
   pull_request:
+    paths-ignore: ['**.md', 'images/**']
   workflow_dispatch:
     inputs:
       package:
@@ -12,6 +14,9 @@ on:
         default: false
 permissions:
   contents: read
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   test:
     runs-on: windows-2022

@@ -18,16 +18,18 @@ body:
     attributes:
       label: "Which step stopped you?"
       options:
-        - "Finding the release"
-        - "Downloading"
-        - "Extracting"
+        - "Installing the prerequisites"
+        - "Downloading the build inputs"
+        - "Building the native helpers"
+        - "Running setup"
+        - "Building the place index"
         - "Opening the application"
         - "Other or unsure"
   - type: textarea
     id: action
     attributes:
       label: "What did you try?"
-      description: "Mention whether you extracted the entire Windows ZIP into a fresh folder."
+      description: "Name the step in BUILDING.md and the command you ran."
   - type: textarea
     id: result
     attributes:
