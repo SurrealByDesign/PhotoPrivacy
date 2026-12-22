@@ -12,7 +12,7 @@ body:
     id: version
     attributes:
       label: "PhotoPrivacy version"
-      value: "1.0.0-rc9"
+      value: "1.0.0-rc10"
   - type: dropdown
     id: outcome
     attributes:

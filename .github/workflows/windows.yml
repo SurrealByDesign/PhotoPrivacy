@@ -38,8 +38,6 @@ jobs:
         shell: cmd
         run: |
           call native\build.cmd C:\Strawberry\c\bin || exit /b 1
-      - name: Build the HEIC decoder
-        run: python -B tools/build_heif.py
       - name: Install and rebuild offline catalogs
         shell: cmd
         run: |

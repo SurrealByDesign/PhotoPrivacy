@@ -1,4 +1,4 @@
-PhotoPrivacy 1.0.0-rc9
+PhotoPrivacy 1.0.0-rc10
 Portable public beta for Windows 11 x64
 
 GET STARTED
@@ -43,6 +43,14 @@ PhotoPrivacy opens HEIC and HEIF photos and saves copies as PNG or JPEG.
 It never writes HEIC, so Match original format saves a JPEG. The copy holds
 only the main picture, in standard range. Depth maps, HDR information and
 other pictures in the file are left out. The app says so when it finds them.
+Windows does the HEIC decoding, on this computer. It needs two Microsoft
+extensions that some PCs already have. Help in the app links to them:
+  HEIF Image Extension (free)
+  https://apps.microsoft.com/detail/9pmmsr1cgpwg
+  HEVC Video Extensions (Microsoft may charge a small amount)
+  https://apps.microsoft.com/detail/9nmzlz57r3t7
+PhotoPrivacy does not include or install them. JPEG and PNG photos work
+without them.
 
 HIDE SOMETHING VISIBLE
 Crop lets you drag around the part to keep. Choose Apply. Use Rectangle,
@@ -139,7 +147,7 @@ Press F1 or choose the question mark, then About PhotoPrivacy, for the
 version and acknowledgments.
 PhotoPrivacy's own source code is available under the Mozilla Public
 License 2.0 at no charge:
-https://github.com/SurrealByDesign/PhotoPrivacy/tree/v1.0.0-rc9
+https://github.com/SurrealByDesign/PhotoPrivacy/tree/v1.0.0-rc10
 The LICENSES folder contains third-party notices, catalog attribution and
 the conditions for the included Microsoft runtime code.
 To remove the app, close it and delete its extracted application folder.

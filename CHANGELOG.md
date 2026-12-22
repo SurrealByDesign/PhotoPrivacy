@@ -1,6 +1,12 @@
 # Changes in PhotoPrivacy
 
-## 1.0.0-rc9 · Public Beta
+## 1.0.0-rc10 · Public Beta
+
+- HEIC and HEIF photos are now decoded by Windows instead of a decoder inside the package. This needs Microsoft's HEIF Image Extension and HEVC Video Extensions, which some PCs already have. The app explains what is missing, and Help links to both.
+- PhotoPrivacy checks the installed extensions with a small test picture before it uses them. JPEG and PNG photos never depend on them.
+- Some less common HEIC files that Windows cannot convert reliably are refused with a message. See [known limitations](KNOWN-LIMITATIONS.md).
+
+## 1.0.0-rc9 · Public Beta (withdrawn)
 
 - All four workspaces now open HEIC and HEIF photos, the default format on many iPhones. Copies are saved as PNG or JPEG.
 - **Match original** saves a HEIC photo as JPEG and says so. PhotoPrivacy does not write HEIC.

@@ -10,7 +10,7 @@ A photo can store more than you see. These extra details, called **metadata**, c
 
 ## Download
 
-**[Download PhotoPrivacy for Windows (ZIP)](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc8/PhotoPrivacy-Windows-x64-1.0.0-rc8.zip)** · [Release notes and checksum](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc8)
+**[Download PhotoPrivacy for Windows (ZIP)](https://github.com/SurrealByDesign/PhotoPrivacy/releases/download/v1.0.0-rc10/PhotoPrivacy-Windows-x64-1.0.0-rc10.zip)** · [Release notes and checksum](https://github.com/SurrealByDesign/PhotoPrivacy/releases/tag/v1.0.0-rc10)
 
 1. Download the Windows ZIP.
 2. Right-click it, choose **Extract All** and pick a folder.
@@ -20,8 +20,10 @@ It is a portable app, so there is nothing to install. This public beta is not co
 
 ## Before you start
 
-- **Windows 11 x64**, version 1.0.0-rc8, public beta.
-- **Opens JPEG and PNG photos.** Version 1.0.0-rc8 does not open HEIC, the default format on many iPhones. Export or share the photo as JPEG first.
+- **Windows 11 x64**, version 1.0.0-rc10, public beta.
+- **Opens JPEG, PNG and HEIC photos**, including the default format on many iPhones. Saves PNG or JPEG.
+- **HEIC needs two Microsoft extensions in Windows.** Some PCs already have them. If the app says they are missing, get the free [HEIF Image Extension](https://apps.microsoft.com/detail/9pmmsr1cgpwg) and the [HEVC Video Extensions](https://apps.microsoft.com/detail/9nmzlz57r3t7), which Microsoft may charge a small amount for. PhotoPrivacy does not include or install them. JPEG and PNG work without them.
+- **HEIC copies hold only the main picture**, in standard range. HDR information, depth maps and extra pictures are left out, and the app tells you when that applies.
 
 Keep your originals and look at each saved copy before you share it.
 
@@ -65,7 +67,7 @@ Synthetic metadata does not make a photo anonymous, and it is not evidence of wh
 
 ## Choosing a format
 
-**PNG** keeps the pixels exactly and is best for text and covered areas. **JPG** and **JPEG** are the same format and make smaller files, but compression can change colors, especially along the edge of a cover. **Match original** uses the input format.
+**PNG** keeps the pixels exactly and is best for text and covered areas. **JPG** and **JPEG** are the same format and make smaller files, but compression can change colors, especially along the edge of a cover. **Match original** uses the input format, except that HEIC photos save as JPEG. PhotoPrivacy does not write HEIC.
 
 ## What it cannot do
 
@@ -79,7 +81,7 @@ PhotoPrivacy is a Python and Tk desktop app with two small native Windows helper
 - **Changed files are caught.** Each source is tied to a SHA-256 of the bytes you opened. If the file is replaced during editing or saving, that copy stops.
 - **Exports are read back before you get them.** The app checks the file's structure, metadata and pixels. A copy that fails is not published.
 - **Covers hold across workspaces.** An earlier build could show a cover in one tab and export the uncovered picture from another. [How exports are verified](docs/export-verification.md) explains the defect, the fix and the checks that guard against it.
-- **It runs offline.** Metadata reading, place search and device presets all use local files.
+- **It runs offline.** Metadata reading, place search and device presets all use local files. Windows decodes HEIC photos on your computer.
 - **Regression tests drive the real interface.** They use generated photos and inspect the saved files. [Build from source](BUILDING.md) or [run the tests](TESTING.md).
 
 The [architecture notes](docs/architecture.md) map these steps to the code. PhotoPrivacy was developed with AI assistance, including implementation, debugging, test preparation and documentation.

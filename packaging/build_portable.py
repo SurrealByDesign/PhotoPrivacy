@@ -16,7 +16,7 @@ import zipfile
 PROJECT = Path(__file__).resolve().parents[1]
 CONFIG = PROJECT / "packaging"
 ENV = PROJECT / ".packaging-venv"
-VERSION = "1.0.0-rc9"
+VERSION = "1.0.0-rc10"
 NAME = f"PhotoPrivacy-Windows-x64-{VERSION}"
 EXIF_ARCHIVE = PROJECT / "vendor" / "exiftool-13.68_64.zip"
 EXIF_SHA = "5a8826d52ecbf52147ad97326b00b35e00168b83fa068931f11be3984295b7bf"
@@ -101,7 +101,6 @@ def add_documentation(folder):
         "CC0.txt": PROJECT / "licenses/CC0.txt",
         "GCC-Exception.txt": PROJECT / "licenses/GCC-Exception.txt",
         "GPL-3.0.txt": PROJECT / "licenses/GPL-3.0.txt",
-        "LGPL-3.0.txt": PROJECT / "licenses/LGPL-3.0.txt",
         "GeoNames-source-manifest.json": PROJECT / "catalog/places-source/manifest.json",
     }
     for package, member, target in (("pillow", "LICENSE", "Pillow.txt"),

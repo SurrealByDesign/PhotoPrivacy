@@ -110,7 +110,7 @@ class PortableReleaseTests(unittest.TestCase):
             exe.seek(offset + 24 + 68)
             self.assertEqual(struct.unpack("<H", exe.read(2))[0], 2)  # WINDOWS_GUI
         for name in ("Python.txt", "Microsoft-Runtime.txt", "PhotoPrivacy-MPL-2.0.txt", "Perl-Artistic.txt",
-                     "Perl-modules.txt", "GCC-Exception.txt", "GPL-3.0.txt", "LGPL-3.0.txt", "HEIC-decoder.txt", "MinGW-w64.txt", "Brotli.txt"):
+                     "Perl-modules.txt", "GCC-Exception.txt", "GPL-3.0.txt", "MinGW-w64.txt", "Brotli.txt"):
             self.assertTrue((FOLDER / "LICENSES" / name).stat().st_size, name)
         # The reader keeps its arithmetic modules and leaves out only the optional GNU MP backend.
         library = installed / "exiftool/exiftool_files/lib"
@@ -121,7 +121,7 @@ class PortableReleaseTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             # Only the place-catalog header is relevant to this preflight fixture.
             replica = Path(tmp)
-            for path in ("libheif.dll", "libde265.dll", "native/PhotoPrivacy.ico", "native/win_drop.dll", "native/metadata_reader.exe", "catalog/devices.json",
+            for path in ("native/PhotoPrivacy.ico", "native/win_drop.dll", "native/metadata_reader.exe", "catalog/devices.json",
                          "exiftool/exiftool.exe", "exiftool/exiftool_files/perl.exe",
                          "exiftool/exiftool_files/perl532.dll", "exiftool/exiftool_files/exiftool.pl",
                          "exiftool/exiftool_files/lib/Image/ExifTool.pm"):

@@ -76,7 +76,7 @@ def audit(release):
     archive_reader = CArchiveReader(str(exe))
     pyz = archive_reader.open_embedded_archive("PYZ.pyz")
     for required in ("PIL.JpegImagePlugin", "PIL.PngImagePlugin", "PIL.IcoImagePlugin",
-                     "PIL.ImageCms", "PIL.ImageTk", "pillow_heif.as_plugin", "heic_photo", "app", "batch_engine", "places"):
+                     "PIL.ImageCms", "PIL.ImageTk", "heic_photo", "heif_file", "wic_decoder", "app", "batch_engine", "places"):
         require(required in pyz.toc, f"Missing runtime module {required}")
     for name in archive_reader.toc:
         if archive_reader.toc[name][-1] in ("s", "m", "M"):
@@ -116,14 +116,16 @@ def audit(release):
     for relative in ("catalog/places.sqlite3", "catalog/devices.json", "native/win_drop.dll",
                      "native/PhotoPrivacy.ico", "native/metadata_reader.exe"):
         require(digest(PROJECT / relative) == digest(internal / relative), f"Asset differs: {relative}")
-    # The HEIC libraries stay separate and replaceable. No other codec library is present.
-    wheel, = (PROJECT / "vendor").glob("pillow_heif-*.whl")
-    with ZipFile(wheel) as decoder:
-        for name in ("libheif.dll", "libde265.dll", "_pillow_heif.cp312-win_amd64.pyd"):
-            require(hashlib.sha256(decoder.read(name)).hexdigest() == digest(internal / name),
-                    f"HEIC decoder differs: {name}")
-    require(not [n for n in hashes if any(codec in n.rsplit("/", 1)[-1].lower() for codec in (
-        "x265", "x264", "kvazaar", "aom", "dav1d", "svtav1", "openh264"))], "Unexpected codec library")
+    # Windows decodes HEIC. No codec library is present, by file name, module name or embedded symbol.
+    codecs = ("heif", "de265", "x265", "x264", "kvazaar", "aom", "dav1d", "svtav1", "openh264", "avcodec", "ffmpeg")
+    names = [n.rsplit("/", 1)[-1].lower() for n in hashes if not n.endswith((".pm", ".pl", ".txt"))]
+    found = [n for n in [*names, *map(str.lower, pyz.toc)] if any(codec in n for codec in codecs) and n != "heif_file"]
+    require(not found, f"Unexpected codec library: {found}")
+    for path in files:
+        if path.suffix.lower() in {".dll", ".exe", ".pyd"}:
+            data = path.read_bytes().lower()
+            require(not any(m in data for m in (b"libde265", b"de265_", b"libheif", b"heif_context", b"avcodec")),
+                    f"Codec library code in {path.name}")
     database = (internal / "catalog/places.sqlite3").resolve().as_uri()
     with sqlite3.connect(database + "?immutable=1&mode=ro", uri=True) as db:
         places, = db.execute("SELECT COUNT(*) FROM places").fetchone()

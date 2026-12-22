@@ -26,6 +26,10 @@ from ui_common import style_window, tooltip
 from appearance import (MODES, icon, palette, paint_classic, preference_path, read_preferences,
                         scale, tint_titlebar, use_theme, write_preferences)
 
+HEIC_EXTENSIONS = (
+    ("HEIF Image Extension…", "Free", "https://apps.microsoft.com/detail/9pmmsr1cgpwg"),
+    ("HEVC Video Extensions…", "May cost a small amount", "https://apps.microsoft.com/detail/9nmzlz57r3t7"))
+
 
 class Jobs:
     def __init__(self, root):
@@ -285,7 +289,15 @@ class App:
         for row,(label,keys) in enumerate(shortcuts,1):
             ttk.Label(frame,text=label,style="Panel.TLabel").grid(row=row,column=0,sticky="w",padx=(0,18),pady=3)
             ttk.Label(frame,text=keys,style="Muted.Panel.TLabel").grid(row=row,column=1,sticky="w")
-        footer = len(shortcuts) + 1
+        heic = len(shortcuts) + 1
+        ttk.Label(frame,text="HEIC photos",style="Section.TLabel").grid(row=heic,column=0,columnspan=2,sticky="w",pady=(16,6))
+        ttk.Label(frame,text="Windows opens these with two Microsoft extensions. If they are missing, these buttons "
+                  "open their Microsoft Store pages in your browser.",wraplength=round(355*scale(win)),
+                  style="Panel.TLabel").grid(row=heic+1,column=0,columnspan=2,sticky="w",pady=(0,6))
+        for row,(name,cost,link) in enumerate(HEIC_EXTENSIONS,heic+2):
+            ttk.Button(frame,text=name,command=lambda link=link: self.open_link(link)).grid(row=row,column=0,sticky="w",pady=3)
+            ttk.Label(frame,text=cost,style="Muted.Panel.TLabel").grid(row=row,column=1,sticky="w")
+        footer = heic + 2 + len(HEIC_EXTENSIONS)
         ttk.Label(frame,text="Details visible in the picture can still identify a person or location.",
                   wraplength=round(355*scale(win)),style="Muted.Panel.TLabel").grid(row=footer,column=0,columnspan=2,pady=(14,8),sticky="w")
         ttk.Label(frame,text="Place data © GeoNames contributors · CC BY 4.0",
@@ -296,6 +308,12 @@ class App:
         close.grid(row=footer+2,column=1,sticky="e",pady=(8,0))
         win.bind("<Escape>",lambda _: win.destroy())
         close.focus_set()
+
+    def open_link(self, link):
+        try:
+            os.startfile(link)
+        except OSError:
+            messagebox.showerror("Help", f"Open this page in your browser\n{link}", parent=self.help_window)
 
     def show_about(self):
         if self.about_window and self.about_window.winfo_exists():

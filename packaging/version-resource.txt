@@ -1,15 +1,15 @@
 VSVersionInfo(
-  ffi=FixedFileInfo(filevers=(1,0,0,9), prodvers=(1,0,0,9),
+  ffi=FixedFileInfo(filevers=(1,0,0,10), prodvers=(1,0,0,10),
                     mask=0x3f, flags=0x2, OS=0x40004,
                     fileType=0x1, subtype=0x0, date=(0,0)),
   kids=[
     StringFileInfo([StringTable('040904b0', [
       StringStruct('FileDescription', 'PhotoPrivacy'),
-      StringStruct('FileVersion', '1.0.0-rc9'),
+      StringStruct('FileVersion', '1.0.0-rc10'),
       StringStruct('InternalName', 'PhotoPrivacy'),
       StringStruct('OriginalFilename', 'PhotoPrivacy.exe'),
       StringStruct('ProductName', 'PhotoPrivacy'),
-      StringStruct('ProductVersion', '1.0.0-rc9'),
+      StringStruct('ProductVersion', '1.0.0-rc10'),
     ])]),
     VarFileInfo([VarStruct('Translation', [1033,1200])])
   ])

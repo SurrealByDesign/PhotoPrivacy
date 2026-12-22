@@ -5,7 +5,7 @@ These notices come from the original module releases. The Windows ExifTool
 package omits most module documentation. Unless a section says otherwise,
 each module is available under the same terms as Perl. PhotoPrivacy uses the
 Artistic License in Perl-Artistic.txt. Complete module sources are in
-PhotoPrivacy-Reader-Source-1.0.0-rc9.zip on the release page.
+PhotoPrivacy-Reader-Source-1.0.0-rc10.zip on the release page.
 
 
 Compress-Raw-Bzip2-2.100 (bzip2-src/LICENSE)

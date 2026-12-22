@@ -199,7 +199,8 @@ def decode_pixels(stream, header):
             raise PhotoError("Unsupported format. Choose a still JPEG, PNG or HEIC.")
         check_size(source.size)
         if source.format == "HEIF":
-            with heic_photo.decode(source, stream) as image:
+            check_size(source.heif.size(source.heif.primary))  # before any stored crop
+            with heic_photo.decode(source) as image:
                 check_size(image.size)
                 return flatten(image, header)
         if b"acTL" in header or getattr(source, "n_frames", 1) != 1:
@@ -227,10 +228,9 @@ def source_note(path, *, binding=None):
         with (binding.read(path) if binding else Path(path).open("rb")) as stream:
             if not heic_photo.is_heic(stream.read(12)):
                 return ""
-            brands = heic_photo.read_brands(stream)
             stream.seek(0)
             with Image.open(stream, formats=["HEIF"]) as source:
-                return heic_photo.omissions(source, brands)
+                return heic_photo.omissions(source)
     except (OSError, EOFError, RuntimeError, ValueError, SyntaxError):
         return ""
 

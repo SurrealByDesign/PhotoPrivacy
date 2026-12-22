@@ -1,25 +1,32 @@
 # SPDX-License-Identifier: MPL-2.0
-"""HEIC input: decoding, notices, clean exports and use across the four workspaces."""
+"""HEIC input: decoding, notices, clean exports and use across the four workspaces.
+
+Tests marked needs_codec decode with Microsoft's extensions and are skipped where Windows has none.
+The others replace the Windows decoder, so missing and failing codecs are covered on every computer.
+"""
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 from io import BytesIO
 from pathlib import Path
 import shutil
+import sys
 import tempfile
 import tkinter as tk
 import unittest
 from unittest.mock import patch
 
 from PIL import Image
-import pillow_heif
 
 import batch_engine
 from fields import PhotoError
+import heic_photo
 import photos
 from photo_info import inspect_photo
 from privacy_review import source_report
 from synthetic_profiles import ExportOptions
 from tests.fixtures import tags
 from tests.gui_session import until
+import wic_decoder
 
 HERE = Path(__file__).parent / "heic"
 MATCH = "Match original format"
@@ -27,6 +34,19 @@ RED, GREEN, BLUE, YELLOW = (220, 40, 40), (40, 170, 70), (50, 80, 210), (240, 21
 # Tags ExifTool derives from the file system and from the encoded picture itself.
 GROUPS = {"SourceFile", "ExifTool", "System", "File", "Composite", "PNG", "JFIF"}
 PRIVATE = b"Fixture", b"SERIAL", b"Exif\0", b"ns.adobe.com", b"ftyp", b"hvcC", b"2024:05:06"
+
+
+def codec_problem():
+    try:
+        heic_photo.check_codec()
+        heic_photo.check_codec(10, True)
+        heic_photo.check_codec(10)
+    except PhotoError as error:
+        return str(error)
+    return ""
+
+
+needs_codec = unittest.skipIf(codec_problem(), "Windows HEIF and HEVC extensions are not available")
 
 
 def gray(nits):
@@ -73,17 +93,173 @@ class Folder(unittest.TestCase):
             self.assertTrue(all(abs(a-b) <= tolerance for a, b in zip(actual, expected)), (xy, actual, expected))
 
 
+class NativeBoundaryTests(Folder):
+    """What happens around the Windows decoder. No codec is needed."""
+
+    def setUp(self):
+        super().setUp()
+        self.enterContext(patch.object(heic_photo, "_checked", set()))
+
+    def fake(self, view, layout, bytes_each, size):
+        """Stand in for Windows: the stored quadrants of the fixture, in its unrotated layout."""
+        image = Image.new("RGB", size)
+        for i, color in enumerate((RED, GREEN, BLUE, YELLOW)):
+            image.paste(color, (48*(i % 2), 32*(i//2), 48*(i % 2)+48, 32*(i//2)+32))
+        return bytearray(image.convert("RGB").tobytes("raw", "BGRX"))
+
+    def refuse(self, error):
+        return patch.object(wic_decoder, "decode", side_effect=error)
+
+    def test_missing_codecs_are_explained_and_details_stay_readable(self):
+        for error, named, absent in (
+                (wic_decoder.NoContainerCodec("0x88982F07"), "HEIF Image Extension and HEVC Video Extensions", None),
+                (wic_decoder.DecodeError("0xC00D5212"), "HEVC Video Extensions", "HEIF Image Extension")):
+            with self.subTest(named), self.refuse(error):
+                for read in (photos.render_photo, lambda p: inspect_photo(p, photos.SourceBinding())):
+                    with self.assertRaises(PhotoError) as caught:
+                        read(HERE/"private.heic")
+                    self.assertIn(named, str(caught.exception))
+                    self.assertIn("JPEG and PNG photos still work", str(caught.exception))
+                    self.assertNotIn(str(absent), str(caught.exception))
+                self.assertEqual(photos.source_note(HERE/"several.heif"),
+                                 "Only the main picture is copied. Not kept: 2 other pictures.")
+                self.assertIn("GPS", source_report(HERE/"private.heic").categories)
+
+    def test_a_codec_installed_later_is_noticed(self):
+        with self.refuse(wic_decoder.DecodeError("missing")), self.assertRaises(PhotoError):
+            heic_photo.check_codec()
+        self.assertEqual(heic_photo._checked, set())
+
+    def test_a_codec_that_returns_wrong_colors_is_not_used(self):
+        def swapped(view, layout, bytes_each, size):
+            return bytearray(Image.new("RGB", size, (40, 170, 70)).tobytes("raw", "BGRX"))
+        with patch.object(wic_decoder, "decode", side_effect=swapped) as decode:
+            with self.assertRaisesRegex(PhotoError, "wrong colors"):
+                photos.render_photo(HERE/"private.heic")
+        self.assertEqual(decode.call_count, 1)  # The photo itself was never handed over.
+
+    def test_decoder_failures_are_contained(self):
+        with patch.object(heic_photo, "check_codec"):
+            for error in (wic_decoder.DecodeError("0xC00D36B4"), OSError("lost"), ValueError("short"), RuntimeError("x")):
+                with self.subTest(repr(error)), self.refuse(error), self.assertRaises(PhotoError) as caught:
+                    photos.render_photo(HERE/"private.heic")
+                self.assertNotIn("private", str(caught.exception))
+
+    def test_jpeg_and_png_never_reach_the_windows_decoder(self):
+        plain = Image.new("RGB", (30, 20), "navy")
+        for name in ("a.png", "b.jpg", "c.heic"):  # The last one is a PNG with a misleading name.
+            plain.save(self.src/name, "JPEG" if name == "b.jpg" else "PNG")
+        with self.refuse(AssertionError("decoder used")) as decode:
+            for path in self.src.iterdir():
+                self.assertEqual(photos.render_photo(path).size, (30, 20))
+                self.assertEqual(inspect_photo(path, photos.SourceBinding())[1].warning, "")
+        decode.assert_not_called()
+
+    def test_batch_continues_without_codecs(self):
+        self.copy("private.heic")
+        self.copy("pq.heic")
+        for name in ("a.png", "b.jpg", "z.png"):
+            Image.new("RGB", (30, 20), "navy").save(self.src/name)
+        with self.refuse(wic_decoder.NoContainerCodec("missing")):
+            found = batch_engine.discover([self.src], False, (self.out,))
+            report = batch_engine.BatchRun(found, self.out, ExportOptions(output_format=MATCH)).run()
+        self.assertEqual((report.verified, report.failed), (3, 2))
+        self.assertEqual({i.path.name for i in found.items if i.failed}, {"private.heic", "pq.heic"})
+        self.assertEqual(len(list(self.out.glob("*.png")) + list(self.out.glob("*.jpg"))), 3)
+
+    def test_every_stored_orientation_is_applied_once(self):
+        data = (HERE/"camera.heic").read_bytes()
+        stored = Image.new("RGB", (96, 64))
+        stored.paste(Image.frombytes("RGB", (96, 64), bytes(self.fake(None, None, 4, (96, 64))), "raw", "BGRX"))
+        for turn in range(4):
+            for axis in range(2):
+                path = self.src/f"{turn}{axis}.heic"
+                changed = data.replace(b"irot\x03", b"irot"+bytes([turn])).replace(b"imir\x01", b"imir"+bytes([axis]))
+                self.assertIn(b"irot"+bytes([turn]), changed)
+                path.write_bytes(changed)
+                want = stored.rotate(90*turn, expand=True)
+                want = want.transpose(Image.Transpose.FLIP_LEFT_RIGHT if axis else Image.Transpose.FLIP_TOP_BOTTOM)
+                with self.subTest(turn=turn, axis=axis), patch.object(heic_photo, "check_codec"), \
+                        patch.object(wic_decoder, "decode", side_effect=self.fake) as decode:
+                    self.assertEqual(photos.render_photo(path).tobytes(), want.tobytes())
+                    # The view Windows gets has no orientation left to apply a second time.
+                    view = heic_photo.HeifFile(decode.call_args.args[0])
+                    self.assertFalse({b"irot", b"imir", b"clap"} & {
+                        k for item in (view.primary, *view.tiles(view.primary)) for k, _ in view.described(item)})
+
+    def test_stored_crop(self):
+        heif = heic_photo.HeifFile((HERE/"private.heic").read_bytes())
+        crop = b"".join(n.to_bytes(4, "big", signed=True) for n in (40, 1, 20, 1, -8, 1, 12, 2))
+        self.assertEqual(heic_photo._crop(heif, crop, (96, 64)), (20, 28, 60, 48))
+        for bad in ((200, 1, 20, 1, 0, 1, 0, 1), (40, 1, 20, 1, 90, 1, 0, 1), (40, 0, 20, 1, 0, 1, 0, 1)):
+            with self.assertRaises((ValueError, ZeroDivisionError)):
+                heic_photo._crop(heif, b"".join(n.to_bytes(4, "big", signed=True) for n in bad), (96, 64))
+
+    def test_source_identity_covers_the_decoded_bytes(self):
+        source, binding = self.copy("private.heic"), photos.SourceBinding()
+        binding.pin(source)
+        digest = hashlib.sha256(source.read_bytes()).digest()
+        self.assertEqual(binding.digest, digest)
+        seen = []
+
+        def spy(stream):
+            seen.append(stream)
+            return heif_file(stream)
+        heif_file = heic_photo.HeifFile
+        with patch.object(heic_photo, "HeifFile", side_effect=spy), patch.object(heic_photo, "check_codec"), \
+                patch.object(wic_decoder, "decode", side_effect=self.fake):
+            photos.render_photo(source, binding=binding)
+            self.assertEqual([hashlib.sha256(data).digest() for data in seen], [digest])
+            source.write_bytes((HERE/"rotated.heic").read_bytes())
+            with patch.object(wic_decoder, "decode") as decode, self.assertRaises(PhotoError):
+                photos.render_photo(source, binding=binding)
+            decode.assert_not_called()
+
+    def test_nothing_is_written_while_decoding(self):
+        writes = []
+
+        def audit(event, args):
+            if writes is not None and event == "open" and active and isinstance(args[1], str) and set(args[1]) & set("wax+"):
+                writes.append(args[0])
+        active = [1]
+        sys.addaudithook(audit)
+        try:
+            with patch.object(heic_photo, "check_codec"), patch.object(wic_decoder, "decode", side_effect=self.fake):
+                photos.render_photo(HERE/"private.heic")
+        finally:
+            active.clear()
+        self.assertEqual(writes, [])
+
+    def test_unreliable_formats_are_refused_before_decoding(self):
+        heif = heic_photo.HeifFile((HERE/"private.heic").read_bytes())
+        for coding, color in (((1, 12), (1, 13, 6, 1)), ((3, 10), (1, 13, 6, 1)), ((2, 10), (9, 16, 9, 1)),
+                              ((2, 10), (1, 13, 6, 0)), ((3, 8), (1, 13, 0, 0)), ((1, 8), (1, 13, 14, 1))):
+            with self.subTest(coding=coding, color=color), patch.object(wic_decoder, "decode") as decode, \
+                    self.assertRaisesRegex(PhotoError, "reliably"):
+                heic_photo._native(heif, heif.primary, (*color, None), heic_photo.Coding(*coding, color))
+            decode.assert_not_called()
+
+    def test_heic_is_never_written(self):
+        with self.assertRaises(Exception):
+            Image.new("RGB", (64, 64)).save(BytesIO(), format="HEIF")
+
+
+@needs_codec
 class DecodeTests(Folder):
     def inspect(self, name):
         return inspect_photo(HERE/name, photos.SourceBinding())
 
-    def test_decoder_is_hevc_input_only(self):
-        info = pillow_heif.libheif_info()
-        self.assertEqual(list(info["decoders"]), ["libde265"])
-        self.assertEqual(set(info["encoders"]), {"mask"})
-        self.assertFalse(info["HEIF"] or info["AVIF"])
-        with self.assertRaises(Exception):
-            Image.new("RGB", (64, 64)).save(BytesIO(), format="HEIF")
+    def test_phone_color_and_mirrored_rotation(self):
+        """4:2:0 with the phone color matrix, turned and mirrored. EXIF repeats the orientation."""
+        image, snap = self.inspect("camera.heic")
+        self.assertEqual((image.size, snap.size), ((64, 96), (64, 96)))
+        self.near(image, {(16, 20): RED, (48, 20): BLUE, (16, 76): GREEN, (48, 76): YELLOW}, 2)
+
+    def test_parallel_decoding(self):
+        with ThreadPoolExecutor(4) as pool:
+            images = list(pool.map(photos.render_photo, [HERE/"camera.heic", HERE/"pq.heic", HERE/"private.heic"]*6))
+        for i, image in enumerate(images):
+            self.assertEqual(image.tobytes(), images[i % 3].tobytes())
 
     def test_metadata_is_inspected(self):
         image, snap = self.inspect("private.heic")
@@ -138,6 +314,9 @@ class DecodeTests(Folder):
         good = (HERE/"private.heic").read_bytes()
         cases = {"cut": good[:900], "header": good[:40], "brand": good[:8]+b"avif"+good[12:],
                  "boxes": good[:60]+b"\xff"*80+good[140:], "empty": b"", "text": b"not a picture"*40}
+        # Damage inside the coded picture passes the structure checks and has to be caught by Windows.
+        start = good.index(b"mdat")
+        cases["picture"] = good[:start+4]+b"\xff"*(len(good)-start-4)
         for name, data in cases.items():
             path = self.src/f"{name}.heic"
             path.write_bytes(data)
@@ -155,6 +334,7 @@ class DecodeTests(Folder):
 
 
 class ExportTests(Folder):
+    @needs_codec
     def test_png_and_jpeg_are_clean_and_match_the_picture(self):
         for name in ("private.heic", "rotated.heic", "several.heif", "gainmap.heic", "pq.heic"):
             source = self.copy(name)
@@ -180,6 +360,7 @@ class ExportTests(Folder):
         self.assertEqual(photos.output_extension(MATCH, renamed), ".jpg")
         self.assertTrue(photos.is_heic_file(renamed))
 
+    @needs_codec
     def test_batch(self):
         names = ("private.heic", "rotated.heic", "several.heif", "truncated.heic")
         sources = [self.copy(name) for name in names]
@@ -243,6 +424,30 @@ class WorkspaceTests(Folder):
         own = str(widget.cget("text")) if "text" in widget.keys() else ""
         return " | ".join([own, *map(self.texts, widget.winfo_children())])
 
+    def test_missing_codecs_are_explained_in_the_window(self):
+        heic, png = self.copy("private.heic"), self.src/"plain.png"
+        Image.new("RGB", (30, 20), "navy").save(png)
+        with patch.object(heic_photo, "_checked", set()), \
+                patch.object(wic_decoder, "decode", side_effect=wic_decoder.NoContainerCodec("missing")):
+            self.quick.open_paths([heic])
+            self.wait(lambda: not self.quick.busy)
+            self.assertIn("HEIF Image Extension and HEVC Video Extensions", self.quick.status.get())
+            self.quick.open_paths([png])
+            self.wait(lambda: not self.quick.busy)
+            self.quick.save.invoke()
+            self.wait(lambda: not self.quick.busy)
+            self.assertTrue(self.quick.receipts[png][0].is_file())
+        self.app.show_help()
+        self.root.update()
+        buttons = {w.cget("text"): w for w in self.app.help_window.winfo_children()[0].winfo_children()
+                   if w.winfo_class() == "TButton"}
+        with patch("app.os.startfile") as opened:
+            for text in ("HEIF Image Extension…", "HEVC Video Extensions…"):
+                buttons[text].invoke()
+        self.assertEqual([call.args[0] for call in opened.call_args_list],
+                         ["https://apps.microsoft.com/detail/9pmmsr1cgpwg", "https://apps.microsoft.com/detail/9nmzlz57r3t7"])
+
+    @needs_codec
     def test_cover_follows_a_heic_photo_through_every_workspace(self):
         source = self.copy("several.heif")
         before = source.read_bytes()
@@ -297,6 +502,7 @@ class WorkspaceTests(Folder):
                 self.assertEqual(im.convert("RGB").tobytes(), expected.tobytes(), path.name)
         self.assertEqual(source.read_bytes(), before)
 
+    @needs_codec
     def test_match_original_names_jpeg_before_saving(self):
         source = self.copy("private.heic")
         self.quick.fmt.set("Match original")

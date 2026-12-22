@@ -44,7 +44,7 @@ def deep(path, values, **color):
     width, height = 32*len(values), 32
     pixels = array("H", [code << 6 for _ in range(height) for rgb in values for _ in range(32) for code in rgb])
     pillow_heif.encode("RGB;16", (width, height), pixels.tobytes(), path, quality=-1,
-                       matrix_coefficients=0, full_range_flag=1, chroma=444, **color)
+                       full_range_flag=1, chroma=420, **color)
 
 
 def rename_auxiliary(data, name):
@@ -82,10 +82,16 @@ def main(folder):
     (folder / "gainmap.heic").write_bytes(rename_auxiliary((folder / "transparent.heic").read_bytes(), GAIN))
     # 10-bit code values: black, 18% gray, 203-nit white, 1000-nit peak, and BT.2020 red at 100 nits.
     deep(folder / "pq.heic", [(0,)*3, (387,)*3, (594,)*3, (769,)*3, (520, 0, 0)],
-         color_primaries=9, transfer_characteristics=16)
-    deep(folder / "hlg.heic", [(0,)*3, (388,)*3, (767,)*3, (1023,)*3], color_primaries=9, transfer_characteristics=18)
-    deep(folder / "p3.heic", [(1023, 0, 0), (512,)*3, (0, 512, 0)], color_primaries=12, transfer_characteristics=13)
-    deep(folder / "unsupported-color.heic", [(512,)*3], color_primaries=11, transfer_characteristics=17)
+         color_primaries=9, transfer_characteristics=16, matrix_coefficients=9)
+    deep(folder / "hlg.heic", [(0,)*3, (388,)*3, (767,)*3, (1023,)*3],
+         color_primaries=9, transfer_characteristics=18, matrix_coefficients=9)
+    deep(folder / "p3.heic", [(1023, 0, 0), (512,)*3, (0, 512, 0)],
+         color_primaries=12, transfer_characteristics=13, matrix_coefficients=6)
+    deep(folder / "unsupported-color.heic", [(512,)*3],
+         color_primaries=11, transfer_characteristics=17, matrix_coefficients=6)
+    # Phone-style color sampling and matrix, stored mirrored and turned. EXIF repeats the orientation.
+    base.save(folder / "camera.heic", exif=private_exif(5), quality=-1, chroma=420, matrix_coefficients=6,
+              full_range_flag=1, color_primaries=1, transfer_characteristics=13)
     (folder / "truncated.heic").write_bytes((folder / "private.heic").read_bytes()[:900])
 
 
